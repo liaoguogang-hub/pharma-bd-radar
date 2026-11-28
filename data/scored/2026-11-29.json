@@ -1,1 +1,481 @@
-[]
+[
+  {
+    "id": "33e2eb670bc42aad",
+    "score": 9.6,
+    "dims": {
+      "amount": 2.5,
+      "stage": 2.0,
+      "first_mover": 1.6,
+      "tier": 1.5,
+      "impact": 2.0
+    },
+    "flags": [],
+    "cluster_key": "sanofi-insmed",
+    "confidence": 0.8,
+    "deal_key": "insmed|sanofi|company-acquisition",
+    "upfront_usd": 41000000000,
+    "total_usd": 41000000000,
+    "reasoning": "赛诺菲 410 亿美元全现金收购 Insmed，为辉瑞- Seagen 之后最大生物医药并购；口径为全现金收购对价（无首付/里程碑分期），标的已有商业化产品，属改变呼吸/罕见病赛道格局的量级。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "需查赛诺菲与 Insmed 官方公告确认交易对价结构（是否含 CVR/或有对价）与交割条件",
+      "确认是否存在反垄断审查风险与融资安排",
+      "素材仅 515 字符，成稿需补一手公告细节"
+    ],
+    "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
+    "url": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "Belén Garijo, Sanofi CEO November 24, 2026 03:20 AM ESTUpdated 10:17 AM DealsPharma Sanofi to buy In­smed for $41B in in­dus­try's largest ac­qui­si­tion in years Kyle LaHucik Biotech Correspondent Sanofi has made it of­fi­cial: The French phar­ma plans to ac­quire In­smed for $41 bil­lion in cash, mark­ing the first megadeal … Sign up to read this article for free. Get free access to a limited number of articles, plus choose newsletters to get straight to your inbox. SIGN UP LOG IN BECOME A PREMIUM SUBSCRIBER",
+    "summary": "Sanofi has made it official: The French pharma plans to acquire Insmed for $41 billion in cash, marking the first megadeal in the biopharma industry since Pfizer's $43 billion takeover of ...",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "b065214d15551071",
+    "score": 9.6,
+    "dims": {
+      "amount": 2.5,
+      "stage": 2.0,
+      "first_mover": 1.6,
+      "tier": 1.5,
+      "impact": 2.0
+    },
+    "flags": [],
+    "cluster_key": "sanofi-insmed",
+    "confidence": 0.85,
+    "deal_key": "insmed|sanofi|company-acquisition",
+    "upfront_usd": 41000000000,
+    "total_usd": 41000000000,
+    "reasoning": "同笔赛诺菲-Insmed 410 亿美元收购，本条为信息量最足的版本（9000+ 字符），含 Dupixent 专利悬崖驱动逻辑与 Brinsupri/Arikayce 销售数据，适合作主稿底本。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "需查官方公告核实 410 亿–430 亿美元区间是否为最终定价",
+      "确认是否存在多来源重复报道（已有 pharmexec 另一条）"
+    ],
+    "title": "Sanofi Announces $41 Billion Deal to Purchase Insmed",
+    "url": "https://www.pharmexec.com/view/sanofi-eyes-insmed-potential-43b-deal-dupixent-patent-clock-ticks",
+    "sources": [
+      "pharmexec_partnership",
+      "pharmexec_irlp"
+    ],
+    "content": "Advertisement News|Articles|November 24, 2026 (Updated: November 24, 2026) Sanofi Announces $41 Billion Deal to Purchase Insmed Listen0:00 / 0:00 Key Takeaways A potential $35–$43 billion Insmed purchase would represent one of the largest biopharma transactions since Pfizer–Seagen, and would be challenging to execute as an all-cash deal. Dupixent generated €5.7 billion in Q3 revenue (~40% of group sales), making the early-2030s patent cliff the central strategic driver for external growth. Insmed’s commercial base includes Brinsupri ($400 million Q3 sales) and Arikayce ($124 million Q3; $460–$470 million FY guidance), with 2026 portfolio revenue projected at $1.8–$1.9 billion. TPIP is in Phase 3 across four pulmonary indications, with projected peak annual sales above $6 billion, complemented by earlier programs in RA, IBD, and DMD. Recent moves—Blueprint Medicines acquisition and explicit pipeline triage amid acknowledged decision-making weaknesses—frame the deal thesis, while Insmed’s CFO departure adds execution uncertainty.SHOW MORE Sanofi is exploring a $35B–$43B takeover of Insmed and its blockbuster lung drug Brinsupri as the French pharma giant braces for Dupixent’s looming patent expiration. Advertisement UPDATE November 24, 2026: Sanofi announced a deal with Insmed to purchase the company for $41 billion, Yahoo Finance reports. Original reporting follows.Original story from November 20, 2026: Sanofi is evaluating a potential acquisition of U.S. drugmaker Insmed, according to a Bloomberg report published November 19, with the French pharma giant working with advisers to assess a deal that could be valued between $35 billion and $43 billion. If completed at the high end of that range, it would rank as the largest biopharma buyout since Pfizer’s $43 billion acquisition of Seagen in 2023.Neither company has commented on the report, which cited anonymous sources. Insmed shares surged roughly 18% to $141.87 on the news, while Sanofi shares slipped about 2% to $46.15.The strategic logic centers on Dupixent, Sanofi’s blockbuster biologic for inflammatory conditions including eczema and asthma, which generated €5.7 billion in third-quarter revenue — nearly 40% of Sanofi’s total group sales. The drug is on track toward patent expiration in the early 2030s, leaving a significant revenue hole that CEO Belén Garijo has repeatedly flagged as the company’s defining challenge. Garijo has told investors the organization is squarely focused on managing the post-Dupixent transition over the next decade, with M&A and licensing alongside improved R&D productivity as the primary levers. (()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value==\"object\"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};\"requestIdleCallback\"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event(\"astro:idle\"));})(); Related ContentSanofi Appoints Belén Garijo Chief Executive OfficerWhy Dealmaking Is Now a Survival Skill: Q&A with Dan Chancellor, NorstellaPharma’s New Growth Equation: Smarter Deals, Stronger Science, Rising CostsInsmed offers a compelling answer to that problem. Its lead product, Brinsupri (brensocatib), a DPP1 inhibitor approved for non-cystic fibrosis bronchiectasis, generated $400 million in third-quarter sales alone. The company projects full-year 2026 revenue of $1.8 billion to $1.9 billion across its portfolio, which also includes Arikayce — a treatment for refractory Mycobacterium avium complex lung disease that posted $124 million in Q3 sales with full-year guidance of $460 million to $470 million.The broader pipelineBeyond its marketed products, Insmed carries a pipeline with significant upside. Its lead investigational asset, treprostinil palmitil inhalation powder (TPIP), is in the Phase 3 PALM program across four indications: pulmonary hypertension associated with interstitial lung disease, pulmonary arterial hypertension, progressive pulmonary fibrosis, and idiopathic pulmonary fibrosis. Insmed projects peak annual sales above $6 billion for TPIP. The pipeline also includes early-stage candidates targeting rheumatoid arthritis, inflammatory bowel disease, and Duchenne muscular dystrophy.The price tag, however, is a formidable obstacle. At $35 billion to $43 billion, Sanofi could not fund an all-cash transaction without taking on substantial debt, and analysts have pointed to Insmed’s elevated valuation as the chief barrier to a deal getting done. Bloomberg Intelligence analysts John Murphy and Aude Gerspacher noted that Garijo faces a core challenge familiar to Sanofi: improving a historically underperforming R&D organization while securing new growth sources to fill the Dupixent void.The report adds to a string of strategic moves by Sanofi in recent months. The company completed a $9.5 billion acquisition of Blueprint Medicines in 2025 to build out its rare disease portfolio, and has been vocal about reviewing its pipeline for underperforming assets. On its second-quarter earnings call this year, Sanofi attributed recent pipeline setbacks to weak decision-making rather than weak science — a candid admission that underscored the urgency of its strategic reset under Garijo.Insmed’s CFO Sara Bonstein departed the company on October 30 after nearly seven years in the role, an executive transition that adds a layer of uncertainty ahead of any potential transaction.In September 2025, Pharmaceutica Executive spoke with Sanofi’s then-CEO Paul Hudson on the company’s decision-making process. He explained, “We chase the miracles of science to improve people’s lives. People are looking for miracles. I get letters every day saying, ‘tell me you’re working on this disease because the doctors say there is nothing for me.’ That’s why it has to be miracles.”SourceSanofi Weighs Takeover of US Drugmaker Insmed Bloomberg November 19, 2026 https://www.bloomberg.com/news/articles/2026-11-19/sanofi-weighs-takeover-of-us-drugmaker-insmedSanofi to buy US biopharma group Insmed for $41 bn in cash Yahoo Finance November 24, 2026 https://finance.yahoo.com/healthcare/articles/sanofi-buy-us-biopharma-group-104404701.html?guccounter=1 Newsletter Lead with insight with the Pharmaceutical Executive newsletter, featuring strategic analysis, leadership trends, and market intelligence for biopharma decision-makers. Subscribe Advertisement Partnerships|R&D/Clinical Trials Related to this articleView moreNovember 25th, 2026Leading Takeda’s Plasma-Derived Therapies Business: Q&A with Ramy RiadRamy Riad, president of Takeda’s Plasma-Derived Therapies unit, discusses strengthening global plasma supply resilience, emerging therapeutic applications, and innovations in treatment delivery and manufacturing.Read moreNovember 24th, 2026Restoring the American Biotech Edge, Part 2: The MachineMichelle Longmire, MD, argues that China’s edge in drug development stems not from superior science but from faster trial startup, larger patient pools, and leaner operations. Read moreNovember 23rd, 2026Restoring the American Biotech Edge, Part 1: The ErosionMichelle Longmire, MD, CEO of Medable, examines how China’s rapid rise in clinical trial volume and biopharma licensing deals has eroded America’s historical dominance in originating and developing new drugs. Read moreNovember 19th, 2026Novartis Trims Growth Target at Annual Management Day, Shares SlideNovartis narrowed its mid-term sales growth outlook to 5% annually through 2031 at its London investor day, as patent expirations weigh on the Swiss drugmaker.Read moreNovember 19th, 2026DISCO, AbbVie Sign AND-Gated Bispecific Deal Worth Up to $2.5BDISCO Pharmaceuticals gets $40M upfront from AbbVie and could earn up to $2.5B in milestones to develop AND-gated bispecifics for solid tumors.Read moreNovember 19th, 2026How AI Is Rescuing Failed Clinical Trials: Q&A With Dr. Joe Geraci Dr. Joe Geraci of NetraMark explains how AI analysis of clinical trial data can uncover hidden responder subgroups, separate true drug responders from placebo responders, and potentially rescue drug assets that appeared to fail in Phase II.Read moreNovember 19th, 2026Keeping Patients in the Loop as AI Enters Clinical Research: Q&A with Stacy HurtParexel’s Stacy Hurt explains why AI can speed up clinical research but can’t replace the lived experience of patients.Read moreNovember 18th, 2026Pfizer, Verismo Strike Licensing Deals to Push CAR T Manufacturing In VivoVerismo Therapeutics licenses in vivo CAR T engineering technology from Stanford Medicine, while Pfizer licenses in vivo CAR-T programs from Starna Therapeutics. Read morePrevious slideNext slide Advertisement Advertisement Trending on PharmExec1The Trends Reshaping the Healthcare Practice of Tomorrow: Q&A with Austin Strong2Leading Takeda’s Plasma-Derived Therapies Business: Q&A with Ramy Riad3Pharmatizing AI Is the Key to Faster, Smarter Drug Commercialization4Sanofi Announces $41 Billion Deal to Purchase Insmed5The Role of Automation and AI in Medication Management and Resident Care",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "227a3aa3c306f9f7",
+    "score": 9.1,
+    "dims": {
+      "amount": 2.5,
+      "stage": 2.0,
+      "first_mover": 1.6,
+      "tier": 1.5,
+      "impact": 1.5
+    },
+    "flags": [
+      "thin_material"
+    ],
+    "cluster_key": "sanofi-insmed",
+    "confidence": 0.35,
+    "deal_key": "insmed|sanofi|company-acquisition",
+    "upfront_usd": 41000000000,
+    "total_usd": 41000000000,
+    "reasoning": "赛诺菲 410 亿美元收购 Insmed 的中文报道，与英文条目为同一笔交易，可作中文语境补充；但仅有标题、无正文，发布日期未知，外溢影响分下调。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "发布日期未知，需确认是否为转载旧闻",
+      "与 sanitize 后的英文条目为同一交易，需去重合并"
+    ],
+    "title": "410亿美元！赛诺菲收购Insmed",
+    "url": "https://www.phirda.com/artilce_44350.html?module=trackingCodeGenerator",
+    "sources": [
+      "phirda_industry"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "4b1046a1581dbe9a",
+    "score": 5.1,
+    "dims": {
+      "amount": 2.0,
+      "stage": 0.5,
+      "first_mover": 0.4,
+      "tier": 1.5,
+      "impact": 0.7
+    },
+    "flags": [],
+    "cluster_key": "hansoh-adc-outlicense",
+    "confidence": 0.45,
+    "deal_key": "bayer|hansoh|adc",
+    "upfront_usd": 150000000,
+    "total_usd": 0,
+    "reasoning": "拜耳与翰森达成 ADC 授权，首付 1.5 亿美元属中上量级，MNC 买方；但正文素材仅 466 字符，靶点、临床阶段与潜在总额均未落地，报道厚度受限。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有摘要片段，无正文全文，成稿前需补一手材料",
+      "需查翰森制药港交所公告确认靶点、临床阶段与里程碑上限",
+      "确认是否为翰森对拜耳的重复授权（此前已有 ADC 合作）"
+    ],
+    "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
+    "url": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "November 25, 2026 10:55 AM EST DealsChina Bay­er pays Han­soh $150M up­front for ADC Kyle LaHucik Biotech Correspondent Han­soh Phar­ma con­tin­ues to line up part­ners as deal­mak­ing with Chi­na’s biotech in­dus­try shows no signs of abat­ing. Bay­er is the lat­est to sign up … Sign up to read this article for free. Get free access to a limited number of articles, plus choose newsletters to get straight to your inbox. SIGN UP LOG IN BECOME A PREMIUM SUBSCRIBER",
+    "summary": "Hansoh Pharma continues to line up partners as dealmaking with China’s biotech industry shows no signs of abating. Bayer is the latest to sign up for a piece of Hansoh’s pipeline. The German giant on ...",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "187275e200b63309",
+    "score": 3.8,
+    "dims": {
+      "amount": 0.3,
+      "stage": 1.2,
+      "first_mover": 0.8,
+      "tier": 0.7,
+      "impact": 0.8
+    },
+    "flags": [
+      "no_body",
+      "thin_material"
+    ],
+    "cluster_key": "glp1-outlicense",
+    "confidence": 0.35,
+    "deal_key": "arcera|innogen|isupaglutide",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "银诺医药将依苏帕格鲁肽 α（长效 GLP-1）海外权益授权给 Arcera，属国产创新药出海授权，但首付与总额均未披露，且仅有标题无正文，发布日期未知。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "需查银诺医药/Arcera 公告确认首付、里程碑上限与授权地域",
+      "需核实依苏帕格鲁肽 α 的国内外获批与临床阶段",
+      "发布日期未知，需确认时效"
+    ],
+    "title": "银诺医药与Arcera达成依苏帕格鲁肽α出海授权合作，加速拓展国际市场",
+    "url": "https://www.phirda.com/artilce_44277.html?module=trackingCodeGenerator",
+    "sources": [
+      "phirda_industry"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "3847490a11d8ee9e",
+    "score": 3.6,
+    "dims": {
+      "amount": 0.5,
+      "stage": 1.5,
+      "first_mover": 0.5,
+      "tier": 0.7,
+      "impact": 0.4
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "sabcs26-buyout-assets",
+    "confidence": 0.5,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目：SABCS26 摘要读出，涉及诺华、强生此前收购所得资产的乳腺癌数据，属临床数据披露而非新交易，无当期买卖双方与对价。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有摘要片段，需补 SABCS26 具体摘要编号与数据",
+      "诺华 20 亿美元首付交易的具体标的与时间需核实"
+    ],
+    "title": "#SABCS26: Novartis, J&J unveil breast cancer data from biotech buyouts",
+    "url": "https://endpoints.news/sabcs26-novartis-jj-unveil-breast-cancer-data-from-biotech-buyouts/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "November 24, 2026 10:41 AM EST R&D No­var­tis, J&J un­veil breast can­cer da­ta from biotech buy­outs Nicole DeFeudis Senior Reporter Max Gelman Senior Editor The San An­to­nio Breast Can­cer Sym­po­sium kicks off ear­ly next month, and ab­stracts went live Mon­day. End­points News looked at two of them, fea­tur­ing as­sets … Sign up to read this article for free. Get free access to a limited number of articles, plus choose newsletters to get straight to your inbox. SIGN UP LOG IN BECOME A PREMIUM SUBSCRIBER",
+    "summary": "The San Antonio Breast Cancer Symposium kicks off early next month, and abstracts went live Monday. Endpoints News looked at two of them, featuring assets from Novartis' $2 billion upfront deal with ...",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "c0b95137bcd3108f",
+    "score": 3.6,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.5,
+      "first_mover": 1.0,
+      "tier": 1.2,
+      "impact": 0.6
+    },
+    "flags": [
+      "stale",
+      "thin_material"
+    ],
+    "cluster_key": "in-vivo-car-t-licensing",
+    "confidence": 0.35,
+    "deal_key": "pfizer|verismo|in-vivo-car-t",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "辉瑞与 Verismo 就体内 CAR-T 制造达成许可合作，方向属前沿；但正文素材为 0（仅标题），金额与条款完全未知，且发布已 10.9 天，时效性偏弱。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "需核实合作方是全称 Verismo Therapeutics 还是其他同名主体",
+      "金额、首付、阶段均未披露"
+    ],
+    "title": "Pfizer, Verismo Strike Licensing Deals to Push CAR T Manufacturing In Vivo",
+    "url": "https://www.pharmexec.com/view/pfizer-verismo-licensing-deals-car-t-manufacturing-in-vivo",
+    "sources": [
+      "pharmexec_irlp"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "5b0ec7e3263c52d4",
+    "score": 3.3,
+    "dims": {
+      "amount": 0.5,
+      "stage": 1.0,
+      "first_mover": 0.5,
+      "tier": 0.8,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "historical_context",
+      "thin_material"
+    ],
+    "cluster_key": "sanofi-insmed",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目：是赛诺菲收购 Insmed 的背景长文（38 年公司史），本身不含新的交易要素，属同一笔并购的衍生叙事，正文素材仅 199 字符。",
+    "article_type": "historical_compare",
+    "verify_todo": [
+      "仅有摘要片段，无正文素材，成稿前需补一手材料",
+      "该条与 sanofi-insmed 主交易条目重复，建议合并处理"
+    ],
+    "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
+    "url": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "The biggest biopharma deal since 2023 — a $41 billion buyout of a respiratory drugmaker — was 38 years in the making. Sanofi's move Tuesday for Insmed marked the culmination of a complicated saga ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "4eb3e9e61ee02605",
+    "score": 3.2,
+    "dims": {
+      "amount": 0.0,
+      "stage": 1.5,
+      "first_mover": 0.8,
+      "tier": 0.5,
+      "impact": 0.4
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "",
+    "confidence": 0.75,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目：讲的是复星医药早年引进的那库巴坦（Meiji Seika 授权）在国内申报上市，属于监管进展而非新发生的授权/并购，没有当日交易对手方与新对价。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "需确认复星医药引进那库巴坦的原始授权条款（首付/里程碑）以判断是否值得作为历史交易参照",
+      "确认国内申报受理号与受理日期"
+    ],
+    "title": "抗耐药菌新药再进一步：复星医药引进的1类创新药那库巴坦国内申报上市，两项全球III期临床已完成",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_398378",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "首页 资讯 摩熵原创 注册审批 抗耐药菌新药再进一步：复星医药引进的1类创新药那库巴坦国内申报上市，两项全球III期临床已完成 抗耐药菌新药再进一步：复星医药引进的1类创新药那库巴坦国内申报上市，两项全球III期临床已完成 张鹏 · 新药研发分析师 张 张鹏 新药研发分析师 审核：王正晴 · 药学博士 关注全球创新药研发管线、临床试验进展与注册审批动态；重点分析热门靶点、临床价值与管线竞争格局。累计发布研发分析 102+ 篇。 2026/11/26 2640 上海复星医药（集团）股份有限公司 头孢吡肟 氨曲南 复杂性尿路感染 淀粉样变性 抗耐药菌感染领域再迎新进展。11月25日，CDE网站显示，复星医药引进的1类创新药那库巴坦（Nacubactam，OP0595）在国内申报上市。图源：CDE官网该药是一种新型β-内酰胺酶抑制剂，已完成两项全球III期临床研究。其中，在针对复杂性尿路感染的Integral-1研究中，头孢吡肟-那库巴坦联合治疗组的临床与微生物学复合成功率达到82%，高于对照组的61%，并达到预设优效性标准。 一、新型β-内酰胺酶抑制剂，复星医药引进那库巴坦由日本明治制果制药株式会社（Meiji Seika Pharma）研发，是一种新型二氮杂双环辛烷类（DBO）β-内酰胺酶抑制剂。与传统β-内酰胺酶抑制剂不同，那库巴坦除可抑制A类、C类及部分D类丝氨酸β-内酰胺酶外，还能与青霉素结合蛋白2（PBP2）结合，具有一定的独立抗菌活性，并可增强联合抗菌药物的作用。图源：摩熵医药-全球药物研发数据库目前，该药主要与头孢吡肟或氨曲南联合使用。其中，头孢吡肟-那库巴坦可应对丝氨酸β-内酰胺酶介导的耐药机制；氨曲南-那库巴坦则可同时应对丝氨酸β-内酰胺酶和金属β-内酰胺酶（B类）介导的耐药问题，有望为耐药革兰阴性菌感染提供新的治疗选择。2023年4月，复星医药合资公司复红康合宣布，承接那库巴坦国际多中心临床试验在中国内地及港澳地区的临床研究工作，并与明治制果制药达成全球联合临床战略合作。 二、两项全球III期临床完成，最高复合成功率达82%目前，那库巴坦已完成两项全球III期临床研究，分别为Integral-1和Integral-2。Integral-1研究共纳入614例复杂性尿路感染（cUTI）及急性单纯性肾盂肾炎（AUP）成年患者，评估头孢吡肟-那库巴坦（CFPM/NAC）和氨曲南-那库巴坦（ATM/NAC）对比亚胺培南-西司他丁的疗效与安全性。图源：摩熵医药-全球药物研发数据库研究结果显示，在临床与微生物学复合成功率这一主要疗效终点上：头孢吡肟-那库巴坦组：成功率达到82%，高于亚胺培南-西司他丁组的61%，不仅达到预设非劣效标准，还达到优效性标准。氨曲南-那库巴坦组：成功率为72%，达到非劣效标准。安全性方面，两组那库巴坦联合治疗方案均表现出良好的安全性，未发生与研究药物相关的死亡事件。Integral-2研究则进一步聚焦耐碳青霉烯类革兰阴性菌（CR-GNB）感染患者，共纳入74例成年患者，涉及复杂性尿路感染、急性单纯性肾盂肾炎、医院获得性细菌性肺炎（HABP）、呼吸机相关性细菌性肺炎（VABP）及复杂性腹腔感染（cIAI）等感染类型。研究同样评估头孢吡肟-那库巴坦、氨曲南-那库巴坦对比亚胺培南-西司他丁的疗效与安全性。结果显示，在临床与微生物学复合成功率这一主要疗效终点上，头孢吡肟-那库巴坦组和氨曲南-那库巴坦组的成功率分别为44.4%和50.0%，均高于亚胺培南-西司他丁组的26.1%。从两项全球III期研究来看，那库巴坦联合不同抗菌药物的治疗方案已在复杂性尿路感染及耐碳青霉烯类革兰阴性菌感染等领域积累了临床数据。此次那库巴坦在国内申报上市，意味着这款抗耐药菌新药在中国市场的开发进一步推进。后续审评进展及最终获批情况值得关注。参考来源：[1] CDE官网[2] 摩熵医药（原药融云）数据库扩展阅读：1. 复星医药3.3类新药获批！帕妥珠单抗生物类似药竞争白热化，国产\"曲帕双靶\"组合领跑乳腺癌治疗2. 复星医药豪赌AD赛道！14亿接盘争议新药GV-971，6000万美元拿下PDE-5抑制剂AR1001全球权益3. 复星医药BCMA+CD19双靶点CAR-T新药FKC289临床获批，为难治性淀粉样变带来新希望 上海复星医药（集团）股份有限公司相关推荐 相关靶点： PD-1 TYK2 JAK1 ROCK HER2 CD19 EGFR CFB c-Met PD-L1 相关适应症： 多发性骨髓瘤 系统性红斑狼疮 非小细胞肺癌 心血管疾病 髓母细胞瘤 痤疮 自身炎症性疾病 胃食管反流病 间质性肺疾病 自身免疫疾病 相关药品： 阿基仑赛 斯鲁利单抗 胰岛素 芦沃美替尼 阿兹夫定 拓培非格司亭 阿普米司特 A型肉毒毒素 普托马尼 人用狂犬病疫苗 那库巴坦*点击下方数字查看更多药品相关数据 全球药物研发信息 1条 中国药品审评信息 2条 中国药品批文 - 药品招投标 - 全球临床试验 3条 中国临床试验 3条 一致性评价 - 美国FDA批准药品 - 查看更多 复星医药*点击下方数字查看更多企业相关数据 全球药物研发信息 58条 中国药品审评信息 160条 中国药品批文 17条 药品招投标 797条 全球临床试验 60条 中国临床试验 71条 一致性评价 7条 美国FDA批准药品 48条 医药投融资 - 药物集中采购 - 境内外生产药品备案信息 - 查看更多 *声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。 相关资讯 按公司 综合 2026年第32周08.03-08.09全球创新药研发概览 摩熵医药 2026-08-12 2026年第25周06.15-06.21全球创新药研发概览 摩熵医药 2026-06-24 复星医药3.3类新药获批！帕妥珠单抗生物类似药竞争白热化，国产\"曲帕双靶\"组合领跑乳腺癌治疗 摩熵医药 2026-06-03 NMPA连批两款进口创新药！正大天晴纳地美定攻克OIC便秘，复星医药NEPA双靶止吐药国内首获批 摩熵医药 2026-06-01 凯泰资本领投星曜坤泽B轮融资，加速推进乙肝功能性治愈管线全球临床开发 2026-05-29 复星医药入股星曜坤泽B轮融资加码肝病赛道！siRNA药物HT-101与中和抗体联用剑指慢性乙肝治愈 细胞基因治疗前沿 2026-05-27 复星医药豪赌AD赛道！14亿接盘争议新药GV-971，6000万美元拿下PDE-5抑制剂AR1001全球权益 摩熵医药 2026-05-18 艾欣达伟完成C轮融资，投资方为复星医药 2026-05-07 168家医药企业销售费用大揭秘：百济神州、复星医药等巨头投入几何？（附名单） 赛柏蓝 2026-04-24 一日38款药上市受挫！超20家药企抢降脂药佩玛贝特片首仿，40家混战瑞维那新吸入市场 摩熵医药 2026-04-21 诺华siRNA降脂药inclisiran迎里程碑：III期ORION-4研究获积极结果，ASCVD患者心血管风险可降 摩熵医药 2026-11-25 全球首款CFB/MASP-2双抗获批临床！华东医药HDM4002双通路阻断，剑指IgA肾病肾功能损失 摩熵医药 2026-11-23 恒瑞医药瑞坦宁®新适应症获批！覆盖中度致吐性化疗止吐，今年第6款创新药相关进展落地 摩熵医药 2026-11-23 国产首个Syk抑制剂正式获批！和黄医药醋酸索乐匹尼布片拿下ITP、wAIHA双适应症 摩熵医药 2026-11-20 齐鲁制药双线突破：1类新药QLS2416获批临床布局自免赛道，3款产品新进2026国家医保目录 摩熵医药 2026-11-18 2026 ESMO年会9项肿瘤III期研究解读：ADC、KRAS、MET最新临床数据 摩熵医药 2026-11-16 最新！CAR-T等51款1类创新药进入2026版医保目录 医药经济报 2026-11-14 CAR-T进了！51种1类创新药进医保，商保创新药目录成功率100%！ E药经理人 2026-11-14 先声药业1类新药SIM0725注射液获批临床！CD122单抗切入白癜风赛道，有望实现长期控制减少复发 摩熵医药 2026-11-12 益方生物TYK2抑制剂Nomelcitinib银屑病III期成功，多自身免疫适应症同步推进 摩熵医药 2026-11-03 收藏 分享 复制链接 微博 微信扫一扫 发表评论 登录后参与评论 评论区（0） 暂无评论 推荐资讯 礼来GLP-1R/GIPR双重激动剂「替尔泊肽」国内第5项适应症获批，全球版图与后续布局全解析 摩熵医药 2026-02-13 齐鲁制药QLC5508突破性疗法双认定！B7-H3 ADC赛道国内领跑，难治食管癌与前列腺癌迎希望 摩熵医药 2026-02-10 默沙东的K药帕博利珠单抗斩获首个卵巢癌适应症，改写铂耐药患者治疗格局！ 摩熵医药 2026-02-12 再鼎医药精神分裂症新药KarXT中国获批上市：临床数据亮眼却股价膝斩，License-in模式遇挑战 摩熵医药 2025-12-26 摩熵医药企业版 50亿+条医药数据随时查 7天免费试用 体验产品 医药专题 更多 医药市场研究分析 全球创新药研发概览 全球医药大健康行业投融资数据 国内医药大健康行业政策法规汇总 国内仿制药/生物类似物申报/审批数据分析 国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析 AI 赋能生物医药：应用教程与实践 医药行业AI前沿资讯 医药市场洞察中心 医药市场销售数据分析 · 智能洞察 · 竞争格局监测 2,878亿元 2026年Q3总销售额 6.14%(2026Q3) TOP5企业市场份额 药品销售排行榜 查看完整数据 2025Q4医院化学药销售增速 *按市场份额排序 1 甲氨蝶呤注射液 6.41% 2 克霉唑阴道乳膏 2.39% 3 氯化钠注射液 1.55% 核心能力 医药市场销售数据分析 · 医院、实体药店、网上药店 市场竞争格局分析(靶点、药品类型、ATC大类) 市场动态 市场报告 政策法规 深耕欧亚市场｜英捷信医疗亮相莫斯科Pharmtech & Ingredients展 2026-11-27 第13批国采、单抗集采，盯上百亿市场 2026-11-27 美欧日罕见病用药市场独占期研究及相关借鉴思路 2026-11-27 失眠药物研发全景及已上市药物市场竞争格局报告 摩熵咨询 29 45 2026年肝素药物市场表现洞察报告 摩熵咨询 35 95 2026年自免药物（IL抑制剂篇）市场研究专题报告 摩熵咨询 28 86 市场监管总局办公厅关于41批次食品抽检不合格情况的通报 颁布机构：国家市场监督管理总局 2026-11-16 市场监管总局 国家卫生健康委关于将酚丁(酚汀)类、比沙可啶类物质纳入食品中可能添加的非食用物质名录的公告 颁布机构：国家市场监督管理总局 2026-11-07 市场监管总局关于发布 等2项食品补充检验方法的公告 颁布机构：国家市场监督管理总局 2026-11-07 更多信息，请进入医药市场洞察中心查看 // 添加异步 避免页面中new Vue影响js执行 setTimeout(() => { $('.center-card.scdczx-long .list-box.has-tab .tabs .tab-item').click(function () { $('.center-card.scdczx-long .list-box.has-tab .list.actice-list').removeClass('actice-list') $(`.center-card.scdczx-long .list-box.has-tab .list.${this.dataset.id}`).addClass('actice-list') $('.center-card.scdczx-long .list-box.has-tab .tabs .active').removeClass('active') $(this).addClass('active') }) }, 1000); 最新资讯 更多 全球首个乙肝功能性治愈新药贝普若韦生国内获批上市，联合NAS开辟ASO治疗新路径 19年研发折戟‌！人福医药终止1类新药pUDK-HGF研发申报，约4亿元开发支出全额计提减值 2026年第47周11.16-11.22全球创新药研发概览 2026年第47周11.16-11.22国内医药大健康行业政策法规汇总 2026年第47周11.16-11.22国内仿制药/生物类似物申报/审批数据分析 2026年第47周11.16-11.22国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析 倍特药业恩曲利匹丙诺片仿制药3类报产获受理，冲刺国内‌第2家，剑指10亿美元级HIV复方市场 抗耐药菌新药再进一步：复星医药引进的1类创新药那库巴坦国内申报上市，两项全球III期临床已完成 上海复星医药（集团）股份有限公司 当前排名 第4名 96.32分 摩熵指数 51个 新获批上市药物 摩熵指数榜单TOP5 靶点 企业 CD19 100 CD3 91.57 KRAS 87.52 EGFR 77.53 PSMA 76.5 江苏恒瑞医药股份有限公司 99.5 华润医药集团有限公司 98.17 正大天晴药业集团股份有限公司 97.28 上海复星医药（集团）股份有限公司 96.32 石药控股集团有限公司 95.68 查看摩熵指数完整榜单 setTimeout(() => { $('.rankIndex-card-tagSystem .tabs .tab-item').click(function () { $('.rankIndex-card-tagSystem .rank-list.active-list').removeClass('active-list') $(`.rankIndex-card-tagSystem .rank-list.${this.dataset.id}`).addClass('active-list') $('.rankIndex-card-tagSystem .tabs .active').removeClass('active') $(this).addClass('active') }) }, 1000); 中国药品审评 更多 数据来源： 更新时间： getStackedLineChartData(1) 美国FDA批准药品 更多 数据来源： 更新时间： getStackedBarChartData(1) 添加收藏 新建收藏夹 新建收藏夹 取消 确认 下载完整报告 您即将下载以下报告，点击确认后即可下载，如需查看更多报告点击前往摩熵咨询报告大厅 页 PDF 确认下载 更多报告 对不起，您今日剩余下载额度不足，请明日再来！ 返回 对不起！您还未登录！请登录后查看 立即登录",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "5449fe8416594870",
+    "score": 3.1,
+    "dims": {
+      "amount": 0.5,
+      "stage": 1.0,
+      "first_mover": 0.4,
+      "tier": 0.8,
+      "impact": 0.4
+    },
+    "flags": [
+      "not_bd",
+      "market_reaction",
+      "thin_material"
+    ],
+    "cluster_key": "sanofi-insmed",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目：讲赛诺菲宣布 410 亿美元收购后股价涨超 10% 的市场反应与 Dupixent 专利悬崖叙事，属交易后续评论，非独立交易。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有摘要片段，无正文素材，成稿前需补一手材料",
+      "股价与分析师反应数据需以原始报道为准"
+    ],
+    "title": "Sanofi makes a huge bet on life after Dupixent",
+    "url": "https://endpoints.news/sanofi-makes-a-huge-bet-on-life-after-dupixent/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Sanofi may be getting its mojo back. Shares in the French drugmaker jumped more than 10% on Tuesday as investors and analysts cheered the audacity of CEO Belén Garijo’s $41 billion",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "485db512a733fe4d",
+    "score": 3.1,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.8,
+      "first_mover": 0.6,
+      "tier": 1.0,
+      "impact": 0.4
+    },
+    "flags": [
+      "access_license",
+      "stale",
+      "thin_material"
+    ],
+    "cluster_key": "",
+    "confidence": 0.35,
+    "deal_key": "generic-manufacturers|gilead|obeldesivir",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "吉利德就 obeldesivir 签署免专利费的仿制授权以扩大可及性，属公共卫生导向的自愿许可，非商业对价型 BD；素材为 0，且已 11.9 天。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "需确认授权对象（MPP 或具体仿制药企名单）与地域范围"
+    ],
+    "title": "Gilead Signs Royalty-Free Licensing Deals to Broaden Access to Obeldesivir",
+    "url": "https://www.pharmexec.com/view/gilead-signs-royalty-free-licensing-deals-broaden-access-obeldesivir",
+    "sources": [
+      "pharmexec_irlp"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "ff1503ce8201de40",
+    "score": 2.4,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.3,
+      "first_mover": 0.4,
+      "tier": 1.0,
+      "impact": 0.4
+    },
+    "flags": [
+      "roundup",
+      "stale"
+    ],
+    "cluster_key": "",
+    "confidence": 0.5,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非单笔交易条目：Pharmalittle 早报汇总，仅顺带提及默克与 Isomorphic 的 AI 合作，无金额、无阶段、无对价结构；且发布已 9.9 天，非近日新闻。",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "需单独查找默克-Isomorphic AI 合作的原始公告与财务条款",
+      "该条为 newsletter 汇总，不宜单独成稿"
+    ],
+    "title": "STAT Plus: Pharmalittle: We’re reading about a Merck AI deal, China and the pharma supply chain, and more",
+    "url": "https://www.statnews.com/pharmalot/2026/11/19/merck-isomorphic-ai-deal-china-pharmaceutical-supply-chain/",
+    "sources": [
+      "stat_pharma"
+    ],
+    "content": "STAT PlusNewsletterPharmalot Pharmalittle: We’re reading about a Merck AI deal, China and the pharma supply chain, and more FDA approves a Sanofi drug for a ‌genetic condition affecting the brain and nervous system Manage alerts for this article Save this story for later Share this article Alex Hogan/STAT By Ed SilvermanNov. 19, 2026 Pharmalot Columnist, Senior Writer Ed Silverman[email protected]Ed’s stories explore prescription drug pricing, affordability and access, as well issues surrounding patents, litigation, and legislation. He is also the author of the morning Pharmalittle newsletter and the afternoon Pharmalot newsletter. Rise and shine, everyone, another busy day is on the way. And it is getting off to a pleasant start here on the Pharmalot campus, where clear blue skies and comfy breezes are greeting us. As for the official mascots, they have finished keeping passersby at bay and are now happily snoozing in their respective corners. As for us, we are firing up the trusty kettle for another cup of stimulation. Our choice today is peppermint, an old standby from our pantry. Of course, you are invited to join us. Meanwhile, here is the latest menu of tidbits. As always, do keep in touch. And best of luck today. … Merck and Isomorphic Labs, the artificial intelligence drug designer built on a Nobel-winning technology that can model how molecules will bind to proteins, are entering into a research collaboration to discover small molecule candidates for an undisclosed oncology target of “strategic importance,” STAT reports. The partnership — only the latest such deal between a pharma giant and Isomorphic — will join Isomorphic’s proprietary drug design engine and existing wet lab data from Merck, which will handle the preclinical and clinical development, manufacturing, and commercializing of any products. Advertisement The U.S. Food and Drug Administration approved a Sanofi drug, making ​it the first treatment for a ‌type of rare genetic condition that affects the brain and nervous system, Reuters writes. The drug, ​branded as Infilbray, was approved for ​adults and children weighing at least ⁠15 kilograms, or about 33 pounds, ​with type 3 Gaucher disease, a ​rare inherited disorder that causes fatty substances to build up in the body and brain. The ​approval was based on a late-stage ​study of 43 patients aged 12 years and ‌older ⁠whose symptoms outside the brain and nervous system had been stabilized with enzyme replacement therapy. STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus in-depth analysis, newsletters, premium events, and news alerts. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In pharmalittle, STAT+ Submit a correction requestReprints Ed Silverman Pharmalot Columnist, Senior Writer Ed’s stories explore prescription drug pricing, affordability and access, as well issues surrounding patents, litigation, and legislation. He is also the author of the morning Pharmalittle newsletter and the afternoon Pharmalot newsletter. Newsletter Understand how science, health policy, and medicine shape the world every day Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended Pharmalot Pharmalot November 25, 2026 STAT Plus: We’re reading about BioNTech founders’ oncology startup, a long-acting GSK drug, and more By Andrew Joseph Pharmalot Pharmalot November 24, 2026 STAT Plus: Pharmalittle: We’re reading about Sanofi buying Insmed, Roche touting its breast cancer pill, and more By Andrew Joseph Advertisement Pharmalot Pharmalot November 24, 2026 STAT Plus: In a rare move, the FDA cites two drugmakers for failing to report clinical trial results to a database By Ed Silverman Pharmalot Pharmalot November 23, 2026 STAT Plus: Pharmalittle: We’re reading about Capricor’s Duchenne drug, Lilly’s 15th acquisition of 2026, and more By Jason Mast Pharmalot Pharmalot November 20, 2026 STAT Plus: Up and down the ladder: The latest comings and goings By Ed Silverman Subscriber Picks STAT Plus: FDA rejects Capricor Therapeutics' Duchenne therapy, a decision that was a long time coming By Adam Feuerstein STAT Plus: Peptide market poised to explode with new Hims and Noom launches By Sarah Todd and Katie Palmer STAT Plus: Epic Systems defends competitive practices, promises to let AI access its records By Casey Ross and Matthew Herper STAT Plus: Sanofi to buy Insmed for $41B, picking up two lung disease medicines By Andrew Joseph STAT Plus: I’m a cardiologist. I’m a little puzzled about the blockbuster new study on deprescribing statins By Vishal Khetpal Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-11-28T22:00:04Z"
+  },
+  {
+    "id": "27b43b66230e7810",
+    "score": 1.2,
+    "dims": {
+      "amount": 0.2,
+      "stage": 0.2,
+      "first_mover": 0.2,
+      "tier": 0.3,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "thin_material"
+    ],
+    "cluster_key": "",
+    "confidence": 0.3,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目：报道一家创新药公司以 5 万元处置 4 项专利的清算式个案，属行业观察/资产处置叙事，无授权或并购交易对手方结构，且无正文素材、日期未知。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "需确认该专利转让是否构成需披露的交易，以及受让方身份"
+    ],
+    "title": "4 项专利5万元：一家创新药公司的最后一张账单",
+    "url": "https://bydrug.pharmcube.com/news/detail/8d273ba91c421414513a071e76acd39a",
+    "sources": [
+      "pharmcube"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-11-28T22:00:04Z"
+  }
+]
