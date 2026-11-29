@@ -1,0 +1,39 @@
+[
+  {
+    "ok": true,
+    "file": "01-event_report-b065214d.html",
+    "stats": {
+      "body_chars": 2676,
+      "sections": 8,
+      "tables": 3,
+      "boxes": 0,
+      "footnotes": 4,
+      "has_hook": true,
+      "has_end": true,
+      "has_title": true
+    },
+    "html_len": 8616,
+    "claimcheck": {
+      "ok": false,
+      "why": "",
+      "errs": [
+        "[deal_term] 断言「公开素材没有列示独立首付、里程碑付款或或有对价。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[deal_term] 断言「公开报道未披露支付节奏、融资来源和交割时的资金安排。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[deal_term] 断言「公开报道没有披露资金来源、债务安排和交割后的成本协同方案。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[status] 断言「公开素材没有给出具体交割时间。」在素材里找不到出处。把它删掉，或改成素材支持的表述。"
+      ],
+      "stat": {
+        "total": 61,
+        "ok": 56,
+        "no_evidence": 4,
+        "fake_evidence": 0,
+        "cross_lang": 1,
+        "assert_text_fallback": 7,
+        "short_fallback": 1
+      }
+    },
+    "title": "Sanofi Announces $41 Billion Deal to Purchase Insmed",
+    "score": 7.7,
+    "type": "event_report"
+  }
+]

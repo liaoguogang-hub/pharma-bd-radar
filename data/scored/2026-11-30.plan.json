@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "count": 1,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "b065214d15551071",
+      "title": "Sanofi Announces $41 Billion Deal to Purchase Insmed",
+      "score": 7.7,
+      "member_ids": [
+        "b065214d15551071"
+      ],
+      "deal_keys": [
+        "insmed|sanofi|commercial-portfolio"
+      ],
+      "members": [
+        {
+          "title": "Sanofi Announces $41 Billion Deal to Purchase Insmed",
+          "url": "https://www.pharmexec.com/view/sanofi-eyes-insmed-potential-43b-deal-dupixent-patent-clock-ticks",
+          "score": 7.7,
+          "reasoning": "410亿美元收购总对价按即期支付口径计入；巨型MNC并购具备赛道影响"
+        }
+      ],
+      "reasoning": "410亿美元收购总对价按即期支付口径计入；巨型MNC并购具备赛道影响",
+      "verify_todo": [
+        "核对410亿美元最终对价、现金支付结构及报道中350亿至430亿美元区间口径"
+      ],
+      "flags": []
+    }
+  ]
+}
