@@ -1,0 +1,26 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-landscape_review-4b1046a1.html",
+    "stats": {
+      "body_chars": 2969,
+      "sections": 6,
+      "tables": 6,
+      "boxes": 0,
+      "footnotes": 5,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "AI味句式 2 处（不是…而是, 真正的）——必须改掉，不是换词而是拆句重写"
+    ],
+    "html_len": 10769,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
+    "score": 7.1,
+    "type": "landscape_review"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01",
+  "count": 1,
+  "plan": [
+    {
+      "type": "landscape_review",
+      "cluster_key": "bayer-hansoh-adc",
+      "lead_id": "4b1046a1581dbe9a",
+      "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
+      "score": 7.1,
+      "member_ids": [
+        "4b1046a1581dbe9a",
+        "0752ccf049fcf5d1"
+      ],
+      "deal_keys": [
+        "bayer|hansoh|adc",
+        "bayer|hansoh|adc"
+      ],
+      "members": [
+        {
+          "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
+          "url": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
+          "score": 7.1,
+          "reasoning": "拜耳豪森ADC交易首付1.5亿美元、总额31亿美元，MNC加码中国ADC资产"
+        },
+        {
+          "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+          "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+          "score": 6.7,
+          "reasoning": "拜耳豪森ADC交易首付1.5亿美元、总额31亿美元，属中等量级平台交易"
+        }
+      ],
+      "reasoning": "拜耳豪森ADC交易首付1.5亿美元、总额31亿美元，MNC加码中国ADC资产"
+    }
+  ]
+}
