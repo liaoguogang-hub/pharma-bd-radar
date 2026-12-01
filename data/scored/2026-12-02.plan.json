@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-02",
+  "count": 2,
+  "plan": [
+    {
+      "type": "historical_compare",
+      "cluster_key": "nacubactam-beta-lactamase-inhibitor",
+      "lead_id": "4eb3e9e61ee02605",
+      "title": "抗耐药菌新药再进一步：复星医药引进的1类创新药那库巴坦国内申报上市，两项全球III期临床已完成",
+      "score": 4.6,
+      "member_ids": [
+        "4eb3e9e61ee02605"
+      ],
+      "deal_keys": [
+        "fosun|meiji-seika|nacubactam"
+      ],
+      "members": [
+        {
+          "title": "抗耐药菌新药再进一步：复星医药引进的1类创新药那库巴坦国内申报上市，两项全球III期临床已完成",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_398378",
+          "score": 4.6,
+          "reasoning": "全球III期完成并进入国内上市申报，既有引进关系值得关注；原交易日期及经济条款待核"
+        }
+      ],
+      "reasoning": "全球III期完成并进入国内上市申报，既有引进关系值得关注；原交易日期及经济条款待核",
+      "verify_todo": [
+        "核查复星医药与Meiji Seika的原授权日期",
+        "核查首付、里程碑及潜在总额",
+        "确认本次是否新增授权或修订交易"
+      ],
+      "flags": [
+        "historical_transaction",
+        "deal_terms_unverified"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "historical_compare",
+      "cluster_key": "il-2-fc-autoimmune",
+      "lead_id": "ea65cab82ec966f9",
+      "title": "先声药业新药SIM0278临床Ⅱ期研究成功，携Almirall授权推进自免领域全球布局",
+      "score": 4.2,
+      "member_ids": [
+        "ea65cab82ec966f9"
+      ],
+      "deal_keys": [
+        "almirall|simcere|il-2-fc"
+      ],
+      "members": [
+        {
+          "title": "先声药业新药SIM0278临床Ⅱ期研究成功，携Almirall授权推进自免领域全球布局",
+          "url": "https://www.pharnexcloud.com/zixun/sx_399953",
+          "score": 4.2,
+          "reasoning": "II期阳性数据叠加既有Almirall授权，但当前增量主要是临床进展，原交易日期及条款待核"
+        }
+      ],
+      "reasoning": "II期阳性数据叠加既有Almirall授权，但当前增量主要是临床进展，原交易日期及条款待核",
+      "verify_todo": [
+        "核查Almirall授权协议签署日期",
+        "核查首付、里程碑上限及潜在总额",
+        "确认本次是否发生新增授权或修订协议"
+      ],
+      "flags": [
+        "historical_transaction",
+        "deal_terms_unverified"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}
