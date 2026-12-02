@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-03",
+  "count": 1,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "87146f80ab615e3c",
+      "title": "默克以113亿美元完成对Bio-Techne的收购",
+      "score": 5.7,
+      "member_ids": [
+        "87146f80ab615e3c"
+      ],
+      "deal_keys": [
+        "bio-techne|merck|life-science-tools"
+      ],
+      "members": [
+        {
+          "title": "默克以113亿美元完成对Bio-Techne的收购",
+          "url": "https://bydrug.pharmcube.com/news/detail/a901330df204adac0f8b396ed43ff621",
+          "score": 5.7,
+          "reasoning": "约113亿美元收购可重塑生命科学工具版图，但为完成交易且发布日期未知"
+        }
+      ],
+      "reasoning": "约113亿美元收购可重塑生命科学工具版图，但为完成交易且发布日期未知",
+      "verify_todo": [
+        "需确认交易公告日期及完成日期",
+        "需区分企业价值、股权购买价和现金对价口径",
+        "需核实是否存在债务、股权对价或调整机制",
+        "需核实交易是否曾以传闻或拟议形式报道"
+      ],
+      "flags": [
+        "date_unknown",
+        "m_and_a",
+        "completed_deal"
+      ]
+    }
+  ]
+}

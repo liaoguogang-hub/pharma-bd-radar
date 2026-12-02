@@ -1,0 +1,26 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-event_report-87146f80.html",
+    "stats": {
+      "body_chars": 3084,
+      "sections": 6,
+      "tables": 1,
+      "boxes": 0,
+      "footnotes": 3,
+      "has_hook": true,
+      "has_end": true,
+      "has_title": true
+    },
+    "problems": [
+      "AI味句式 2 处（真正的）——必须改掉，不是换词而是拆句重写"
+    ],
+    "html_len": 8038,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "默克以113亿美元完成对Bio-Techne的收购",
+    "score": 5.7,
+    "type": "event_report"
+  }
+]
