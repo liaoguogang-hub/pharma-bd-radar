@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-04",
+  "count": 2,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": "ai-medical-device",
+      "lead_id": "57d28b5545c49208",
+      "title": "AI 聊天机器人算不算医疗器械？英国 MHRA 开放 AI 心理健康监管沙盒，并与沙特 SFDA 签署 MoU，AI 医疗器械列入首批合作",
+      "score": 2.7,
+      "member_ids": [
+        "57d28b5545c49208"
+      ],
+      "deal_keys": [
+        "mhra|sfda|ai-medical-device"
+      ],
+      "members": [
+        {
+          "title": "AI 聊天机器人算不算医疗器械？英国 MHRA 开放 AI 心理健康监管沙盒，并与沙特 SFDA 签署 MoU，AI 医疗器械列入首批合作",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/gs_401657",
+          "score": 2.7,
+          "reasoning": "英沙监管方签署AI医疗器械合作MoU，属合作型BD但未披露商业条款"
+        }
+      ],
+      "reasoning": "英沙监管方签署AI医疗器械合作MoU，属合作型BD但未披露商业条款",
+      "verify_todo": [
+        "核查MoU是否涉及产品授权、商业合作或资金安排",
+        "确认双方合作范围、期限及是否具有排他性"
+      ],
+      "flags": [],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "event_report",
+      "cluster_key": "ad109-sleep-apnea",
+      "lead_id": "c35cd39c1883d095",
+      "title": "EVERSANA, Apnimed Partner on Launch Prep for Sleep Apnea Drug AD109",
+      "score": 2.4,
+      "member_ids": [
+        "c35cd39c1883d095"
+      ],
+      "deal_keys": [
+        "apnimed|eversana|ad109"
+      ],
+      "members": [
+        {
+          "title": "EVERSANA, Apnimed Partner on Launch Prep for Sleep Apnea Drug AD109",
+          "url": "https://www.pharmexec.com/view/eversana-apnimed-partner-launch-prep-sleep-apnea-drug-ad109",
+          "score": 2.4,
+          "reasoning": "药物商业化服务合作，未披露费用或权益型条款，规模暂难判断"
+        }
+      ],
+      "reasoning": "药物商业化服务合作，未披露费用或权益型条款，规模暂难判断",
+      "verify_todo": [
+        "核查双方协议期限、服务范围及商业化地域",
+        "确认是否存在首付、服务费、最低采购承诺或排他安排"
+      ],
+      "flags": [],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}
