@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "count": 0,
+  "plan": [],
+  "diagnosis": {
+    "keep_threshold": 6.5,
+    "candidates": 85,
+    "empty_material": 64,
+    "empty_material_pct": 75.29411764705883,
+    "top_score": 6.1,
+    "reason": "no_fallback_candidate"
+  }
+}
