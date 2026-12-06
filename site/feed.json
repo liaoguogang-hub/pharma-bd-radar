@@ -1,6 +1,20 @@
 {
-  "date": "2026-12-06",
-  "count": 0,
-  "posts": [],
-  "all_count": 72
+  "date": "2026-12-07",
+  "count": 1,
+  "posts": [
+    {
+      "rel": "2026/12/07/01-historical_compare-dff0693e.html",
+      "date": "2026-12-07",
+      "title": "70亿美元总额，首付仍未披露",
+      "kicker": "历史对照｜中国创新药BD",
+      "sub": "一则11月初旧交易，被月度审批数据与潜在总金额重新推到台前",
+      "hook": "2026年11月4日，SBP Group与勃林格殷格翰达成一项潜在总额70亿美元的合作，首付款却未披露。金额很大，能直接比较的付款数据却接近空白；这正是该交易最容易被误读的地方。",
+      "chars": 3690,
+      "site_rel": "posts/2026/12/07/01-historical_compare-dff0693e.html",
+      "needs_review": false,
+      "problems": [],
+      "below_threshold": false
+    }
+  ],
+  "all_count": 73
 }

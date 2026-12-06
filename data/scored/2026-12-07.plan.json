@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "count": 1,
+  "plan": [
+    {
+      "type": "historical_compare",
+      "cluster_key": null,
+      "lead_id": "dff0693e8e4ad62f",
+      "title": "244款新药获批临床！49款纳入特殊审评，中生制药与BI达成70亿美元BD合作",
+      "score": 3.5,
+      "member_ids": [
+        "dff0693e8e4ad62f"
+      ],
+      "deal_keys": [
+        "boehringer-ingelheim|sino-biopharm|unclear-pipeline"
+      ],
+      "members": [
+        {
+          "title": "244款新药获批临床！49款纳入特殊审评，中生制药与BI达成70亿美元BD合作",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_402487",
+          "score": 3.5,
+          "reasoning": "70亿美元为潜在总额，首付未披露；素材回顾11月5日旧交易，非近日新签"
+        }
+      ],
+      "reasoning": "70亿美元为潜在总额，首付未披露；素材回顾11月5日旧交易，非近日新签",
+      "verify_todo": [
+        "核对双方公告，确认首付、里程碑安排及70亿美元口径",
+        "确认标的资产和临床阶段，避免把总额误作首付"
+      ],
+      "flags": [
+        "old_news",
+        "upfront_not_disclosed"
+      ]
+    }
+  ]
+}
