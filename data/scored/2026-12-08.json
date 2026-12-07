@@ -1,0 +1,2720 @@
+[
+  {
+    "id": "0752ccf049fcf5d1",
+    "score": 5.3,
+    "dims": {
+      "amount": 0.5,
+      "stage": 0.5,
+      "first_mover": 0.4,
+      "tier": 1.5,
+      "impact": 2.4
+    },
+    "flags": [
+      "multi_deal_roundup",
+      "older_than_7_days"
+    ],
+    "cluster_key": "adc-licensing",
+    "confidence": 0.78,
+    "deal_key": "bayer|hansoh|adc",
+    "upfront_usd": 0,
+    "total_usd": 3100000000,
+    "reasoning": "Bayer与Hansoh达成总额31亿美元ADC交易；首付未披露，发布已超7天",
+    "article_type": "event_report",
+    "verify_todo": [
+      "需查Bayer或Hansoh公告确认31亿美元口径及是否包含里程碑",
+      "需核实明确首付款金额，当前素材仅确认交易总额",
+      "需确认ADC资产名称、临床阶段及交易日期"
+    ],
+    "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+    "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+    "sources": [
+      "biopharmadive_home"
+    ],
+    "content": "An article from News roundup Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends. Published Nov. 30, 2026 Ben Fidler Lead Editor Share Copy link Email LinkedIn X/Twitter Facebook Print License Add us on Google Getty Images Today, a brief rundown of news involving Vertex Pharmaceuticals and Bayer, as well as updates from Johnson & Johnson, Ideaya Biosciences and EQT Healthcare Growth that you may have missed. The Food and Drug Administration has delayed an approval decision on a kidney drug important to the future of Vertex Pharmaceuticals. According to Vertex, the FDA requested new information on povetacicept, a treatment the company has been developing for IgA nephropathy and that was set for a regulatory verdict by Nov. 30. The data Vertex provided was classified as a \"major amendment\" to the company's application and will take additional time to evaluate. The FDA has set a new deadline of Feb. 28. Vertex didn't provide additional details, but analysts at Leerink Partners speculated the delay was related to a citizen's petition that was filed in late October and called on the FDA to require regular monitoring of treatment recipients as a safety precaution. Rival drugs from Otsuka and Vera Therapeutics don’t have such safeguards. Vertex shares fell more than 5% on the news. if (window.dfp_visibility === 'mobile' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid1', [[300, 250], 'fluid'], 'dfp-hybrid1-mobile' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'mobile' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid1-mobile')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid1'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-mobile'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid1-mobile'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); if (window.dfp_visibility === 'desktop' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid2', [[300, 250], 'fluid'], 'dfp-hybrid2-desktop' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'desktop' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid2-desktop')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid2'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-desktop'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid2-desktop'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); Bayer will pay Shanghai-based Hansoh Pharma $150 million up front, and possibly $3.1 billion more, for most ownership rights to an experimental cancer drug. The deal announced Monday is centered around HS-20122, a double-barreled antibody-drug conjugate aimed at the cancer proteins EGFR and c-MET. Hansoh presented Phase 1 data at a medical meeting in October and sees the therapy having the potential to treat “various types of solid tumors,” among them non-small cell lung cancer, according to a statement. The alliance is Hansoh’s sixth cross-border licensing pact since the start of 2025, BioPharma Dive data show. An experimental bispecific antibody Johnson & Johnson inherited in an acquisition has succeeded in a mid-stage study in eczema. J&J said Monday that, when compared to a placebo after 12 weeks, its JNJ-7528 therapy was associated with a statistically significant and “clinically meaningful” increase in the number of patients achieving at least 75% skin clearance. J&J didn’t provide additional details, but said the results support advancement into late-stage testing in eczema and other indications, including asthma. JNJ-7528 targets the inflammatory proteins IL-13 and TSLP and could be dosed as little as once every three months. It was acquired in an $850 million purchase of biotech startup Proteologix. The FDA has accepted an approval application for an experimental cancer drug from Ideaya Biosciences, the company said Monday. Ideaya has been testing its therapy darovasertib alongside crizotinib in people with metastatic uveal melanoma, a rare eye malignancy. In late-stage testing, the combination slowed tumor progression for a median of 6.9 months, versus 3.1 months for investigator’s choice of therapy, and showed an “early trend” towards a survival benefit as well. Ideaya said the FDA isn’t currently planning to hold an advisory committee meeting to evaluate the submission and intends to make a decision by May 30. if (window.dfp_visibility === 'mobile' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid2', [[300, 250], 'fluid'], 'dfp-hybrid2-mobile' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'mobile' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid2-mobile')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid2'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-mobile'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid2-mobile'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); EQT Healthcare Growth, a fund run by private investment firm EQT, has acquired a majority stake in specialty drugmaker Kelso Pharma. EQT didn't disclose any financial terms in a Friday announcement, but said its goal is to help Kelso build its portfolio through \"selective acquisitions and in-licensing\" deals. Kelso has more than a dozen medicines, primarily for endocrine, gastrointestinal and neurological conditions. It was formed in 2021 with the backing of private equity firm Apposite Capital. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print License Filed Under: Biotech",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "c0b95137bcd3108f",
+    "score": 4.0,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.5,
+      "first_mover": 0.4,
+      "tier": 1.5,
+      "impact": 1.3
+    },
+    "flags": [
+      "stale_news",
+      "no_body_material",
+      "amount_undisclosed",
+      "thin_material"
+    ],
+    "cluster_key": "in-vivo-car-t",
+    "confidence": 0.4,
+    "deal_key": "pfizer|verismo|in-vivo-car-t",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "大型药企牵头的体内CAR-T制造平台授权，方向性BD交易，但金额未披露、发布已19.9天，需核实交易时间与条款",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，需补一手材料",
+      "需核实首付与里程碑条款口径",
+      "需确认该授权宣布的原始日期"
+    ],
+    "title": "Pfizer, Verismo Strike Licensing Deals to Push CAR T Manufacturing In Vivo",
+    "url": "https://www.pharmexec.com/view/pfizer-verismo-licensing-deals-car-t-manufacturing-in-vivo",
+    "sources": [
+      "pharmexec_irlp"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "485db512a733fe4d",
+    "score": 4.0,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.8,
+      "first_mover": 0.4,
+      "tier": 1.5,
+      "impact": 1.0
+    },
+    "flags": [
+      "stale_news",
+      "no_body_material",
+      "amount_undisclosed",
+      "multi_deal_digest",
+      "thin_material"
+    ],
+    "cluster_key": "obeldesivir-access",
+    "confidence": 0.4,
+    "deal_key": "gilead|unknown|obeldesivir",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "无偿许可以扩大可及性的交易组，属交易条目但无金额、对手方未明，且为20.9天前内容",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，需补一手材料",
+      "需确认各被许可方名称及协议范围",
+      "需确认宣布日期"
+    ],
+    "title": "Gilead Signs Royalty-Free Licensing Deals to Broaden Access to Obeldesivir",
+    "url": "https://www.pharmexec.com/view/gilead-signs-royalty-free-licensing-deals-broaden-access-obeldesivir",
+    "sources": [
+      "pharmexec_irlp"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "b834c5da284be488",
+    "score": 3.7,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0.4,
+      "tier": 1.5,
+      "impact": 1.8
+    },
+    "flags": [
+      "financial_terms_unverified"
+    ],
+    "cluster_key": "abbvie-halozyme-immunology",
+    "confidence": 0.72,
+    "deal_key": "abbvie|halozyme|immunology-sc-collaboration",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "MNC与药物递送平台开展免疫合作，但素材未披露首付、总额及开发阶段。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "核实合作交易结构、首付、里程碑及总额",
+      "确认文中113亿美元是否为Halozyme市值而非交易金额",
+      "核实项目靶点、临床阶段及双方地域分工"
+    ],
+    "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
+    "url": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "December 7, 2026 10:46 AM EST News Briefing Ab­b­Vie to col­lab­o­rate with Halozyme on im­munol­o­gy; Roche gets lu­pus go-ahead ENDPOINTS Ab­b­Vie, Halozyme en­ter im­munol­o­gy deal: Ab­b­Vie has signed a col­lab­o­ra­tion with Halozyme Ther­a­peu­tics, an $11.3 bil­lion San Diego biotech spe­cial­iz­ing in … Sign up to read this article for free. Get free access to a limited number of articles, plus choose newsletters to get straight to your inbox. SIGN UP LOG IN BECOME A PREMIUM SUBSCRIBER",
+    "summary": "AbbVie, Halozyme enter immunology deal: AbbVie has signed a collaboration with Halozyme Therapeutics, an $11.3 billion San Diego biotech specializing in drug delivery. The two will work on subcutaneous therapies for ...",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "3f22045950963e8e",
+    "score": 3.5,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.8,
+      "first_mover": 0.4,
+      "tier": 1.5,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "stale_news",
+      "no_body_material",
+      "thin_material"
+    ],
+    "cluster_key": "oral-serd",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "监管获批条目，非交易类BD新闻，素材仅标题，且非近日事件",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
+    "url": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
+    "sources": [
+      "biopharmadive_home"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "cceabc5ce1ca406c",
+    "score": 3.4,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0.4,
+      "tier": 1.5,
+      "impact": 1.5
+    },
+    "flags": [
+      "incomplete_deal_details",
+      "roundup"
+    ],
+    "cluster_key": "roche-alzheimers-licensing",
+    "confidence": 0.55,
+    "deal_key": "roche|unspecified|alzheimers-bet",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "周报涉及阿尔茨海默病交易及授权定价议题，但对手方、阶段和金额均缺失。",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "核实周报所指Roche阿尔茨海默病交易的具体对手方及公告日期",
+      "核实相关交易首付、里程碑、总额和临床阶段",
+      "区分近期交易与历史回顾内容"
+    ],
+    "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
+    "url": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "December 5, 2026 06:00 AM EST Weekly Roche’s big Alzheimer’s bet; Drug pric­ing pro­tec­tions in li­cens­ing deals; and more Max Gelman Senior Editor Wel­come back to an­oth­er edi­tion of End­points Week­ly! We hope your Thanks­giv­ing hol­i­day was rest­ful and just what you need­ed. For those who cel­e­brate, we … Sign up to read this article for free. Get free access to a limited number of articles, plus choose newsletters to get straight to your inbox. SIGN UP LOG IN BECOME A PREMIUM SUBSCRIBER",
+    "summary": "Welcome back to another edition of Endpoints Weekly! We hope your Thanksgiving holiday was restful and just what you needed. For those who celebrate, we also wish you a Happy Hanukkah, which started last night. ...",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "cf0f7294b60a64ec",
+    "score": 3.4,
+    "dims": {
+      "amount": 0.3,
+      "stage": 1.5,
+      "first_mover": 0.4,
+      "tier": 0.7,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "stale_news",
+      "no_body_material",
+      "thin_material"
+    ],
+    "cluster_key": "atopic-dermatitis",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "中期临床数据读出，无授权/收购对手方，非交易条目；且已超14天",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材"
+    ],
+    "title": "STAT Plus: Kymera Therapeutics reports mid-stage eczema trial success for would-be Dupixent rival",
+    "url": "https://www.statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival/",
+    "sources": [
+      "stat_biotech"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "eefc8c1a1ceccf26",
+    "score": 3.3,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.8,
+      "first_mover": 0.4,
+      "tier": 1.5,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "stale_news",
+      "no_body_material",
+      "duplicate_topic",
+      "thin_material"
+    ],
+    "cluster_key": "oral-serd",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "同题监管获批的第二篇报道，非交易条目，重复度高、信息增量有限",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材",
+      "与另一条同题报道需去重"
+    ],
+    "title": "STAT Plus: Roche’s potential breast cancer blockbuster drug wins second FDA nod",
+    "url": "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/",
+    "sources": [
+      "stat_biotech",
+      "stat_pharma"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "d6ba3e6549bab07f",
+    "score": 3.0,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 2.0,
+      "tier": 0.7,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "pxt3003-cmt1a",
+    "confidence": 0.93,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "全球首个CMT1A药物获批虽具里程碑意义，但无交易关系，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_402621",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "首页 资讯 摩熵原创 注册审批 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 张鹏 · 新药研发分析师 张 张鹏 新药研发分析师 审核：王正晴 · 药学博士 关注全球创新药研发管线、临床试验进展与注册审批动态；重点分析热门靶点、临床价值与管线竞争格局。累计发布研发分析 102+ 篇。 19小时前 1352 天士力医药集团股份有限公司 近日（12月4日），国家药监局（NMPA）官网显示，天士力的 纳曲芬醇口服液（PXT3003）获批上市，用于治疗腓骨肌萎缩症1A型（CMT1A）。图源：NMPA官网这是全球首个获批用于治疗CMT1A的药物，标志着这一遗传性神经疾病迎来首款获批治疗药物。一、全球首个CMT1A治疗药物获批，III期临床达到积极结果CMT1A是一种遗传性周围神经疾病，主要由PMP22基因重复导致其表达水平异常升高，进而损害神经髓鞘功能，患者可出现进行性肌无力、肌肉萎缩及运动障碍。纳曲芬醇口服液是一款复方制剂，由巴氯芬、盐酸纳曲酮和山梨醇三种成分组成，旨在通过调节PMP22基因表达，改善髓鞘功能，延缓神经损伤进展。与传统的对症治疗不同，该药物将干预重点放在CMT1A的疾病相关机制上。图源：摩熵医药-全球药物研发数据库此次获批主要基于其III期临床研究的积极结果。该研究纳入176例经基因确诊的轻中度CMT1A患者，治疗观察期为15个月，并采用ONLS神经功能限制性量表评估主要疗效。图源：摩熵医药-全球药物研发数据库研究结果显示，纳曲芬醇口服液组ONLS评分较基线平均下降0.268分，而安慰剂组上升0.013分，两组差异具有统计学意义（P=0.0257）。各项敏感性分析也进一步支持了结果的稳健性。这一结果表明，纳曲芬醇口服液有望改善CMT1A患者的神经功能，为这一长期缺乏疾病修饰治疗手段的疾病提供新的治疗选择。二、今年多款新药获批，天士力持续推进创新药研近期，天士力创新药研发接连迎来进展。2026年6月公司中药1.1类新药枣仁宁心滴丸获批上市，成为国内首个精准针对睡眠维持困难及伴有日间功能障碍的创新中药。图源：摩熵医药-全球药物研发数据库从整体研发管线来看，摩熵医药数据库显示，截至目前，天士力已有12款新药获批上市，其中包括6款创新药、2款改良型新药和4款生物类似药。此外，公司还有50款新药处于临床研发及上市申报阶段。其中，5款已申报上市，III期临床阶段超过10款，II期临床阶段超过20款，I期临床阶段超过10款。 天士力医药集团股份有限公司过评汇总分布 可直接点击跳转到数据库免费查看最新数据详细信息 天士力医药集团股份有限公司全球新药研发阶段分布 可直接点击跳转到数据库免费查看最新数据详细信息 图源：摩熵医药-全球药物研发数据库从CMT1A治疗药物纳曲芬醇口服液获批，到枣仁宁心滴丸上市，天士力在化学药与中药创新领域均取得了新的进展，后续管线的临床推进值得关注。参考来源：[1] NMPA官网[2] 摩熵医药（原药融云）数据库扩展阅读：1. 天士力中药1.1类新药青术颗粒NDA获CDE受理，国医大师经验方冲击急性痛风性关节炎市场2. 2026上半年中成药全国医院销售数据TOP30出炉：天士力领跑，独家品种占比超8成，医保成销量分水岭3. 天士力双线突破！中药1.1类创新药枣仁宁心滴丸上市、安体威颗粒报产，剑指百亿睡眠与呼吸市场 天士力医药集团股份有限公司相关推荐 相关靶点： ANGPTL3 C5 PD-L1 PCSK9 PARP CD20 4-1BB AQP4 ROS1 THR-β 相关适应症： 疼痛 2 型糖尿病 恶性肿瘤 非霍奇金淋巴瘤 卒中 晚期实体瘤 实体瘤 胶质母细胞瘤 非小细胞肺癌 肺癌 相关药品： 替莫唑胺 复方丹参滴丸 芪参益气滴丸 甘精胰岛素 维培那肽 人脐带间充质干细胞 rexlemestrocel-L 天士力*点击下方数字查看更多企业相关数据 全球药物研发信息 50条 中国药品审评信息 408条 中国药品批文 289条 药品招投标 10835条 全球临床试验 41条 中国临床试验 126条 一致性评价 46条 美国FDA批准药品 - 医药投融资 - 药物集中采购 - 境内外生产药品备案信息 - 查看更多 *声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。 相关资讯 综合 全球首个乙肝功能性治愈新药贝普若韦生国内获批上市，联合NAS开辟ASO治疗新路径 摩熵医药 2026-11-27 52款新药获批上市 思齐俱乐部 2026-11-11 辉瑞马塔西单抗新适应症获批上市！靶向TFPI每周一次皮下注射，覆盖12岁以上伴抑制物A型B型血友病 摩熵医药 2026-11-09 两款中药新药同日获批！完带汤颗粒国内首家上市，瑞阳制药桃红四物汤颗粒布局妇科经典名方赛道 摩熵医药 2026-11-02 拜耳1类新药阿舒克森片国内获批上市！非心源性缺血性卒中二级预防迎来FXIa抑制剂全新解决方案 摩熵医药 2026-10-28 南京正大天晴左卡尼汀咀嚼片获批上市！斩获国内首仿+首家过评，撬动超6亿元市场 摩熵医药 2026-10-19 一周新药动态：15款新药获批上市！ 药智数据 2026-10-13 83款新药获批上市 药智数据 2026-10-12 九典制药再添重磅品种！盐酸乙哌立松片获批上市，正式切入6亿级中枢性肌松剂赛道 摩熵医药 2026-10-09 金赛药业亮丙瑞林注射乳剂获NMPA批准上市，6个月长效制剂开启晚期前列腺癌ADT「半年一针」时代 摩熵医药 2026-10-09 推荐资讯 齐鲁制药QLC5508突破性疗法双认定！B7-H3 ADC赛道国内领跑，难治食管癌与前列腺癌迎希望 摩熵医药 2026-02-10 默沙东的K药帕博利珠单抗斩获首个卵巢癌适应症，改写铂耐药患者治疗格局！ 摩熵医药 2026-02-12 再鼎医药精神分裂症新药KarXT中国获批上市：临床数据亮眼却股价膝斩，License-in模式遇挑战 摩熵医药 2025-12-26 21亿级脑卒中重磅新药「依达拉奉右莰醇注射用浓溶液」首仿争夺白热化，江苏联环药业等多家药企入局 摩熵医药 2026-01-06 摩熵医药企业版 50亿+条医药数据随时查 7天免费试用 体验产品 医药专题 更多 医药市场研究分析 全球创新药研发概览 全球医药大健康行业投融资数据 国内医药大健康行业政策法规汇总 国内仿制药/生物类似物申报/审批数据分析 国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析 AI 赋能生物医药：应用教程与实践 医药行业AI前沿资讯 医药市场洞察中心 医药市场销售数据分析 · 智能洞察 · 竞争格局监测 2,878亿元 2026年Q3总销售额 6.14%(2026Q3) TOP5企业市场份额 药品销售排行榜 查看完整数据 2025Q4医院化学药销售增速 *按市场份额排序 1 甲氨蝶呤注射液 6.41% 2 克霉唑阴道乳膏 2.39% 3 氯化钠注射液 1.55% 核心能力 医药市场销售数据分析 · 医院、实体药店、网上药店 市场竞争格局分析(靶点、药品类型、ATC大类) 市场动态 市场报告 政策法规 欧盟药品法20年来最大改革见刊：数据保护仍8年，市场保护基础期降到1年，12月23日生效 2026-12-07 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 2026-12-07 凯莱英与合联“协作赋能”的ADC，瞄准80亿美元市场？ 2026-12-07 心血管疾病中成药市场洞察报告 摩熵咨询 33 3 失眠药物研发全景及已上市药物市场竞争格局报告 摩熵咨询 29 71 2026年肝素药物市场表现洞察报告 摩熵咨询 35 95 市场监管总局办公厅关于41批次食品抽检不合格情况的通报 颁布机构：国家市场监督管理总局 2026-11-16 市场监管总局 国家卫生健康委关于将酚丁(酚汀)类、比沙可啶类物质纳入食品中可能添加的非食用物质名录的公告 颁布机构：国家市场监督管理总局 2026-11-07 市场监管总局关于发布 等2项食品补充检验方法的公告 颁布机构：国家市场监督管理总局 2026-11-07 更多信息，请进入医药市场洞察中心查看 // 添加异步 避免页面中new Vue影响js执行 setTimeout(() => { $('.center-card.scdczx-long .list-box.has-tab .tabs .tab-item').click(function () { $('.center-card.scdczx-long .list-box.has-tab .list.actice-list').removeClass('actice-list') $(`.center-card.scdczx-long .list-box.has-tab .list.${this.dataset.id}`).addClass('actice-list') $('.center-card.scdczx-long .list-box.has-tab .tabs .active').removeClass('active') $(this).addClass('active') }) }, 1000); 最新资讯 更多 恒瑞医药1类新药氟唑帕利新增前列腺癌一线适应症，国产PARP抑制剂补上肿瘤版图关键一跃 2026年11月新药月报：244款新药获批临床！49款纳入特殊审评，中生制药与BI达成70亿美元BD合作 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 药企GMP合规审查：SOP变更后，如何识别遗漏条款与模糊表述？ 质量文件编写耗时长、合规溯源难？摩熵AI智能体助力药企QA高效起草 申报资料编目与差距分析：AI对照目录识别已有、待更新、缺失与不适用 国产首个Bcl-2抑制剂出海提速：亚盛医药利沙托克拉拿下‌欧美孤儿药双认定‌，AML全球III期完成入组 2‌026年11月仿制药月报‌：CDE承办289项注册申报，234个品种过评，18款首家，心血管药领跑 中国药品审评 更多 数据来源： 更新时间： getStackedLineChartData(1) 美国FDA批准药品 更多 数据来源： 更新时间： getStackedBarChartData(1) 添加收藏 新建收藏夹 新建收藏夹 取消 确认 下载完整报告 您即将下载以下报告，点击确认后即可下载，如需查看更多报告点击前往摩熵咨询报告大厅 页 PDF 确认下载 更多报告 对不起，您今日剩余下载额度不足，请明日再来！ 返回 对不起！您还未登录！请登录后查看 立即登录",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "c8a63fd63113d056",
+    "score": 3.0,
+    "dims": {
+      "amount": 0,
+      "stage": 2,
+      "first_mover": 0,
+      "tier": 0.7,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "historical_deal"
+    ],
+    "cluster_key": "lundbeck-bexicaserin",
+    "confidence": 0.88,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非近日交易条目；当前内容为此前收购资产的Ⅲ期结果，未披露新的授权或收购事件",
+    "article_type": "historical_compare",
+    "verify_todo": [
+      "需查Lundbeck收购Longboard的原始公告，核对交易总额、首付和交割时间"
+    ],
+    "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+    "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+    "sources": [
+      "biopharmadive_home"
+    ],
+    "content": "An article from Brain drug revival Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. Published Dec. 1, 2026 Jacob Bell Lead Reporter Share Copy link Email LinkedIn X/Twitter Facebook Print License Add us on Google Epilepsy drug developers are testing genetic medicines and more selective mechanisms in an effort to move beyond the field’s longtime treatment playbook. Getty Images An anti-seizure drug at the center of a multibillion-dollar acquisition has now scored positive results in a crucial study that could serve as the foundation for an approval filing. The drug was originally discovered by Arena Pharmaceuticals, a San Diego developer that in 2021 agreed to sell to Pfizer for around $6.7 billion. About two years before that deal, Arena spun out its neuroscience work into a new company, Longboard Pharmaceuticals, which was ultimately bought out by Denmark-based Lundbeck for $2.6 billion. if (window.dfp_visibility === 'mobile' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid1', [[300, 250], 'fluid'], 'dfp-hybrid1-mobile' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'mobile' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid1-mobile')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid1'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-mobile'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid1-mobile'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); if (window.dfp_visibility === 'desktop' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid2', [[300, 250], 'fluid'], 'dfp-hybrid2-desktop' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'desktop' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid2-desktop')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid2'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-desktop'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid2-desktop'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); Lundbeck saw Longboard’s drug, “bexicaserin,” as a promising treatment for a broad series of rare brain disorders characterized by seizures and developmental delays. Lundbeck has estimated these “DEEs” — short for developmental and epileptic encephalopathies — affect roughly 220,000 people in the U.S. While there are a few approved therapies, they’re used only in certain subtypes. A late-stage clinical trial known as “DEEp OCEAN” has been evaluating whether bexicaserin can outperform a placebo at reducing the frequency of seizures associated with these disorders. According to Lundbeck, it did. The company said Tuesday that, over a 15-week treatment period, the number of “countable motor seizures” patients experienced each month had declined 47% in the drug arm but just 4% in the control group. The drug also succeeded on all the trial’s so-called key secondary outcomes, which included safety, tolerability and the percentage of participants with a 50% or greater reduction in countable motor seizures compared to the start of the experiment. Lundbeck has another study, “DEEp SEA,” on track to produce data in early next year. Depending on how those data look, Lundbeck said it plans to submit an approval application to the Food and Drug Administration in the middle of 2027. The new findings both strengthen Lundbeck’s confidence in bexicaserin and “mark a major milestone” on the path to advancing treatments for people living with DEEs, said Tarek Samad, the company’s head of research and development, in a statement. if (window.dfp_visibility === 'mobile' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid2', [[300, 250], 'fluid'], 'dfp-hybrid2-mobile' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'mobile' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid2-mobile')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid2'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-mobile'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid2-mobile'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); Researchers enrolled close to 370 people in DEEp OCEAN, with a wide range of DEEs represented. That makes the positive results not only exciting, but “particularly important,” given the “high unmet need of people living with these severe disorders,” said Ingrid Scheffer, a laureate professor at Australia’s University of Melbourne, in Lundbeck’s statement. Bexicaserin is an oral medicine that activates a specific kind of serotonin receptor, setting off a chain reaction that boosts the brain cells responsible for calming the overexcited neurons that drive seizures. In a note to clients, Jefferies analyst Shan Hama wrote that this mechanism could help differentiate Lundbeck’s drug as well as help it potentially avoid some of the commercial obstacles — like cardiac monitoring and risk mitigation programs — associated with Fintepla, a UCB therapy used to treat two DEEs. While the fresh results “materially” de-risk what the Jefferies team believes is a $1.5 billion to $2 billion peak sales opportunity, Hama noted that investors will want to see more detailed data on safety, study discontinuations and how different DEE subgroups fared. She also described “intensifying” competition from relutrigine, a drug from Praxis Precision Medicines that targets the same broad population and has already demonstrated “compelling efficacy” in testing. Praxis is currently awaiting an FDA approval verdict for relutrigine. “This is a space where competition is undoubtedly heating up,” Hama wrote. Lundbeck shares, which trade on the Copenhagen stock exchange, were up more than 14% Tuesday, to trade at 69.60 Danish Kroner, or about $10.12. Recommended Reading Lundbeck to buy brain drug developer Longboard for $2.6B By Jacob Bell • Oct. 14, 2024 Study data convince Lundbeck to push new migraine drug forward By Jacob Bell • June 5, 2026 Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print License Filed Under: Clinical Trials",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "c0026facf8c5f4fa",
+    "score": 3.0,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.8,
+      "first_mover": 0.4,
+      "tier": 0.7,
+      "impact": 0.8
+    },
+    "flags": [
+      "not_bd",
+      "stale_news",
+      "no_body_material",
+      "pipeline_review",
+      "thin_material"
+    ],
+    "cluster_key": "china-glp-1-pipeline",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "国产GLP-1管线盘点，无具体交易条款，非BD交易条目，21.9天前内容",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "仅有标题，无正文素材",
+      "需确认是否包含可核查的授权交易细节"
+    ],
+    "title": "国产糖尿病创新管线全面升级，GLP-1成增长核心引擎！华东医药、甘李药业、通化东宝等药企密集布局",
+    "url": "https://www.pharnexcloud.com/zixun/sdsl_393814",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "4e0da9f7c23681ec",
+    "score": 2.9,
+    "dims": {
+      "amount": 0,
+      "stage": 2,
+      "first_mover": 0,
+      "tier": 0.5,
+      "impact": 0.4
+    },
+    "flags": [
+      "not_bd",
+      "roundup"
+    ],
+    "cluster_key": "gsk-shingrix-cv",
+    "confidence": 0.85,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；内容为GSK启动Shingrix心血管事件Ⅲ期研究，缺少授权或收购对手方",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
+    "url": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "dfd8c56ec1b620f2",
+    "score": 2.9,
+    "dims": {
+      "amount": 0,
+      "stage": 2,
+      "first_mover": 0.5,
+      "tier": 0.2,
+      "impact": 0.2
+    },
+    "flags": [
+      "not_bd",
+      "older_than_7_days"
+    ],
+    "cluster_key": "summit-ivonescimab",
+    "confidence": 0.98,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为ivonescimab头对头试验结果报道，且发布已超7天",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "STAT Plus: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+    "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
+    "sources": [
+      "stat_biotech"
+    ],
+    "content": "STAT PlusBiotech Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial Ivonescimab is one of the most closely watched drugs in oncology Manage alerts for this article Save this story for later Share this article Lung cancer cellsAdobe By Adam FeuersteinNov. 30, 2026 Adam Feuerstein, a senior writer and biotech columnist, is the author of Adam’s Biotech Scorecard, a subscriber-only newsletter about the crossroads of drug development, business, Wall Street, and biotechnology. Adam Feuerstein[email protected]Adam Feuerstein is a senior writer and biotech columnist, reporting on the crossroads of drug development, business, Wall Street, and biotechnology. He is also a co-host of the weekly biotech podcast The Readout Loud and author of the newsletter Adam’s Biotech Scorecard. You can reach Adam on Signal at stataf.54. Summit Therapeutics said Monday that its experimental drug ivonescimab beat Merck’s mega-blockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China, where ivonescimab was originally developed. In the study known as HARMONi-3, conducted in the U.S. and Europe, ivonescimab combined with chemotherapy reduced the risk of tumor progression or death by 30% in patients with squamous non-small cell lung cancer compared to Keytruda plus chemotherapy, Summit said. Advertisement Ivonescimab plus chemotherapy improved median progression-free survival by four months compared to Keytruda plus chemotherapy, the company said, without disclosing further details. STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus daily coverage and analysis of the biotech sector — by subscribing to STAT+. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In biotechnology, Cancer, Clinical trials, Pharmaceuticals, STAT+ Submit a correction requestReprints Adam Feuerstein Senior Writer, Biotech Adam Feuerstein is a senior writer and biotech columnist, reporting on the crossroads of drug development, business, Wall Street, and biotechnology. He is also a co-host of the weekly biotech podcast The Readout Loud and author of the newsletter Adam’s Biotech Scorecard. You can reach Adam on Signal at stataf.54. STAT+ Newsletter Senior writer Adam Feuerstein's unfiltered, uncompromising analysis on the biotech world Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended The Readout The Readout December 4, 2026 STAT Plus: FDA approves first drug for CNS lymphoma By Meghana Keshavan The Readout The Readout December 3, 2026 STAT Plus: GSK tests Shingrix in heart attack, stroke trial By Meghana Keshavan and Andrew Joseph Advertisement Biotech Biotech December 3, 2026 STAT Plus: Biogen reports mixed outcomes from trials of lupus drug By Adam Feuerstein Adam's Biotech Scorecard Adam's Biotech Scorecard December 3, 2026 STAT Plus: The fragility of ImmunityBio’s brain tumor survival data By Adam Feuerstein Biotech Biotech December 2, 2026 STAT Plus: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million By Andrew Joseph Subscriber Picks STAT Plus: Epic Systems is the house that Judy Faulkner built. She intends to defend it By Casey Ross and Brittany Trang STAT Plus: The U.S. wants faster clinical trials. But first, it needs more willing patients By Margaret Manto STAT Plus: From slashed quality scores to 'Medicare for All,' Medicare Advantage faces regulatory tidal wave By Bob Herman How STAT got inside Epic Systems By Rick Berke Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "c80132be7dba4688",
+    "score": 2.9,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.5,
+      "first_mover": 0.4,
+      "tier": 0.7,
+      "impact": 1.0
+    },
+    "flags": [
+      "stale_news",
+      "no_body_material",
+      "multi_deal_digest",
+      "thin_material"
+    ],
+    "cluster_key": "glp-1-deals",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "问答式GLP-1交易与制造盘点，非单一交易、金额与对手方均未披露；19.9天前内容，需核实是否含近期新交易",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "仅有标题，无正文素材",
+      "需确认文中提到的GLP-1交易各自对手方与金额口径",
+      "需核查发布时间与所述交易发生时间是否一致"
+    ],
+    "title": "Your Questions Answered: GLP-1 Deals, FDA Approvals, and Manufacturing Buildout",
+    "url": "https://www.pharmexec.com/view/your-questions-answered-glp1-deals-fda-approvals-manufacturing-buildout",
+    "sources": [
+      "pharmexec_irlp"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "7b89862f8982d188",
+    "score": 2.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 1.2,
+      "tier": 1.2,
+      "impact": 0.4
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "fluzoparib-parp",
+    "confidence": 0.94,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "国产PARP抑制剂新增适应症获批，但无交易对手方，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "恒瑞医药1类新药氟唑帕利新增前列腺癌一线适应症，国产PARP抑制剂补上肿瘤版图关键一跃",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_402623",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "首页 资讯 摩熵原创 注册审批 恒瑞医药1类新药氟唑帕利新增前列腺癌一线适应症，国产PARP抑制剂补上肿瘤版图关键一跃 恒瑞医药1类新药氟唑帕利新增前列腺癌一线适应症，国产PARP抑制剂补上肿瘤版图关键一跃 张鹏 · 新药研发分析师 张 张鹏 新药研发分析师 审核：王正晴 · 药学博士 关注全球创新药研发管线、临床试验进展与注册审批动态；重点分析热门靶点、临床价值与管线竞争格局。累计发布研发分析 102+ 篇。 18小时前 904 江苏恒瑞医药股份有限公司 氟唑帕利胶囊 前列腺癌 PARP抑制剂 近日（12月4日），NMPA官网显示，恒瑞医药自主研发的1类创新药氟唑帕利胶囊新增适应症获批上市，联合阿比特龙和泼尼松或泼尼松龙，用于同源重组修复基因突变（HRRm）的转移性去势抵抗性前列腺癌（mCRPC）成人患者的一线治疗。图源：NMPA官网这是氟唑帕利首次获批用于前列腺癌治疗，也是其在国内获批的第6项适应症。作为中国首个自主研发并获批上市的PARP抑制剂，此次获批进一步拓展了其临床应用范围。一、III期研究数据公布，联合治疗延长rPFS近5个月氟唑帕利是恒瑞医药自主研发的新型口服PARP抑制剂，于2020年12月首次获批上市。目前，其获批适应症已覆盖卵巢癌、输卵管癌、原发性腹膜癌及HER2阴性乳腺癌等领域，此次进一步拓展至前列腺癌。图源：摩熵医药-全球药物研发数据库此次获批主要基于氟唑帕利联合阿比特龙和泼尼松（AA-P）治疗mCRPC的国际多中心III期临床研究FUZUPRO（SHR3162-III-305）。mCRPC是前列腺癌治疗中的重要阶段，患者在接受雄激素剥夺治疗后，疾病仍持续进展。针对这类患者，进一步延缓疾病进展是临床治疗的重要需求。FUZUPRO研究由复旦大学附属肿瘤医院叶定伟教授担任全球主要研究者，在全球132家研究中心开展，共纳入496例患者，旨在评估氟唑帕利联合AA-P对比安慰剂联合AA-P用于mCRPC一线治疗的有效性和安全性。图源：摩熵医药-全球药物研发数据库2025年7月，该研究达到方案预设的主要终点。2026年美国临床肿瘤学会（ASCO）年会公布的结果显示，截至2025年3月23日：整体人群：联合治疗组中位影像学无进展生存期（rPFS）达到24.8个月，对照组为19.9个月，疾病进展或死亡风险降低29%（HR=0.71）。DNA修复缺陷阳性亚组：联合治疗组中位rPFS达到27.7个月，对照组为13.9个月，疾病进展或死亡风险降低49%（HR=0.51）。这意味着，联合治疗使整体人群中位rPFS延长4.9个月，在DNA修复缺陷阳性亚组中延长13.8个月，显示出更为明显的获益。除国内适应症获批外，氟唑帕利的国际化进程也在推进。2026年10月，欧洲药品管理局（EMA）确认受理氟唑帕利胶囊（Wevdury®）上市许可申请，拟用于联合阿比特龙和泼尼松或泼尼松龙治疗mCRPC成年患者。二、超45款新药获批上市，创新药收入占比超64%氟唑帕利新增前列腺癌一线治疗适应症，是恒瑞医药创新药持续拓展临床应用的又一进展。近年来，公司持续推进创新药研发，逐步形成覆盖多个治疗领域、不同研发阶段的产品管线。据摩熵医药数据库显示，截至目前，恒瑞医药已有超过45款新药在国内获批上市，另有16款新药申请上市；处于III期临床阶段的药物超过30款，II期超过65款，I期达到100款，形成了多层次的创新药研发梯队。 江苏恒瑞医药股份有限公司过评汇总分布 可直接点击跳转到数据库免费查看最新数据详细信息 江苏恒瑞医药股份有限公司全球新药研发阶段分布 可直接点击跳转到数据库免费查看最新数据详细信息 图源：摩熵医药-全球药物研发数据库在研发领域，恒瑞已布局肿瘤、代谢、心血管、免疫及神经科学等方向，并围绕ADC、双特异性抗体、多特异性抗体及蛋白降解剂等技术持续推进创新药研发。与此同时，公司也在加快创新药国际化布局。目前，恒瑞医药产品已在50多个国家实现商业化。近三年来，公司已达成14笔创新药海外业务拓展交易，持续通过自主研发与国际合作拓展海外市场。创新药管线的持续推进，也带动了相关业务收入增长。2026年前三季度，恒瑞医药实现营业收入244.09亿元，同比增长5.26%；归属于上市公司股东的净利润69.23亿元，同比增长20.38%。其中，创新药销售收入达到138.71亿元，同比增长17.05%，占药品销售收入的比重提升至64.59%，已成为公司重要的收入支撑。 结语从氟唑帕利适应症持续拓展，到创新药管线加速推进及海外市场布局，恒瑞医药正逐步扩大创新药产品矩阵。此次前列腺癌一线治疗适应症获批，也进一步丰富了其在肿瘤领域的产品布局。参考来源：[1] NMPA官网[2] 摩熵医药（原药融云）数据库扩展阅读：1. 恒瑞医药瑞坦宁®新适应症获批！覆盖中度致吐性化疗止吐，今年第6款创新药相关进展落地2. 恒瑞医药三季报炸场：归母净利暴增88.92%，创新药持续增长，ADC瑞康曲妥珠单抗第5项适应症获受理3. 恒瑞医药创新药获批新适应症：氟唑帕利联合阿帕替尼治疗乳腺癌显著延长生存期 【江苏恒瑞医药股份有限公司】2025年指数排名 当前排名 第1名 99.5分 摩熵指数 22个 新获批上市药物 13个 新申报上市药物 41个 新进入三期临床 摩熵指数企业榜单TOP5 江苏恒瑞医药股份有限公司 99.5 华润医药集团有限公司 98.17 正大天晴药业集团股份有限公司 97.28 上海复星医药（集团）股份有限公司 96.32 石药控股集团有限公司 95.68 查看摩熵指数完整榜单 江苏恒瑞医药股份有限公司相关推荐 相关靶点： DLL3 BCMA PCSK9 ANGPTL3 IL-23R ESR1 BLyS APRIL PD-1 FGFR1 相关适应症： 胃癌 免疫系统疾病 高血压 哮喘 缺血性卒中 肿瘤 2 型糖尿病 小细胞肺癌 重度抑郁症 银屑病 相关药品： 罗哌卡因 替格瑞洛 紫杉醇 贝伐珠单抗 环孢素 瑞康曲妥珠单抗 甲苯磺酸瑞马唑仑 胰岛素 恩美曲妥珠单抗 林普利塞 氟唑帕利*点击下方数字查看更多药品相关数据 全球药物研发信息 1条 中国药品审评信息 48条 中国药品批文 1条 药品招投标 91条 全球临床试验 49条 中国临床试验 96条 一致性评价 - 美国FDA批准药品 - 查看更多 恒瑞医药*点击下方数字查看更多企业相关数据 全球药物研发信息 253条 中国药品审评信息 3161条 中国药品批文 233条 药品招投标 28188条 全球临床试验 850条 中国临床试验 1579条 一致性评价 82条 美国FDA批准药品 - 医药投融资 - 药物集中采购 - 境内外生产药品备案信息 - 查看更多 *声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。 相关资讯 综合 国内首个！恒瑞1类新药，再获批前列腺癌一线治疗 摩熵医药 2026-12-06 3期成功但不足以支持申报，大跌60% 精准药物 2026-12-02 拉近两种蛋白，能让药物更有选择地抑制前列腺癌细胞吗？新一代RIPTAC公布临床前数据 九洲药业 2026-11-30 信达生物：布局PSMA/CD46、CD79b/CD19双毒素ADC 医药笔记 2026-11-27 强生全球首创 ADC 新药首次在国内启动临床 丁香园 Insight 数据库 2026-11-26 重磅｜晶核生物 自主研发的“PSMA双分子多肽脲衍生物核药”成果，获美国发明专利授权！ 晶核生物Bivision 2026-11-25 安斯泰来裁员，N+6变N+3 医药经济人 2026-11-25 从“一刀切”到“按分子分型用药”——前列腺癌精准治疗时代，科医联创检测服务全览丨附下载 科医联创 2026-11-25 177Lu-PSMA 放射性配体疗法治疗前列腺癌的临床实践专家共识（2026 年版） 核言阅舍 2026-11-22 恒瑞医药双线突破：海曲泊帕申报肝病新适应症，瑞坦宁获批预防中度致吐化疗【AI生成】 蒲公英资讯 2026-11-20 推荐资讯 人福药业进军OAB领域！米拉贝隆缓释片仿制申请获受理，泌尿仿制药赛道再掀热潮 摩熵医药 2026-02-10 再鼎医药精神分裂症新药KarXT中国获批上市：临床数据亮眼却股价膝斩，License-in模式遇挑战 摩熵医药 2025-12-26 华润三九火力全开！热门仿制药阿达帕林凝胶获批上市并过评，经典名方桃核承气汤颗粒国内首获批 摩熵医药 2026-03-04 东阳光药业富马酸伏诺拉生片获批上市！专利悬崖倒计时，35家药企抢滩超8亿P-CAB市场 摩熵医药 2026-02-03 摩熵医药企业版 50亿+条医药数据随时查 7天免费试用 体验产品 医药专题 更多 医药市场研究分析 全球创新药研发概览 全球医药大健康行业投融资数据 国内医药大健康行业政策法规汇总 国内仿制药/生物类似物申报/审批数据分析 国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析 AI 赋能生物医药：应用教程与实践 医药行业AI前沿资讯 医药市场洞察中心 医药市场销售数据分析 · 智能洞察 · 竞争格局监测 2,878亿元 2026年Q3总销售额 6.14%(2026Q3) TOP5企业市场份额 药品销售排行榜 查看完整数据 2025Q4医院化学药销售增速 *按市场份额排序 1 甲氨蝶呤注射液 6.41% 2 克霉唑阴道乳膏 2.39% 3 氯化钠注射液 1.55% 核心能力 医药市场销售数据分析 · 医院、实体药店、网上药店 市场竞争格局分析(靶点、药品类型、ATC大类) 市场动态 市场报告 政策法规 欧盟药品法20年来最大改革见刊：数据保护仍8年，市场保护基础期降到1年，12月23日生效 2026-12-07 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 2026-12-07 凯莱英与合联“协作赋能”的ADC，瞄准80亿美元市场？ 2026-12-07 心血管疾病中成药市场洞察报告 摩熵咨询 33 3 失眠药物研发全景及已上市药物市场竞争格局报告 摩熵咨询 29 71 2026年肝素药物市场表现洞察报告 摩熵咨询 35 95 市场监管总局办公厅关于41批次食品抽检不合格情况的通报 颁布机构：国家市场监督管理总局 2026-11-16 市场监管总局 国家卫生健康委关于将酚丁(酚汀)类、比沙可啶类物质纳入食品中可能添加的非食用物质名录的公告 颁布机构：国家市场监督管理总局 2026-11-07 市场监管总局关于发布 等2项食品补充检验方法的公告 颁布机构：国家市场监督管理总局 2026-11-07 更多信息，请进入医药市场洞察中心查看 // 添加异步 避免页面中new Vue影响js执行 setTimeout(() => { $('.center-card.scdczx-long .list-box.has-tab .tabs .tab-item').click(function () { $('.center-card.scdczx-long .list-box.has-tab .list.actice-list').removeClass('actice-list') $(`.center-card.scdczx-long .list-box.has-tab .list.${this.dataset.id}`).addClass('actice-list') $('.center-card.scdczx-long .list-box.has-tab .tabs .active').removeClass('active') $(this).addClass('active') }) }, 1000); 最新资讯 更多 恒瑞医药1类新药氟唑帕利新增前列腺癌一线适应症，国产PARP抑制剂补上肿瘤版图关键一跃 2026年11月新药月报：244款新药获批临床！49款纳入特殊审评，中生制药与BI达成70亿美元BD合作 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 药企GMP合规审查：SOP变更后，如何识别遗漏条款与模糊表述？ 质量文件编写耗时长、合规溯源难？摩熵AI智能体助力药企QA高效起草 申报资料编目与差距分析：AI对照目录识别已有、待更新、缺失与不适用 国产首个Bcl-2抑制剂出海提速：亚盛医药利沙托克拉拿下‌欧美孤儿药双认定‌，AML全球III期完成入组 2‌026年11月仿制药月报‌：CDE承办289项注册申报，234个品种过评，18款首家，心血管药领跑 中国药品审评 更多 数据来源： 更新时间： getStackedLineChartData(1) 美国FDA批准药品 更多 数据来源： 更新时间： getStackedBarChartData(1) 添加收藏 新建收藏夹 新建收藏夹 取消 确认 下载完整报告 您即将下载以下报告，点击确认后即可下载，如需查看更多报告点击前往摩熵咨询报告大厅 页 PDF 确认下载 更多报告 对不起，您今日剩余下载额度不足，请明日再来！ 返回 对不起！您还未登录！请登录后查看 立即登录",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "8544e9592b60193c",
+    "score": 2.8,
+    "dims": {
+      "amount": 0,
+      "stage": 2,
+      "first_mover": 0,
+      "tier": 0.5,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "summit-ivonescimab",
+    "confidence": 0.96,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；围绕ivonescimabⅢ期结果及研发疑问展开，没有交易对手方",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Four burning questions after Summit's positive global study",
+    "url": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Summit Therapeutics is one step closer to finding out whether its much-ballyhooed experimental cancer drug will live up to all the hype. The biotech achieved a positive Phase 3 readout for ivonescimab ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "047983985715731a",
+    "score": 2.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0.8,
+      "first_mover": 1,
+      "tier": 0.5,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "thin_material"
+    ],
+    "cluster_key": "ptk7-fap-adc",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；报道双抗ADC获批临床及仿制药过评，未出现授权或收购关系",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "华海药业全球首创PTK7/FAP双抗ADC「HB0085」获批临床入局晚期实体瘤，两款仿制药同步过评",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_400843",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "06cd70cff36d5e0a",
+    "score": 2.8,
+    "dims": {
+      "amount": 0,
+      "stage": 1,
+      "first_mover": 0,
+      "tier": 0.5,
+      "impact": 1.3
+    },
+    "flags": [
+      "not_bd",
+      "landscape",
+      "thin_material"
+    ],
+    "cluster_key": "china-small-rna",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非具体交易条目；盘点国产小核酸重点企业、管线及BD交易，适合赛道综述但非单笔新闻",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "需提取文中近期交易的首付、总额、资产和交易日期"
+    ],
+    "title": "2026年我国小核酸药物重点企业盘点：12家龙头管线、技术平台与BD交易全景",
+    "url": "https://www.pharnexcloud.com/zixun/sd_400258",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "8148fa25152b6469",
+    "score": 2.7,
+    "dims": {
+      "amount": 0,
+      "stage": 2,
+      "first_mover": 0,
+      "tier": 0.4,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "roundup"
+    ],
+    "cluster_key": "gsk-shingrix-cv",
+    "confidence": 0.98,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；核心为Shingrix心血管适应症试验及多项研发新闻，未涉及BD事件",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "STAT Plus: GSK tests Shingrix in heart attack, stroke trial",
+    "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
+    "sources": [
+      "stat_biotech",
+      "stat_pharma"
+    ],
+    "content": "STAT PlusNewsletterThe Readout GSK tests Shingrix in heart attack, stroke trial Moderna brings AI infrastructure back in-house, Biogen posts mixed lupus drug trial results, and more biotech news Manage alerts for this article Save this story for later Share this article Sang Tan/AP By Meghana Keshavan and Andrew JosephDec. 3, 2026 Meghana Keshavan[email protected]Meghana Keshavan covers biotech and contributes to The Readout newsletter.Andrew Joseph[email protected]Andrew covers the biopharma industry, scientific research, and public health across the continent. You can reach Andrew confidentially on Signal at drewqjoseph.71. Want to stay on top of the science and politics driving biotech today? Sign up to get our biotech newsletter in your inbox. It’s been torrential here in SoCal, which suits my general mien these days.Advertisement Biogen posts mixed results in lupus drug trials Biogen reported mixed outcomes this morning from late-stage clinical trials evaluating an experimental immunology drug seen as one of the biotech’s most important growth drivers. STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus in-depth analysis, newsletters, premium events, and news alerts. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In biotech, biotechnology, Clinical trials, drug development, Drug prices, research, Vaccines Submit a correction requestReprints Meghana Keshavan Biotech Correspondent Meghana Keshavan covers biotech and contributes to The Readout newsletter. Andrew Joseph Europe Correspondent Andrew covers the biopharma industry, scientific research, and public health across the continent. You can reach Andrew confidentially on Signal at drewqjoseph.71. Newsletter Your morning rundown of the science, politics, and money driving biotech today Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended The Readout The Readout December 7, 2026 STAT Plus: Lilly’s triple-G drug beats Zepbound head-to-head By Meghana Keshavan and Elaine Chen The Readout The Readout December 4, 2026 STAT Plus: FDA approves first drug for CNS lymphoma By Meghana Keshavan Advertisement Biotech Biotech December 3, 2026 STAT Plus: Biogen reports mixed outcomes from trials of lupus drug By Adam Feuerstein Adam's Biotech Scorecard Adam's Biotech Scorecard December 3, 2026 STAT Plus: The fragility of ImmunityBio’s brain tumor survival data By Adam Feuerstein Biotech Biotech December 2, 2026 STAT Plus: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million By Andrew Joseph Subscriber Picks STAT Plus: Epic Systems is the house that Judy Faulkner built. She intends to defend it By Casey Ross and Brittany Trang How STAT got inside Epic Systems By Rick Berke STAT Plus: Men popularized longevity. Women may be the first to benefit By Sarah Todd STAT Plus: The U.S. wants faster clinical trials. But first, it needs more willing patients By Margaret Manto I was a Theranos whistleblower. In ‘You Can See Everything,’ Elizabeth Holmes is still lying By Tyler Shultz Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "8fca76533f862ace",
+    "score": 2.6,
+    "dims": {
+      "amount": 0,
+      "stage": 1,
+      "first_mover": 0,
+      "tier": 0.5,
+      "impact": 1.1
+    },
+    "flags": [
+      "not_bd",
+      "landscape",
+      "thin_material"
+    ],
+    "cluster_key": "china-small-rna",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非具体交易条目；为国产小核酸275条管线的行业盘点，可作赛道背景材料",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "需确认文章是否包含可单独识别的近期授权交易"
+    ],
+    "title": "国产小核酸药物总览与重点管线盘点：275条管线竞速！6款已冲进III期临床",
+    "url": "https://www.pharnexcloud.com/zixun/sd_400257",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "3ec8ee860ece6ce4",
+    "score": 2.6,
+    "dims": {
+      "amount": 0,
+      "stage": 1.5,
+      "first_mover": 0.3,
+      "tier": 0.5,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "thin_material"
+    ],
+    "cluster_key": "gadolinium-contrast-agent",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为HRS-9231申报上市及国产含钆造影剂研发进展，未涉及BD",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "恒瑞医药1类新药HRS-9231申报上市！钆剂量降60%仍不输钆布醇，国产含钆造影剂首次破局",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_400252",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "38c6f6ce6c3f1ee4",
+    "score": 2.6,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.8,
+      "first_mover": 0.4,
+      "tier": 0.7,
+      "impact": 0.4
+    },
+    "flags": [
+      "not_bd",
+      "stale_news",
+      "no_body_material",
+      "thin_material"
+    ],
+    "cluster_key": "lgmd-approval",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "监管获批条目，无交易对手方，非BD新闻；且为13.9天前旧闻，不足以支撑成稿",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "发布日期与内容时效需复核"
+    ],
+    "title": "FDA approves BridgeBio muscular dystrophy drug",
+    "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
+    "sources": [
+      "biopharmadive_home",
+      "stat_biotech",
+      "stat_pharma"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "97f6fbedeb188a1d",
+    "score": 2.5,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0,
+      "first_mover": 0.4,
+      "tier": 0.5,
+      "impact": 1.3
+    },
+    "flags": [
+      "non_pharma_mna"
+    ],
+    "cluster_key": "fabric-plushcare-acquisition",
+    "confidence": 0.78,
+    "deal_key": "fabric|plushcare|telehealth-care",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "虽为收购交易，但属于远程医疗服务整合，与药物BD关联度较低。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "核实收购价格、支付结构及业务范围",
+      "确认是否涉及药品或研发资产"
+    ],
+    "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
+    "url": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "Aniq Rahman, Fabric CEO December 7, 2026 01:28 PM EST DealsHealth Tech Tele­health start­up Fab­ric’s lat­est ac­qui­si­tion push­es it in­to new ter­ri­to­ry Shelby Livingston Health tech correspondent Fab­ric an­nounced last week that it had ac­quired fel­low vir­tu­al care com­pa­ny Plush­Care. The deal, which closed at the end of Ju­ly, marks Fab­ric’s sixth … Sign up to read this article for free. Get free access to a limited number of articles, plus choose newsletters to get straight to your inbox. SIGN UP LOG IN BECOME A PREMIUM SUBSCRIBER",
+    "summary": "Fabric announced last week that it had acquired fellow virtual care company PlushCare. The deal, which closed at the end of July, marks Fabric’s sixth acquisition, and its largest to date by price, Fabric CEO ...",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "4117f794ece98de9",
+    "score": 2.5,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.7,
+      "impact": 1.8
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "denali-zafinofusp-alfa",
+    "confidence": 0.9,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "早期临床阳性结果及申报计划，无交易对手方，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
+    "url": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "An experimental rare disease drug from Denali Therapeutics succeeded in a small open-label trial, the biotech said Monday morning, setting up a likely FDA submission next year. Denali said the program, known as zafinofusp alfa ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "d00ac786fcc5e6c0",
+    "score": 2.5,
+    "dims": {
+      "amount": 0,
+      "stage": 1,
+      "first_mover": 0,
+      "tier": 0.5,
+      "impact": 1
+    },
+    "flags": [
+      "not_bd",
+      "landscape",
+      "thin_material"
+    ],
+    "cluster_key": "china-small-rna",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非具体交易条目；为国产小核酸龙头和重点管线概览，与同组文章内容高度重叠",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "需确认是否包含独立于同组文章的新增交易信息"
+    ],
+    "title": "小核酸浪头上的百种姿态——我国小核酸药物龙头企业与重点管线盘点",
+    "url": "https://www.pharnexcloud.com/zixun/sd_400259",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "651b92c1cf05da3d",
+    "score": 2.5,
+    "dims": {
+      "amount": 0,
+      "stage": 1.5,
+      "first_mover": 0.3,
+      "tier": 0.4,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "older_than_7_days",
+      "thin_material"
+    ],
+    "cluster_key": "baloxavir-marboxil",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为流感创新药获批上市报道，未显示授权或收购关系，且非近日新闻",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "先声药业/安帝康生物1类创新药氘玛巴洛沙韦片获批上市：PA抑制剂单次口服，覆盖12岁及以上流感人群",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_399951",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "cc8419d64e272a4f",
+    "score": 2.5,
+    "dims": {
+      "amount": 0,
+      "stage": 0.5,
+      "first_mover": 0,
+      "tier": 0.4,
+      "impact": 1.6
+    },
+    "flags": [
+      "not_bd",
+      "landscape",
+      "title_only",
+      "older_than_7_days",
+      "thin_material"
+    ],
+    "cluster_key": "insomnia-drug-landscape",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非具体交易条目；为失眠药物靶点和管线综述，可作赛道背景但非近期BD新闻",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "失眠药物的分类与研发情况：靶点、代表品种与管线全景梳理",
+    "url": "https://www.pharnexcloud.com/zixun/sd_397901",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "4e9a7a1c66c9ac4f",
+    "score": 2.5,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.8,
+      "first_mover": 0.4,
+      "tier": 0.7,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "stale_news",
+      "no_body_material",
+      "thin_material"
+    ],
+    "cluster_key": "duchenne-regulatory",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "监管否决条目，非交易类新闻，17.9天前旧闻且无正文素材",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材"
+    ],
+    "title": "STAT Plus: FDA rejects Capricor Therapeutics’ Duchenne therapy, a decision that was a long time coming",
+    "url": "https://www.statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy/",
+    "sources": [
+      "stat_biotech"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "bbe653e82ced9e4a",
+    "score": 2.5,
+    "dims": {
+      "amount": 0.3,
+      "stage": 0.8,
+      "first_mover": 0.4,
+      "tier": 0.7,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "no_body_material",
+      "unknown_date",
+      "thin_material"
+    ],
+    "cluster_key": "aml-approval-cn",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "临床批件获批信息，无交易对手方，非交易条目，发布日期未知",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材",
+      "发布日期未知"
+    ],
+    "title": "正大天晴1类新药获批临床，针对急性白血病丨产业新闻",
+    "url": "https://www.phirda.com/artilce_44410.html?module=trackingCodeGenerator",
+    "sources": [
+      "phirda_industry"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "477a37661d510b97",
+    "score": 2.4,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.8,
+      "impact": 1.6
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "retatrutide-obesity",
+    "confidence": 0.95,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "详述retatrutide临床结果，但未涉及授权、收购或合作，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+    "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+    "sources": [
+      "biopharmadive_deals",
+      "biopharmadive_home"
+    ],
+    "content": "An article from Dive Brief // Obesity drugs Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. Published Dec. 7, 2026 Jonathan Gardner Senior Reporter Share Copy link Email LinkedIn X/Twitter Facebook Print License Add us on Google Glucose-dependent insulinotropic peptide, or GIP, is a gut hormone that's become a target of obesity drug developers. Getty Images Dive Brief: Eli Lilly’s experimental three-pronged obesity drug retatrutide spurred more weight loss than its marketed medicine Zepbound in a head-to-head trial, demonstrating what one analyst referred to as “best-ever” findings among the lucrative class of GLP-1 therapies. The new results represent the latest victory in late-stage testing for retatrutide, a drug Lilly is preparing to bring to U.S. regulators. The Indiana-based drugmaker intends to file an application by the end of March 2027, putting it well ahead of rivals like Novo that are developing similar treatments. Launching retatrutide could help Lilly further cement an already commanding lead in the obesity field. Zepbound, which is sold as Mounjaro for diabetes, is now booking more than $5 billion in sales per quarter. Leerink Partners analyst David Risinger on Monday predicted that annual retatrutide sales could reach $15 billion by 2032. if (window.dfp_visibility === 'mobile' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid1', [[300, 250], 'fluid'], 'dfp-hybrid1-mobile' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'mobile' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid1-mobile')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid1'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-mobile'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid1-mobile'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); if (window.dfp_visibility === 'desktop' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid2', [[300, 250], 'fluid'], 'dfp-hybrid2-desktop' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'desktop' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid2-desktop')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid2'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-desktop'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid2-desktop'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); Dive Insight: Prior to Monday, retatrutide had already aced most of the tests that Lilly has put it through. Still, the head-to-head trial against Zepbound represented an important challenge, as clearly showing superior weight loss could boost retatrutide’s sales potential. Zepbound and Novo’s weight loss drugs Wegovy and Saxenda work by manipulating types of gut hormones called incretins that control insulin and blood sugar around mealtime. Wegovy and Saxenda affect one hormone called GLP-1, while Zepbound acts on GLP-1 as well as a second target known as GIP. Retatrutide is known as a “triple-G” drug because it involves a third hormone named glucagon. Lilly’s “TRIUMPH-5” trial enrolled 863 people with obesity and, in some cases, diabetes. They were randomized to receive the highest dose of Zepbound or retatrutide they could tolerate and tracked for 80 weeks to measure weight loss. Across the entire population, people who took retatrutide as planned for the full evaluation period lost 26% of their body weight, compared with 20% for Zepbound. Retatrutide recipients without diabetes lost 29% of their weight, versus 24% for those on Zepbound. Enrollees with obesity and diabetes saw weight loss totals of 23% and 17%, respectively, on retatrutide or Zepbound. People who got retatrutide reported more side effects, including gastrointestinal issues like nausea, diarrhea and vomiting that are common with GLP-1 drugs. Additionally, 8% of retatrutide recipients stopped treatment, compared with 4% of people taking Zepbound, although Leerink’s Risinger still described the “triple-G” drug’s dropout rates as low. Would-be competitors to retatrutide are far behind. A drug Novo in-licensed from United Laboratories succeeded in a Phase 2 trial in China earlier this year. A separate Novo triple-acting treatment — which works on another hormone called amylin instead of glucagon — is also in Phase 2. Hengrui Pharma and partner Kailera Therapeutics, meanwhile, have completed a short Phase 1 dosing trial of their therapy in China. While early, the results suggested their drug could potentially stimulate more weight loss than retatrutide. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print License Filed Under: Pharma, Clinical Trials",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "463594d50e82ccd1",
+    "score": 2.3,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.8,
+      "impact": 1.5
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "retatrutide-obesity",
+    "confidence": 0.94,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "肥胖药头对头临床数据报道，无交易对手方，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
+    "url": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Eli Lilly’s triple agonist retatrutide already looked better than its established shot Zepbound on a cross-trial basis. Data released Monday put this on an official footing. While Lilly is the biggest name in obesity and ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "eb036329828a821e",
+    "score": 2.3,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 1.2,
+      "tier": 0.7,
+      "impact": 0.4
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "cns-lymphoma-approval",
+    "confidence": 0.94,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "CNS淋巴瘤首个药物获批具监管里程碑意义，但无交易，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "STAT Plus: FDA approves first drug for CNS lymphoma",
+    "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/",
+    "sources": [
+      "stat_biotech",
+      "stat_pharma"
+    ],
+    "content": "STAT PlusNewsletterThe Readout FDA approves first drug for CNS lymphoma Psychedelics near FDA approval, the unregulated exosome beauty industry, and more biotech news Manage alerts for this article Save this story for later Share this article Adobe By Meghana KeshavanDec. 4, 2026 Biotech Correspondent Meghana Keshavan[email protected]Meghana Keshavan covers biotech and contributes to The Readout newsletter. Want to stay on top of the science and politics driving biotech today? Sign up to get our biotech newsletter in your inbox. Here’s how I know I’m old: When I first started writing about psychedelics, they were stigmatized and hush. Now, the U.S. health care system is planning a clinical infrastructure around their potential deployment.Advertisement Psychedelics are set to go mainstream. Then what? With Compass Pathways’ psilocybin treatment potentially nearing FDA approval, drugmakers and mental health clinics are grappling with the practicalities of bringing psychedelics mainstream. The infrastructure built around Spravato, Johnson & Johnson’s esketamine-based antidepressant, could serve as a springboard for the industry. STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus in-depth analysis, newsletters, premium events, and news alerts. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In biotechnology, drug development, Drug prices, FDA, Pharmaceuticals, rare diseases, research Submit a correction requestReprints Meghana Keshavan Biotech Correspondent Meghana Keshavan covers biotech and contributes to The Readout newsletter. Newsletter Understand how science, health policy, and medicine shape the world every day Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended The Readout The Readout December 7, 2026 STAT Plus: Lilly’s triple-G drug beats Zepbound head-to-head By Meghana Keshavan and Elaine Chen The Readout The Readout December 3, 2026 STAT Plus: GSK tests Shingrix in heart attack, stroke trial By Meghana Keshavan and Andrew Joseph Advertisement Biotech Biotech December 3, 2026 STAT Plus: Biogen reports mixed outcomes from trials of lupus drug By Adam Feuerstein Adam's Biotech Scorecard Adam's Biotech Scorecard December 3, 2026 STAT Plus: The fragility of ImmunityBio’s brain tumor survival data By Adam Feuerstein Biotech Biotech December 2, 2026 STAT Plus: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million By Andrew Joseph Subscriber Picks STAT Plus: Epic Systems is the house that Judy Faulkner built. She intends to defend it By Casey Ross and Brittany Trang How STAT got inside Epic Systems By Rick Berke STAT Plus: Men popularized longevity. Women may be the first to benefit By Sarah Todd STAT Plus: The U.S. wants faster clinical trials. But first, it needs more willing patients By Margaret Manto I was a Theranos whistleblower. In ‘You Can See Everything,’ Elizabeth Holmes is still lying By Tyler Shultz Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "b5ddd771c2dc7d31",
+    "score": 2.3,
+    "dims": {
+      "amount": 0,
+      "stage": 1.5,
+      "first_mover": 0.3,
+      "tier": 0.3,
+      "impact": 0.2
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "older_than_7_days",
+      "thin_material"
+    ],
+    "cluster_key": "cogent-stomach-cancer",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为Cogent药物获批新闻，未涉及授权或收购，且发布已超7天",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "STAT Plus: FDA approves Cogent’s drug for rare stomach cancer",
+    "url": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/",
+    "sources": [
+      "stat_biotech",
+      "stat_pharma"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "50aa6d487626f4d1",
+    "score": 2.3,
+    "dims": {
+      "amount": 0,
+      "stage": 0.5,
+      "first_mover": 0,
+      "tier": 0.4,
+      "impact": 1.4
+    },
+    "flags": [
+      "not_bd",
+      "landscape",
+      "title_only",
+      "older_than_7_days",
+      "thin_material"
+    ],
+    "cluster_key": "insomnia-drug-landscape",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非具体交易条目；为失眠药研发和竞争格局报告，与同组文章重叠且非近日新闻",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "需确认是否包含近期授权或收购案例及具体交易要素"
+    ],
+    "title": "失眠药物研发全景及已上市药物市场竞争格局报告",
+    "url": "https://www.pharnexcloud.com/zixun/sd_397903",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "bec238d95b8729e6",
+    "score": 2.2,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.7,
+      "impact": 1.5
+    },
+    "flags": [
+      "not_bd",
+      "roundup"
+    ],
+    "cluster_key": "global-rd-weekly-review",
+    "confidence": 0.91,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "全球研发进展周报以临床和监管事件为主，未形成具体交易，属非交易条目。",
+    "article_type": "landscape_review",
+    "verify_todo": [],
+    "title": "2026年第48周11.23-11.29全球创新药研发概览",
+    "url": "https://www.pharnexcloud.com/zixun/bg_401799",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "首页 资讯 摩熵原创 医药洞见 2026年第48周11.23-11.29全球创新药研发概览 2026年第48周11.23-11.29全球创新药研发概览 周凯 · 产业与市场分析师 周 周凯 产业与市场分析师 审核：孙浩 · 特许金融分析师（CFA） 聚焦医药市场规模、产业链与竞争格局研究；长期跟踪院内销售数据、企业经营表现与重点赛道变化。累计发布市场分析报告 150+ 篇。 2026/12/04 3431 四川百利天恒药业股份有限公司 氘可来昔替尼 德莫奇单抗 纳武利尤单抗 苏州宜联生物医药有限公司 摩熵咨询医药行业观察周报（2026.11.23-2026.11.29） 摩熵咨询医药行业观察周报（2026.11.23-2026.11.29） *本文内容节选自摩熵咨询医药行业观察周报（2026.11.23-2026.11.29），若您对全文感兴趣，欢迎下载完整报告！ 摩熵咨询 仿制药 行业政策法规 创新药/改良型新药 33页 免费下载 1.4.1 本周全球TOP10创新药研发进展（1）宜联生物1类新药拟纳入突破性疗法11月23日，CDE官网公示，宜联生物1类新药YL202拟纳入突破性治疗，适应症为用于治疗含铂化疗和PD-(L)1抑制剂治疗失败的复发或转移性宫颈癌。这也是YL202第二项突破疗法认证，此前已经获得既往经一线治疗的不可手术的局部晚期、复发或转移性黑色素瘤的突破疗法认证。YL202（BNT326）是宜联生物基于TMALIN平台所设计的一款靶向HER3的在研抗体偶联药物（ADC）。2023年10月，BioNTech与宜联生物达成一项超10.7亿美元的授权合作，获得YL202在中国内地、香港和澳门之外全球其它地区的开发、制造和商业化的独家权利。在国内，宜联生物正在开展YL202治疗非鳞状非小细胞肺癌、 HR阳性/HER2阴性乳腺癌的Ⅲ期临床试验，以及针对卵巢上皮癌、非小细胞肺癌、头颈部鳞状细胞癌、结直肠癌、胃癌、宫颈癌、三阴性乳腺癌、HER2低表达乳腺癌等的Ⅱ期临床。（2）艾伯维乌帕替尼新适应症获FDA批准11月23日，艾伯维宣布，FDA已批准 RINVOQ® （乌帕替尼；15毫克，每日一次）用于治疗 12岁及以上成人和儿童的非节段型白癜风（NSV）。本次获批使得 RINVOQ成为美国首个也是目前唯一一个获得FDA批准的用于治疗非节段型白癜风的全身性疗法。此次批准新适应症的依据是Viti-Up III期临床试验结果。乌帕替尼是一款选择性JAK抑制剂，目前已在全球获批特应性皮炎、银屑病关节炎、溃疡性结直肠炎、克罗恩病等适应症。（3）武田自免新药泽索昔替尼片在中国申报上市11月25日，武田制药宣布，中国国家药品监督管理局药品审评中心已受理 zasocitinib（泽索昔替尼）用于治疗成人中重度斑块状银屑病的新药上市申请。泽索昔替尼是一种在研、新一代、高选择性且强效的口服酪氨酸激酶2（TYK2）抑制剂，在斑块状银屑病Ⅲ期研究中展现出快速、持久且一致的皮损清除效果。此前，武田已向FDA、EMA递交泽索昔替尼同适应症的上市申请。该申请基于泽索昔替尼针对中重度斑块状银屑病（PsO）成人患者的三项关键性III期LATITUDE PsO 3001、3002和3003研究数据。（4）ALK/ROS1双重抑制剂创新药氘洛拉替尼申请上市获受理11月26日，CDE官网公示，塔吉瑞生物的1类新药氘洛拉替尼片上市申请获得受理，拟定适应症为：本品单药适用于间变性淋巴瘤激酶（ALK）阳性的局部晚期或转移性非小细胞肺癌（NSCLC）患者的治疗。氘洛拉替尼（研发代号TGRX-326）是塔吉瑞自主研发的第三代强效、高选择性ALK/ROS1双重抑制剂，对包括G1202R在内的多种ALK耐药突变具有潜在治疗价值，并具备较高的血脑屏障通透性。2024年8月，先声药业旗下子公司先声再明与塔吉瑞签订合作协议，获得氘洛拉替尼在中国内地的独家商业化推广权。在Ⅱ期临床DRAGON研究中，既往接受过二代ALK-TKI治疗后发生疾病进展或不耐受的ALK阳性晚期非小细胞肺癌患者接受氘洛拉替尼60mg每日一次治疗，独立审查委员会评估的客观缓解率（ORR）为43.7%，疾病控制率（DCR）为82.9%，中位无进展生存期（PFS）为11.1个月；在基线至少有一个≥10 mm可测量颅内病灶的患者中，颅内ORR为55.8%，DCR为83.7%。在携带G1202R突变的亚组中，ORR为62.5%。此外，该产品用于ALK阳性晚期非小细胞肺癌一线治疗的Ⅲ期注册临床研究期中分析已达到预设主要终点。（5）GSK口服小分子新药利奈昔巴特片在中国获批上市11月26日，NMPA官网显示，由GSK研发的1类新药利奈昔巴特片通过优先审评审批程序在中国获批上市，适用于治疗原发性胆汁性胆管炎（PBC）成人患者的胆汁淤积性瘙痒。利奈昔巴特（Linerixibat）是一种口服回肠胆汁酸转运蛋白（IBAT）抑制剂，通过抑制胆汁酸再摄取，减少血液循环中的多种瘙痒介质。2026年3月，利奈昔巴特在美国获批，成为美国首款专门获批用于治疗PBC成人患者胆汁淤积性瘙痒的药物。此后，该药又先后在英国、欧盟获批，近期又正式在中国获得上市批准。利奈昔巴特的关键临床证据来自III期GLISTEN研究（NCT04950127）。研究的主要终点为使用数值评定量表 (NRS) 计算 24周内每月瘙痒评分相对于基线的变化，分值越高代表瘙痒越严重。GLISTEN研究的完整数据已在2025年欧洲肝病学会年会（EASL）中公布。（6）国产首个纳武利尤单抗生物类似药申报上市11月26日，CDE官网显示，博安生物的纳武利尤单抗生物类似药（BA1104）申报上市，拟用于非小细胞肺癌、结直肠癌、以及胃癌、胃食管连接部癌或食管腺癌等多种肿瘤的治疗。这是首个递交上市申请的国产纳武利尤单抗生物类似药。原研纳武利尤单抗（中文商品名：欧狄沃®）是百时美施贵宝（BMS）开发的一款PD-1单抗（IgG4亚型），通过阻断PD-1受体与其配体PD-L1及PD-L2的结合来增强T细胞的抗肿瘤反应，是肿瘤免疫治疗的基石药物。BA1104遵循中国、美国、欧洲、日本生物类似药相关研究指南开发。此次上市申请得到了III期研究数据的支持。研究结果显示，BA1104与参照药欧狄沃®在客观缓解率（ORR）比值的置信区间完全落在预设的等效界值内，证明了两者的等效性。（7）合源生物CAR-T产品获批治疗儿童白血病11月27日，NMPA官网显示，合源生物的纳基奥仑赛（商品名：源瑞达）获批新适应症，用于治疗儿童复发或难治性B细胞急性淋巴细胞白血病（r/r B-ALL）。至此，源瑞达成为唯一能够同时覆盖成人ALL、儿童ALL和大B细胞淋巴瘤（LBCL）的CAR-T产品。纳基奥仑赛是合源生物具有完全自主知识产权的靶向CD19 CAR-T细胞治疗产品，拥有全球独特的CD19 scFv（HI19a）结构与国际领先的生产工艺，在注册临床研究和真实世界中均表现出一致的优异疗效和安全性。此前，源瑞达于2023年11月获得国家药监局批准上市用于治疗成人复发或难治性B-ALL，是国内唯一用于治疗成人ALL的CAR-T产品。2025年11月，源瑞达获批第二项适应症，用于成人复发或难治性LBCL。（8）罗氏佳罗华®肾病领域新适应症在中国获批11月27日，罗氏制药中国宣布，旗下新一代抗CD20单克隆抗体 佳罗华®（中文通用名：奥妥珠单抗注射液），已于2026年11月25日正式获得中国国家药品监督管理局（NMPA）批准，用于处于完全缓解状态的频繁复发型或激素依赖型儿童期发病的原发性肾病综合征成人和≥2岁儿童患者的治疗，以降低复发风险。这是佳罗华®在中国获批的首个免疫介导疾病适应症。此次获批基于全球多中心III期INShore研究。佳罗华®是70年来中国首个且目前唯一正式获批用于治疗原发性肾病综合征的生物制剂。作为首个经糖基化改造的II型人源化CD20单克隆抗体，佳罗华®可特异性结合B细胞表面的CD20抗原，通过直接诱导B细胞死亡及抗体依赖性细胞介导的细胞毒作用（ADCC）等机制实现深度清除B细胞，为原发性肾病综合征的长期管理提供了新的治疗策略。（9）丽珠医药新型P-CAB枸橼酸泽普拉生片获批上市11月27日，丽珠医药宣布，其新型P-CAB药物 枸橼酸泽普拉生片（商品名：壹丽佳®）正式获批上市，用于治疗反流性食管炎。枸橼酸泽普拉生（研发代号：JP-1366）最初由韩国Onconic Therapeutics开发，是一款创新钾离子竞争性酸阻滞剂（P-CAB），可以竞争性地占据质子泵上钾离子（K⁺）的结合位点，阻断K⁺进入酶活性中心，从而抑制H⁺/K⁺交换过程，达到快速、强效、持久的抑酸效果。2023年3月，丽珠医药与 Onconic Therapeutics就该药签署了许可协议，丽珠医药获得在中国大陆、香港特别行政区、澳门特别行政区及台湾地区内开发、制造和商业化该药的授权。根据该协议，丽珠医药支付1500万美元的首付款，以及不超过1.125亿美元的技术转移费用、相应的开发里程碑金及销售里程碑金。2024年4月，泽普拉生率先在韩国获批上市，用于治疗胃食管反流病。（10）诺诚健华佐来曲替尼新适应症获批上市11月27日，诺诚健华宣布，其自主研发的新一代TRK抑制剂 佐来曲替尼（Zurletrectinib, ICP-723）获得中国国家药品监督管理局（NMPA）批准，用于治疗2岁至12岁携带NTRK融合基因的儿童实体瘤患者。根据新闻稿，这是中国首款自主研发治疗儿童实体瘤的新一代TRK抑制剂。广谱抗癌药佐来曲替尼已于2025年12月获批治疗成人和12岁以上青少年实体瘤患者，并已纳入国家医保。此次获批儿童实体瘤适应症，使其成为国内首款覆盖儿童、青少年和成人实体瘤的中国自研TRK抑制剂。在针对NTRK融合阳性的儿童实体瘤患者的关键注册临床试验中，佐来曲替尼展示了卓越的有效性和安全性。注册临床研究结果显示，独立评审委员会（IRC）评估的总缓解率（ORR）和疾病控制率（DCR）均为100%，24个月的持续缓解（DOR）率为74.1%。1.4.2 本周全球TOP 10积极/失败临床结果（1）首个siRNA降胆固醇疗法心血管结局研究达到主要终点11月23日，诺华宣布III期ORION-4研究取得积极的顶线结果，首次为英克司兰钠注射液用于已确诊动脉粥样硬化性心血管疾病（ASCVD）患者提供了心血管结局证据。研究结果显示，在标准降脂治疗基础上加用英克司兰钠注射液可降低心血管风险，进一步印证了通过一年两针使用英克司兰钠注射液实现LDL-C的持续降低，改变ASCVD管理模式的潜力。诺华计划于2027年上半年发布完整结果。另一项大型心血管结局研究VICTORION-2 PREVENT——评估在没有发生过ASCVD事件的高风险二级预防人群中降低心血管风险的有效性和安全性，也预计在2027年披露结果。英克司兰是一款小干扰RNA（siRNA）药物，能从源头上阻断LDL-C升高的“帮凶”——前蛋白转化酶枯草溶菌素（PCSK9）蛋白的合成，从而长期稳定降低低密度脂蛋白胆固醇（LDL-C）水平。2020年12月，该药物首次在欧洲获批上市，用于治疗成人原发性高胆固醇血症（杂合子型家族性和非家族性）或混合型血脂异常患者。2023年8月，该药物在国内获批上市。（2）Kymera口服STAT6蛋白降解剂2b期达到主要终点11月23日，Kymera Therapeutics公布了在研口服STAT6蛋白降解剂 KT-621 治疗中重度特应性皮炎的2b期BROADEN2研究积极结果。KT-621是一款潜在“first-in-class”口服STAT6蛋白降解剂。STAT6是白细胞介素-4（IL-4）和白细胞介素-13（IL-13）信号通路中的关键转录因子，参与调控2型炎症反应。KT-621旨在通过选择性降解STAT6蛋白，抑制相关炎症信号，为特应性皮炎等2型炎症性疾病提供新的口服治疗选择。BROADEN2研究结果显示，第16周时，KT-621中剂量组EASI评分较基线平均下降72%，安慰剂组下降27%，组间差异达到45个百分点（P＜0.0001）。在关键次要终点方面，中剂量组有62%的患者达到EASI-75应答，即EASI评分较基线改善至少75%，对照组为22%。此外，中剂量组52%的患者在峰值瘙痒数字评分量表（PPNRS）上的评分较基线改善至少4分，对照组为13%。研究在治疗第1周即观察到具有统计学意义的皮损和瘙痒改善。（3）新冠单抗VYD2311临床III期结果积极11月23日，生物制药公司Invivyd宣布，在3期临床试验显示出“高水平、持久的抗病毒活性”后，将在2027年第一季度为其新冠单抗 VYD2311（ibramvibart）提交加速批准生物制品许可申请。此前VYD2311获FDA授权的单抗产品Pemgarda的后续药物。此次公布的数据来自一项名为Declaration的后期临床研究，这项为期90天研究的中期分析显示，在两个剂量组中，VYD2311产生的平均抗病毒滴度都与70%至90%的预期临床保护率相符。Invivyd将其与已获批的新冠疫苗进行对比，称后者在同一90天周期内仅能将需就医的新冠感染率降低30%至35%。安全方面，两个剂量队列的数据均与生理盐水安慰剂一致。（4）CD73抑制剂临床III期失败11月23日，生物制药公司Arcus Biosciences正式宣布终止其针对晚期胰腺癌的3期临床试验PRISM-1。该决定是在独立数据监查委员会（IDMC）完成中期分析并提出建议后做出的，评估显示该试验未能达到预设的总生存期（OS）疗效标准。这项全球多中心3期研究于2024年启动，原本计划进行至2030年，共招募了约650名此前未接受过治疗的转移性胰腺导管腺癌（PDAC）患者。结果显示，加用Quemliclustat的治疗组在总生存期这一主要终点，以及无进展生存期（PFS）、客观缓解率（ORR）和疾病控制率（DCR）等次要终点上，疗效均与单纯化疗相似，且不良反应发生率与毒性也没有差异。目前该试验已经停止，公司正与各中心研究人员沟通以确定在组患者的后续治疗方案。（5）圣域生物公布POLθ抑制剂癌症联合疗法1期临床结果11月24日，圣域生物宣布，在第38届EORTC-NCI-AACR分子靶标与癌症治疗研讨会（ENA 2026）期间，该公司自主研发的POLθ（DNA聚合酶θ）抑制剂 SYN818联合奥拉帕利 治疗BRCA突变实体瘤的1期临床数据入选大会口头报告。至数据截止日，24例可评估患者的客观缓解率（ORR）为66.7%，疾病控制率（DCR）为95.8%，其中HER2阴性乳腺癌亚组ORR达70%，为本次报告受到高度关注的疗效数据。POLθ通过微同源介导末端连接（MMEJ）通路参与DNA双链断裂修复，在同源重组修复（HRR）缺陷的肿瘤（如BRCA1/2突变）中成为关键代偿机制。SYN818是一款口服、高选择性的POLθ解旋酶结构域抑制剂，通过阻断MMEJ与PARP抑制剂形成合成致死效应。临床前研究显示两药联合具有协同抗肿瘤活性。目前全球尚无靶向POLθ的药物获批上市，SYN818是进入临床阶段的领先POLθ抑制剂之一。（6）GSK超长效新药德莫奇单抗临床III期成功11月25日，GSK宣布，德莫奇单抗（Depemokimab）用于嗜酸性肉芽肿性多血管炎（EGPA）的III期OCEAN研究取得积极结果。德莫奇单抗是 GSK开发的新一代抗白介素5（IL-5）单抗，具有长半衰期、高结合亲和力和高效力，是全球首款半年一次超长效IL-5生物制剂。目前，该药已在美国获批用于治疗重度哮喘，并在欧盟、日本、中国和英国获批用于治疗重度哮喘及慢性鼻窦炎伴鼻息肉（CRSwNP）。OCEAN试验结果显示，该研究达到了主要终点，在实现疾病缓解方面，德莫奇单抗不劣于美泊利珠单抗。两个治疗组不良事件的总体发生率和严重程度相似，并与德莫奇单抗现有的安全性特征一致。（7）BMS公布氘可来昔替尼两项III期研究结果11月25日，百时美施贵宝（BMS）公布POETYK SLE-1与POETYK SLE-2的顶线结果。这两项关键性III期试验在中重度系统性红斑狼疮（SLE）成人患者中评价 氘可来昔替尼（deucravacitinib，商品名：Sotyktu）的疗效与安全性。POETYK SLE-1试验达到主要终点：与安慰剂相比，接受氘可来昔替尼治疗的患者在第52周达到系统性红斑狼疮应答指数-4（SRI-4）应答的比例显著更高。此外，氘可来昔替尼在多项SLE疾病活动度衡量指标上均显示出具有临床意义的改善，对基于不列颠群岛狼疮评估组的复合狼疮评估（BICLA）、SRI-4联合激素减量以及患者报告疲劳的效应具统计学显著性。其余所有关键次要终点的应答在氘可来昔替尼组数值上更高，但无统计学显著性。在POETYK SLE-2试验中：氘可来昔替尼显示出与POETYK SLE-1一致的应答水平；但由于安慰剂应答高于POETYK SLE-1中所见水平，主要终点未达到。值得注意的是，在POETYK SLE-2中，所有关键次要终点均观察到氘可来昔替尼相对安慰剂的数值改善。（8）百利天恒双抗ADC小细胞肺癌Ⅲ期成功11月25日，百利天恒宣布，自主研发的EGFR×HER3双抗ADC 伦康依隆妥单抗（iza-bren，BL-B01D1）在复发性小细胞肺癌Ⅲ期临床研究中取得积极结果。经独立数据监查委员会（iDMC）评估，该研究在预设期中分析中同时达到总生存期（OS）主要终点和基于盲态独立中心评估（BICR）的无进展生存期（PFS）关键次要终点。该研究针对既往含铂化疗及抗PD-1/PD-L1单抗治疗失败的复发性小细胞肺癌患者。此前，该适应症已被国家药品监督管理局药品审评中心（CDE）纳入突破性治疗品种名单并完成公示。值得关注的是，这是伦康依隆妥单抗第6项达到主要终点的Ⅲ期临床研究，也是全球首个在小细胞肺癌治疗中达到主要终点的双抗ADCⅢ期临床研究。伦康依隆妥单抗是百利天恒自主研发的EGFR×HER3双抗ADC，也是全球首个且目前唯一获批上市的双抗ADC。目前，该产品已有2项适应症在中国获批上市，分别用于复发或转移性鼻咽癌、复发或转移性食管鳞癌。此外，还有3项适应症的上市申请（NDA）已获CDE受理，覆盖乳腺癌和非小细胞肺癌领域。（9）Desentum宣布DM-101PX临床2期取得积极顶线结果11月25日，Desentum宣布，其在研桦树花粉过敏免疫疗法 DM-101PX 在2期BASIT试验中取得积极顶线结果。BASIT是一项随机、双盲、安慰剂对照研究，共纳入97名桦树花粉过敏成人受试者，于2025年10月至2026年8月开展。主要终点为从基线至末次给药后3周，鼻部过敏原激发所诱导的鼻部症状变化。分析显示，研究达到主要终点：与安慰剂组相比，接受DM-101PX治疗10周的受试者在末次给药后3周接受过敏原激发时，鼻部症状减轻幅度更大，组间差异具有统计学意义和临床意义。治疗结束后25周，研究人员再次进行过敏原激发试验，仍可观察到治疗效果。研究还观察到过敏原特异性IgG4抗体水平明显升高，并维持在较高水平，与此前1期研究观察到的免疫应答一致。DM-101PX总体安全且耐受性良好，受试者给药依从性良好，无人因治疗相关原因退出，所有受试者均达到目标最高剂量。（10）先声药业在研新药2期临床研究达主要终点11月26日，先声药业与其合作伙伴Almirall联合宣布，IL-2突变融合蛋白（IL-2 mu-Fc）SIM0278（LAD603）用于中重度特应性皮炎成人患者的Ⅱ期剂量探索临床研究已在第16周达到主要研究终点。SIM0278是一种白细胞介素-2（IL-2）突变Fc融合蛋白，由先声药业依托自主蛋白质工程技术平台开发。该药可选择性激活调节性T细胞（Treg），而不激活效应T细胞或NK细胞，从而调节免疫平衡。此次Ⅱ期临床研究结果显示，第16周时，SIM0278两个剂量组的湿疹面积及严重程度指数（EASI）较基线改善幅度均显著优于安慰剂组，达到主要研究终点，且具有统计学意义。在关键次要终点方面，SIM0278在研究者整体评估（IGA）0/1指标上同样实现统计学显著改善。此外，其中一个剂量组达到EASI-90的患者比例显著高于安慰剂组。同期事件：1. 2026年第48周11.23-11.29国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析2. 2026年第48周11.23-11.29国内仿制药/生物类似物申报/审批数据分析3. 2026年第48周11.23-11.29国内医药大健康行业政策法规汇总以上内容均来自｛ 摩熵咨询医药行业观察周报(2026.11.23-2026.11.29) ｝，如需查看或下载完整版报告，可点击！ 苏州宜联生物医药有限公司相关推荐 相关靶点： EGFR PD-L1 DLL3 HER2 VEGF Bcl-xl CD276 HER3 c-Met VEGFR2 相关适应症： 小细胞肺癌 鼻咽癌 恶性肿瘤 晚期实体瘤 黑色素瘤 胃癌 非小细胞肺癌 肺癌 转移性乳腺癌 乳腺癌 *声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。 相关资讯 综合 2026年第48周11.23-11.29国内医药大健康行业政策法规汇总 摩熵医药 2026-12-04 2026年第48周11.23-11.29国内仿制药/生物类似物申报/审批数据分析 摩熵医药 2026-12-04 2026年第48周11.23-11.29国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析 摩熵医药 2026-12-04 探讨AI4S生命科学：从科学发现到药物研发！技术创新/产业应用/未来趋势｜嘉程创业流水席第322期 摩熵医药 2026-12-02 2026年第47周11.16-11.22全球创新药研发概览 摩熵医药 2026-11-26 2026年第47周11.16-11.22国内医药大健康行业政策法规汇总 摩熵医药 2026-11-26 2026年第47周11.16-11.22国内仿制药/生物类似物申报/审批数据分析 摩熵医药 2026-11-26 2026年第47周11.16-11.22国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析 摩熵医药 2026-11-26 什么是失眠症？失眠的定义、病理机制、患病率与诊疗流程全解析 摩熵医药 2026-11-25 失眠药物的分类与研发情况：靶点、代表品种与管线全景梳理 摩熵医药 2026-11-25 推荐资讯 基于代谢酶和转运体的体外药物相互作用研究概述与案例分析 单晓蕾，付淑军，高广花，孙涛，王庆利，余珊珊 国家药品监督管理局药品审评中心 2019-11-01 2025年第52周12.22-12.28全球创新药研发概览 摩熵医药 2025-12-30 CRO公司2021年全球排名Top10 药事纵横 2022-02-26 阿斯利康2021年财报：中国营收60亿美元！继续盘踞中国MNC药企首位 药融圈 2022-02-18 摩熵医药企业版 50亿+条医药数据随时查 7天免费试用 体验产品 医药专题 更多 医药市场研究分析 全球创新药研发概览 全球医药大健康行业投融资数据 国内医药大健康行业政策法规汇总 国内仿制药/生物类似物申报/审批数据分析 国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析 AI 赋能生物医药：应用教程与实践 医药行业AI前沿资讯 医药市场洞察中心 医药市场销售数据分析 · 智能洞察 · 竞争格局监测 2,878亿元 2026年Q3总销售额 6.14%(2026Q3) TOP5企业市场份额 药品销售排行榜 查看完整数据 2025Q4医院化学药销售增速 *按市场份额排序 1 甲氨蝶呤注射液 6.41% 2 克霉唑阴道乳膏 2.39% 3 氯化钠注射液 1.55% 核心能力 医药市场销售数据分析 · 医院、实体药店、网上药店 市场竞争格局分析(靶点、药品类型、ATC大类) 市场动态 市场报告 政策法规 欧盟药品法20年来最大改革见刊：数据保护仍8年，市场保护基础期降到1年，12月23日生效 2026-12-07 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 2026-12-07 凯莱英与合联“协作赋能”的ADC，瞄准80亿美元市场？ 2026-12-07 心血管疾病中成药市场洞察报告 摩熵咨询 33 3 失眠药物研发全景及已上市药物市场竞争格局报告 摩熵咨询 29 71 2026年肝素药物市场表现洞察报告 摩熵咨询 35 95 市场监管总局办公厅关于41批次食品抽检不合格情况的通报 颁布机构：国家市场监督管理总局 2026-11-16 市场监管总局 国家卫生健康委关于将酚丁(酚汀)类、比沙可啶类物质纳入食品中可能添加的非食用物质名录的公告 颁布机构：国家市场监督管理总局 2026-11-07 市场监管总局关于发布 等2项食品补充检验方法的公告 颁布机构：国家市场监督管理总局 2026-11-07 更多信息，请进入医药市场洞察中心查看 // 添加异步 避免页面中new Vue影响js执行 setTimeout(() => { $('.center-card.scdczx-long .list-box.has-tab .tabs .tab-item').click(function () { $('.center-card.scdczx-long .list-box.has-tab .list.actice-list').removeClass('actice-list') $(`.center-card.scdczx-long .list-box.has-tab .list.${this.dataset.id}`).addClass('actice-list') $('.center-card.scdczx-long .list-box.has-tab .tabs .active').removeClass('active') $(this).addClass('active') }) }, 1000); 最新资讯 更多 恒瑞医药1类新药氟唑帕利新增前列腺癌一线适应症，国产PARP抑制剂补上肿瘤版图关键一跃 2026年11月新药月报：244款新药获批临床！49款纳入特殊审评，中生制药与BI达成70亿美元BD合作 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 药企GMP合规审查：SOP变更后，如何识别遗漏条款与模糊表述？ 质量文件编写耗时长、合规溯源难？摩熵AI智能体助力药企QA高效起草 申报资料编目与差距分析：AI对照目录识别已有、待更新、缺失与不适用 国产首个Bcl-2抑制剂出海提速：亚盛医药利沙托克拉拿下‌欧美孤儿药双认定‌，AML全球III期完成入组 2‌026年11月仿制药月报‌：CDE承办289项注册申报，234个品种过评，18款首家，心血管药领跑 苏州宜联生物医药有限公司 当前排名 第190名 73.34分 摩熵指数 0个 新获批上市药物 摩熵指数榜单TOP5 靶点 企业 CD19 100 CD3 91.57 KRAS 87.52 EGFR 77.53 PSMA 76.5 江苏恒瑞医药股份有限公司 99.5 华润医药集团有限公司 98.17 正大天晴药业集团股份有限公司 97.28 上海复星医药（集团）股份有限公司 96.32 石药控股集团有限公司 95.68 查看摩熵指数完整榜单 setTimeout(() => { $('.rankIndex-card-tagSystem .tabs .tab-item').click(function () { $('.rankIndex-card-tagSystem .rank-list.active-list').removeClass('active-list') $(`.rankIndex-card-tagSystem .rank-list.${this.dataset.id}`).addClass('active-list') $('.rankIndex-card-tagSystem .tabs .active').removeClass('active') $(this).addClass('active') }) }, 1000); 添加收藏 新建收藏夹 新建收藏夹 取消 确认 下载完整报告 您即将下载以下报告，点击确认后即可下载，如需查看更多报告点击前往摩熵咨询报告大厅 页 PDF 确认下载 更多报告 对不起，您今日剩余下载额度不足，请明日再来！ 返回 对不起！您还未登录！请登录后查看 立即登录",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "8f3e59e5c1e706f2",
+    "score": 2.2,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 1.2,
+      "tier": 0.7,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "cns-lymphoma-approval",
+    "confidence": 0.92,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "罕见CNS肿瘤药物获批具有首创监管意义，但未涉及交易，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
+    "url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday. The agency greenlit Ono Pharma's Velexbru (tirabrutinib) for adults ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "4ef557879624301b",
+    "score": 2.0,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.7,
+      "impact": 1.3
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "epkinly-filing-delay",
+    "confidence": 0.91,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "现有项目的申报延迟与数据复核事件，未发生新交易，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
+    "url": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "AbbVie and Genmab said Friday they are pushing back a planned filing for Epkinly in a certain type of blood cancer so they can order a new review of registrational data following “feedback” from the ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "b8dda98c017db83c",
+    "score": 2.0,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.8,
+      "impact": 1.2
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "gazyva-lupus-approval",
+    "confidence": 0.95,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "Gazyva新增狼疮适应症获批，无授权、收购或合作交易，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "STAT Plus: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+    "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
+    "sources": [
+      "stat_pharma"
+    ],
+    "content": "STAT PlusPharma Roche wins FDA approval for Gazyva to treat the most common form of lupus Systemic lupus erythematosus is an autoimmune disease affecting 200,000 Americans Manage alerts for this article Save this story for later Share this article Adobe By Jonathan WosenDec. 4, 2026 West Coast Biotech & Life Sciences Reporter Jonathan Wosen[email protected]Jonathan Wosen is STAT’s West Coast biotech & life sciences reporter. You can reach Jonathan on Signal at jwosen.27. Roche on Friday won approval from the Food and Drug Administration for a treatment for systemic lupus erythematosus, a complex and chronic autoimmune disorder that is being targeted by a growing number of pharma giants. Approval for the drug, Gazyva, in adult patients with moderate-to-severe disease who are receiving standard therapy was based on results from a late-stage trial that found that 77% of patients given infusions of the antibody showed a minimum four-point improvement in a composite index of overall disease activity, frequency of disease flare-ups, and physicians’ assessment of response to treatment. This level of benefit is considered to be clinically significant and has been linked to lower fatigue and improved organ health. Roughly 54% of the placebo group showed similar improvement after one year, a significantly lower share than in the treatment group.Advertisement Serious adverse events were reported in 16% of patients on the drug versus 12% of those taking a placebo, though no patients on Gazyva discontinued treatment due to side effects. The most common adverse events were infection and injection site reactions. STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus daily coverage and analysis of the pharma industry — by subscribing to STAT+. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In autoimmune, chronic disease, FDA, Genentech, Roche, STAT+ Submit a correction requestReprints Jonathan Wosen West Coast Biotech & Life Sciences Reporter Jonathan Wosen is STAT’s West Coast biotech & life sciences reporter. You can reach Jonathan on Signal at jwosen.27. Newsletter Understand how science, health policy, and medicine shape the world every day Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended The Readout The Readout December 7, 2026 STAT Plus: Lilly’s triple-G drug beats Zepbound head-to-head By Meghana Keshavan and Elaine Chen Pharmalot Pharmalot December 7, 2026 STAT Plus: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more By Ed Silverman Advertisement Morning Rounds Morning Rounds December 7, 2026 DEA limits kratom derivatives nationally By Amanda Erickson and Theresa Gaffney First Opinion First Opinion December 7, 2026 Six governors: ‘The federal government has abdicated its responsibility’ on measles By Gavin Newsom, Ned Lamont, Matt Meyer, JB Pritzker, Mikie Sherrill, and Josh Stein First Opinion First Opinion December 7, 2026 Baby diapers are preventive care. Medicaid should cover them By Arsella Burton Subscriber Picks STAT Plus: Epic Systems is the house that Judy Faulkner built. She intends to defend it By Casey Ross and Brittany Trang How STAT got inside Epic Systems By Rick Berke STAT Plus: Men popularized longevity. Women may be the first to benefit By Sarah Todd STAT Plus: The U.S. wants faster clinical trials. But first, it needs more willing patients By Margaret Manto I was a Theranos whistleblower. In ‘You Can See Everything,’ Elizabeth Holmes is still lying By Tyler Shultz Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "9177c7fb15975754",
+    "score": 2.0,
+    "dims": {
+      "amount": 0,
+      "stage": 0.8,
+      "first_mover": 0.4,
+      "tier": 0.5,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "thin_material"
+    ],
+    "cluster_key": "menin-inhibitors",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为TQB3306获批临床的产品进展，未显示授权、收购或合作对手方",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "新一代‌Menin抑制剂‌来了！正大天晴1类新药TQB3306获批临床，剑指复发/难治性急性白血病耐药难题",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_400846",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "f519a47d21bb33dd",
+    "score": 1.9,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.5,
+      "impact": 1.4
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "ash26-hematology-data",
+    "confidence": 0.92,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "ASH临床数据汇总，无交易对手方，属非交易条目。",
+    "article_type": "landscape_review",
+    "verify_todo": [],
+    "title": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
+    "url": "https://endpoints.news/ash26-roches-lukewarm-lunsumio-benefit-in-lymphoma-novos-sickle-cell-drug-stumbles-on-fatigue/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "The American Society of Hematology published late-breaking abstracts on Monday ahead of its annual congress later this week in New Orleans. The abstracts included the first numbers from a Phase 3 trial of Lunsumio in ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "6c24ac2d90b2e568",
+    "score": 1.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.7,
+      "impact": 1.1
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "capsida-brain-gene-delivery",
+    "confidence": 0.89,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "聚焦既有基因治疗死亡事件及递送技术风险，无新交易，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Details about gene therapy death raise questions about brain-targeting approach",
+    "url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Last year, a promising new technology for delivering genes into the brain through a simple blood infusion led to a young child’s death. The therapy, developed by Capsida Biotherapeutics, was the first in a coming ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "3efde434dcf81dda",
+    "score": 1.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.7,
+      "impact": 1.1
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "sys6069-adc",
+    "confidence": 0.93,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "ADC候选药获批临床及管线盘点，无交易对手方，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "石药集团‌1类新药SYS6069获批临床拟攻恶性实体瘤，ADC管线扩至14款、5款冲刺III期",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_401794",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "首页 资讯 摩熵原创 注册审批 石药集团‌1类新药SYS6069获批临床拟攻恶性实体瘤，ADC管线扩至14款、5款冲刺III期 石药集团‌1类新药SYS6069获批临床拟攻恶性实体瘤，ADC管线扩至14款、5款冲刺III期 张鹏 · 新药研发分析师 张 张鹏 新药研发分析师 审核：王正晴 · 药学博士 关注全球创新药研发管线、临床试验进展与注册审批动态；重点分析热门靶点、临床价值与管线竞争格局。累计发布研发分析 102+ 篇。 2026/12/04 3562 EGFR 晚期实体瘤 CD276 带状疱疹 石药集团有限公司 12月3日，石药创新制药股份有限公司发布公告，石药集团控股子公司石药集团巨石生物制药有限公司近日收到国家药品监督管理局（NMPA）核准签发的SYS6069《药物临床试验批准通知书》，该产品将于近期开展临床试验，拟用于治疗恶性实体瘤。图源：石药创新企业公告随着SYS6069获批临床，石药集团ADC研发管线再添一员。目前，公司已有14款ADC药物进入临床阶段，其中5款推进至III期及以上，核心品种正逐步进入临床开发后期。一、14款ADC进入临床，多靶点布局持续扩展SYS6069是一款单克隆抗体偶联药物（ADC），按照治疗用生物制品1类申报。该药物通过抗体靶向识别肿瘤细胞表面的特异性受体，经细胞内吞后释放载荷，以发挥抗肿瘤作用。临床前研究显示，SYS6069对多种癌症具有抗肿瘤活性。图源：摩熵医药-全球药物研发数据库近年来，石药集团持续推进ADC技术平台迭代，逐步形成多靶点、多载荷的研发格局。从早期MMAE定点偶联技术，到新一代拓扑异构酶抑制剂毒素平台，公司不断拓展ADC技术路线及靶点布局，覆盖多个实体瘤治疗领域。 石药集团有限公司全球新药研发阶段分布 可直接点击跳转到数据库免费查看最新数据详细信息 石药集团有限公司过评汇总分布 可直接点击跳转到数据库免费查看最新数据详细信息 据摩熵医药数据库显示，截至目前，石药集团已有13款ADC药物进入临床及以上阶段，加上此次获批临床的SYS6069，管线总数增至14款，其中5款已推进至III期及以上。EGFR ADC药物SYS6010、B7-H3 ADC药物SYS6043等品种已进入后期临床开发阶段，成为公司ADC管线的重要组成部分。图源：摩熵医药-全球药物研发数据库二、两款核心ADC推进至III期，临床开发取得新进展在石药集团ADC管线中，EGFR ADC药物SYS6010和B7-H3 ADC药物SYS6043是两款值得关注的核心品种。据摩熵医药数据库显示，SYS6010已开展11项III期临床研究，覆盖非小细胞肺癌、鼻咽癌、食管鳞癌、头颈鳞癌及乳腺癌等多个实体瘤领域。其中，针对EGFR TKI治疗失败的EGFR突变型局部晚期或转移性非小细胞肺癌的III期研究（SYNSTAR-01）已于2026年8月达到主要终点PFS。公司公告显示，与含铂化疗相比，SYS6010在PFS方面取得具有统计学显著性和临床意义的改善。该研究中期分析结果预计将于12月5日在ESMO Asia会议以优选口头报告形式公布。图源：摩熵医药-全球药物研发数据库另一款B7-H3 ADC药物SYS6043已在铂耐药卵巢癌及复发或转移性三阴性乳腺癌领域启动III期临床研究。其中，卵巢癌相关研究已被纳入突破性治疗品种名单，乳腺癌研究成果也已于2026年ESMO大会公布。从EGFR ADC到B7-H3 ADC，石药集团正通过多靶点布局和多适应症开发推进ADC管线的临床转化。 【石药控股集团有限公司】2025年指数排名 当前排名 第5名 95.68分 摩熵指数 12个 新获批上市药物 27个 新申报上市药物 14个 新进入三期临床 摩熵指数企业榜单TOP5 江苏恒瑞医药股份有限公司 99.5 华润医药集团有限公司 98.17 正大天晴药业集团股份有限公司 97.28 上海复星医药（集团）股份有限公司 96.32 石药控股集团有限公司 95.68 查看摩熵指数完整榜单 参考来源：[1] 企业公告/官方披露[2] 摩熵医药（原药融云）数据库扩展阅读：1. 石药集团牵手康方生物：B7-H3 ADC SYS6043联合PD-1/VEGF双抗依沃西，国内联合疗法临床正式启动2. 石药集团/和铂医药巴托利单抗获批上市！进口1类新药破局全身型重症肌无力，FcRn抑制剂再添一员3. 石药集团SYH2083滴眼液Ⅰ期临床试验启动！LFA-1/RASP双靶点抑制剂瞄准干眼症治疗新选择4. 石药集团首款三抗SYS6088与ADC新药SYS6062同日获批临床，晚期实体瘤布局双线加速5. 石药集团连发三条研发重磅进展！mRNA肿瘤疫苗、带状疱疹疫苗FDA临床许可、减重单抗Ib期同步落地 石药集团有限公司相关推荐 相关靶点： DLL3 ANGPTL3 CD19 HER2 FGFR1 PD-1 CD20 CDK2 EGFR 3CLpro 相关适应症： 淋巴瘤 胃癌 自身免疫疾病 黑色素瘤 高脂血症 转移性乳腺癌 肺癌 肺纤维化 晚期实体瘤 小淋巴细胞淋巴瘤 相关药品： 尼达尼布 艾美赛珠单抗 仑卡奈单抗 多西他赛 度普利尤单抗 乌司奴单抗 达雷妥尤单抗 普瑞巴林 度维利塞 普卢格列汀 SYS6069*点击下方数字查看更多药品相关数据 全球药物研发信息 1条 中国药品审评信息 1条 中国药品批文 - 药品招投标 - 全球临床试验 - 中国临床试验 - 一致性评价 - 美国FDA批准药品 - 查看更多 石药集团*点击下方数字查看更多企业相关数据 全球药物研发信息 126条 中国药品审评信息 2391条 中国药品批文 954条 药品招投标 54902条 全球临床试验 323条 中国临床试验 601条 一致性评价 263条 美国FDA批准药品 - 医药投融资 - 药物集中采购 - 境内外生产药品备案信息 - 查看更多 *声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。 相关资讯 按公司 综合 石药集团牵手康方生物：B7-H3 ADC SYS6043联合PD-1/VEGF双抗依沃西，国内联合疗法临床正式启动 摩熵医药 2026-11-03 2026年第43周10.19-10.25全球创新药研发概览 摩熵医药 2026-10-28 石药集团/和铂医药巴托利单抗获批上市！进口1类新药破局全身型重症肌无力，FcRn抑制剂再添一员 摩熵医药 2026-10-23 2026年第42周10.12-10.18全球创新药研发概览 摩熵医药 2026-10-22 石药集团SYH2083滴眼液Ⅰ期临床试验启动！LFA-1/RASP双靶点抑制剂瞄准干眼症治疗新选择 摩熵医药 2026-10-22 石药集团首款三抗SYS6088与ADC新药SYS6062同日获批临床，晚期实体瘤布局双线加速 摩熵医药 2026-10-19 石药集团连发三条研发重磅进展！mRNA肿瘤疫苗、带状疱疹疫苗FDA临床许可、减重单抗Ib期同步落地 摩熵医药 2026-09-30 石药集团SYS6010拟纳入突破性治疗品种，EGFR ADC第4项BTD落地，剑指驱动基因阴性非鳞状NSCLC 摩熵医药 2026-09-08 2026年第34周08.17-08.23全球创新药研发概览 摩熵医药 2026-08-27 石药集团RSV疫苗SYS6057获FDA批准临床，EGFR ADC新药III期PFS终点达标，创新转型迎来关键节点 摩熵医药 2026-08-27 【乳腺肿瘤内科】靶向双靶点ADC药物临床研究，为难治三阴性乳腺癌开辟治疗新路径 福建省肿瘤医院 2026-12-03 新一代‌Menin抑制剂‌来了！正大天晴1类新药TQB3306获批临床，剑指复发/难治性急性白血病耐药难题 摩熵医药 2026-12-02 华海药业全球首创PTK7/FAP双抗ADC「HB0085」获批临床入局晚期实体瘤，两款仿制药同步过评 摩熵医药 2026-12-02 安科生物靶向HER2新型ADC药物AK2405获批临床 安科生物 2026-11-30 TROP2靶向ADC药物最新临床研究进展 缔码生物 2026-11-27 济川药业肝病领域首个中药1.1类创新药巴芪柔肝颗粒获批临床，拟用于‌慢性乙型肝炎肝纤维化 摩熵医药 2026-11-25 肿瘤丨一项评价RT023在晚期恶性实体瘤患者中的安全性、耐受性、药代动力学和初步疗效的I/II期临床研究 上海市肺科医院临床研究管理处 2026-11-23 全球首款CFB/MASP-2双抗获批临床！华东医药HDM4002双通路阻断，剑指IgA肾病肾功能损失 摩熵医药 2026-11-23 共悦——从无药可用到精准打击——新型ADC药物开启HER2过表达肺癌治疗新时代 咚咚癌友圈 2026-11-19 齐鲁制药双线突破：1类新药QLS2416获批临床布局自免赛道，3款产品新进2026国家医保目录 摩熵医药 2026-11-18 推荐资讯 金赛药业改良新药GenSci141软膏获批临床，儿童小阴茎治疗迎全球首创新药曙光！ 药通社 2026-02-25 默沙东的K药帕博利珠单抗斩获首个卵巢癌适应症，改写铂耐药患者治疗格局！ 摩熵医药 2026-02-12 21亿级脑卒中重磅新药「依达拉奉右莰醇注射用浓溶液」首仿争夺白热化，江苏联环药业等多家药企入局 摩熵医药 2026-01-06 首仿之争打响！远大医药、科伦制药角逐重磅抗心衰药“盐酸伊伐布雷定口服溶液”市场 摩熵医药 2026-01-15 摩熵医药企业版 50亿+条医药数据随时查 7天免费试用 体验产品 医药专题 更多 医药市场研究分析 全球创新药研发概览 全球医药大健康行业投融资数据 国内医药大健康行业政策法规汇总 国内仿制药/生物类似物申报/审批数据分析 国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析 AI 赋能生物医药：应用教程与实践 医药行业AI前沿资讯 医药市场洞察中心 医药市场销售数据分析 · 智能洞察 · 竞争格局监测 2,878亿元 2026年Q3总销售额 6.14%(2026Q3) TOP5企业市场份额 药品销售排行榜 查看完整数据 2025Q4医院化学药销售增速 *按市场份额排序 1 甲氨蝶呤注射液 6.41% 2 克霉唑阴道乳膏 2.39% 3 氯化钠注射液 1.55% 核心能力 医药市场销售数据分析 · 医院、实体药店、网上药店 市场竞争格局分析(靶点、药品类型、ATC大类) 市场动态 市场报告 政策法规 欧盟药品法20年来最大改革见刊：数据保护仍8年，市场保护基础期降到1年，12月23日生效 2026-12-07 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 2026-12-07 凯莱英与合联“协作赋能”的ADC，瞄准80亿美元市场？ 2026-12-07 心血管疾病中成药市场洞察报告 摩熵咨询 33 3 失眠药物研发全景及已上市药物市场竞争格局报告 摩熵咨询 29 71 2026年肝素药物市场表现洞察报告 摩熵咨询 35 95 市场监管总局办公厅关于41批次食品抽检不合格情况的通报 颁布机构：国家市场监督管理总局 2026-11-16 市场监管总局 国家卫生健康委关于将酚丁(酚汀)类、比沙可啶类物质纳入食品中可能添加的非食用物质名录的公告 颁布机构：国家市场监督管理总局 2026-11-07 市场监管总局关于发布 等2项食品补充检验方法的公告 颁布机构：国家市场监督管理总局 2026-11-07 更多信息，请进入医药市场洞察中心查看 // 添加异步 避免页面中new Vue影响js执行 setTimeout(() => { $('.center-card.scdczx-long .list-box.has-tab .tabs .tab-item').click(function () { $('.center-card.scdczx-long .list-box.has-tab .list.actice-list').removeClass('actice-list') $(`.center-card.scdczx-long .list-box.has-tab .list.${this.dataset.id}`).addClass('actice-list') $('.center-card.scdczx-long .list-box.has-tab .tabs .active').removeClass('active') $(this).addClass('active') }) }, 1000); 最新资讯 更多 恒瑞医药1类新药氟唑帕利新增前列腺癌一线适应症，国产PARP抑制剂补上肿瘤版图关键一跃 2026年11月新药月报：244款新药获批临床！49款纳入特殊审评，中生制药与BI达成70亿美元BD合作 全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！ 药企GMP合规审查：SOP变更后，如何识别遗漏条款与模糊表述？ 质量文件编写耗时长、合规溯源难？摩熵AI智能体助力药企QA高效起草 申报资料编目与差距分析：AI对照目录识别已有、待更新、缺失与不适用 国产首个Bcl-2抑制剂出海提速：亚盛医药利沙托克拉拿下‌欧美孤儿药双认定‌，AML全球III期完成入组 2‌026年11月仿制药月报‌：CDE承办289项注册申报，234个品种过评，18款首家，心血管药领跑 EGFR 当前排名 第4名 77.53分 摩熵指数 4个 新获批上市药物 摩熵指数榜单TOP5 靶点 企业 CD19 100 CD3 91.57 KRAS 87.52 EGFR 77.53 PSMA 76.5 江苏恒瑞医药股份有限公司 99.5 华润医药集团有限公司 98.17 正大天晴药业集团股份有限公司 97.28 上海复星医药（集团）股份有限公司 96.32 石药控股集团有限公司 95.68 查看摩熵指数完整榜单 setTimeout(() => { $('.rankIndex-card-tagSystem .tabs .tab-item').click(function () { $('.rankIndex-card-tagSystem .rank-list.active-list').removeClass('active-list') $(`.rankIndex-card-tagSystem .rank-list.${this.dataset.id}`).addClass('active-list') $('.rankIndex-card-tagSystem .tabs .active').removeClass('active') $(this).addClass('active') }) }, 1000); 中国药品审评 更多 数据来源： 更新时间： getStackedLineChartData(1) 美国FDA批准药品 更多 数据来源： 更新时间： getStackedBarChartData(1) 添加收藏 新建收藏夹 新建收藏夹 取消 确认 下载完整报告 您即将下载以下报告，点击确认后即可下载，如需查看更多报告点击前往摩熵咨询报告大厅 页 PDF 确认下载 更多报告 对不起，您今日剩余下载额度不足，请明日再来！ 返回 对不起！您还未登录！请登录后查看 立即登录",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "391677ffb332fa7f",
+    "score": 1.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 1,
+      "impact": 0.8
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "wuxi-global-expansion",
+    "confidence": 0.9,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；内容为企业扩产和研发投入，8.5亿美元并非授权首付或收购对价",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "J&J, WuXi AppTec expand US presence as Bayer, WuXi Biologics grow in China",
+    "url": "https://endpoints.news/jj-wuxi-apptec-expand-us-presence-as-bayer-wuxi-biologics-grow-in-china/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "J&J's $850M commitment: The drugmaker said it plans to spend nearly $750 million across three facilities in Puerto Rico and more than $100 million on expanding its electrophysiology R&D capabilities in ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "589fcc0bfd7b5be3",
+    "score": 1.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0.8,
+      "first_mover": 0,
+      "tier": 0.7,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "flagship-obesity",
+    "confidence": 0.94,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为内部研发项目进入临床的报道，未披露对外授权或合作",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Flagship's Pioneering Medicines enters clinic with Rhythm-like obesity drug",
+    "url": "https://endpoints.news/flagships-pioneering-medicines-enters-clinic-with-rhythm-like-obesity-drug/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Flagship Pioneering's internal drug development team is finally entering the clinic, about seven years after the biotech incubator set up Pioneering Medicines. And the group is going into what has become one ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "eebaec4d339237fa",
+    "score": 1.8,
+    "dims": {
+      "amount": 0.0,
+      "stage": 0.8,
+      "first_mover": 0.4,
+      "tier": 0.0,
+      "impact": 0.6
+    },
+    "flags": [
+      "not_bd",
+      "stale_news",
+      "no_body_material",
+      "conference_review",
+      "thin_material"
+    ],
+    "cluster_key": "esmo-2026-oncology",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "学术会议研发盘点综述，无交易对手方，非BD交易条目",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "仅有标题，无正文素材"
+    ],
+    "title": "2026 ESMO 肿瘤药物研发盘点：生存证据与临床定位如何支撑管线决策",
+    "url": "https://www.pharnexcloud.com/zixun/sd_393817",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "a9f3826126cf7598",
+    "score": 1.7,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.7,
+      "impact": 1.0
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "jzp6979-epilepsy",
+    "confidence": 0.93,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "早期抗癫痫药临床数据，无授权、收购或合作交易，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
+    "url": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Jazz Pharmaceuticals said its experimental drug JZP6979 reduced seizure frequency by at least 50% in a small group of patients with a rare form of genetic epilepsy. The results came from the first 11 patients ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "caf6e8f2396a5d08",
+    "score": 1.6,
+    "dims": {
+      "amount": 0,
+      "stage": 1,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "roundup",
+      "older_than_7_days"
+    ],
+    "cluster_key": "vertex-povetacicept",
+    "confidence": 0.98,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；聚焦FDA延长审评及研发新闻，未出现交易对手方，且非近日新闻",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "STAT Plus: FDA extends assessment of experimental Vertex kidney drug",
+    "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/",
+    "sources": [
+      "stat_biotech",
+      "stat_pharma"
+    ],
+    "content": "STAT PlusNewsletterThe Readout FDA extends assessment of experimental Vertex kidney drug FDA explains Capricor rejection, the patient burden with ‘right to try,’ and more biotech news Manage alerts for this article Save this story for later Share this article JOSEPH PREZIOSO/AFP via Getty Images By Elaine ChenNov. 27, 2026 National Biotech Reporter Elaine Chen[email protected]Elaine’s stories explore the boom in new obesity treatments, new drug payment models, the ways companies are affected by FDA changes, and the emerging psychedelics drug sector. She co-writes The Readout newsletter, and co-hosts STAT’s weekly biotech podcast, The Readout Loud. You can reach Elaine on Signal at elaineywchen.70. Want to stay on top of the science and politics driving biotech today? Sign up to get our biotech newsletter in your inbox. Good morning. Hope you had a wonderful Thanksgiving. If you’re working today, good luck pressing through one more day to the weekend.Advertisement FDA extends review of Vertex kidney drug The FDA is extending its assessment of Vertex’s investigational kidney drug, as the company faces questions about potential safety concerns. STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus in-depth analysis, newsletters, premium events, and news alerts. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In biotechnology, drug development, FDA, Pharmaceuticals, STAT+, Vertex Submit a correction requestReprints Elaine Chen National Biotech Reporter Elaine’s stories explore the boom in new obesity treatments, new drug payment models, the ways companies are affected by FDA changes, and the emerging psychedelics drug sector. She co-writes The Readout newsletter, and co-hosts STAT’s weekly biotech podcast, The Readout Loud. You can reach Elaine on Signal at elaineywchen.70. Newsletter Your morning rundown of the science, politics, and money driving biotech today Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended The Readout The Readout December 4, 2026 STAT Plus: FDA approves first drug for CNS lymphoma By Meghana Keshavan The Readout The Readout December 3, 2026 STAT Plus: GSK tests Shingrix in heart attack, stroke trial By Meghana Keshavan and Andrew Joseph Advertisement Biotech Biotech December 3, 2026 STAT Plus: Biogen reports mixed outcomes from trials of lupus drug By Adam Feuerstein Adam's Biotech Scorecard Adam's Biotech Scorecard December 3, 2026 STAT Plus: The fragility of ImmunityBio’s brain tumor survival data By Adam Feuerstein Biotech Biotech December 2, 2026 STAT Plus: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million By Andrew Joseph Subscriber Picks STAT Plus: Epic Systems is the house that Judy Faulkner built. She intends to defend it By Casey Ross and Brittany Trang STAT Plus: The U.S. wants faster clinical trials. But first, it needs more willing patients By Margaret Manto STAT Plus: From slashed quality scores to 'Medicare for All,' Medicare Advantage faces regulatory tidal wave By Bob Herman How STAT got inside Epic Systems By Rick Berke STAT Plus: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial By Adam Feuerstein Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "ed2697b74e8ff7ea",
+    "score": 1.5,
+    "dims": {
+      "amount": 0,
+      "stage": 1,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.2
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "thin_material"
+    ],
+    "cluster_key": "candel-prostate-cancer",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为FDA对前列腺癌数据的监管评估，没有交易对手方",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "STAT Plus: FDA sees Candel’s prostate cancer data as insufficient",
+    "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/",
+    "sources": [
+      "stat_biotech",
+      "stat_pharma"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "7c06572bfe6a8f40",
+    "score": 1.5,
+    "dims": {
+      "amount": 0,
+      "stage": 1,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.2
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "older_than_7_days",
+      "thin_material"
+    ],
+    "cluster_key": "deramiocel-fda",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为FDA监管决定评论，没有授权或收购对手方，且非近日新闻",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "In blocking deramiocel, the FDA betrayed the rare disease community",
+    "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/",
+    "sources": [
+      "stat_biotech"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "fe367a9bfb745af2",
+    "score": 1.4,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.5,
+      "impact": 0.9
+    },
+    "flags": [
+      "not_bd",
+      "roundup"
+    ],
+    "cluster_key": "biopharma-weekly-roundup",
+    "confidence": 0.87,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "汇集网络安全事件与早期临床数据，未披露具体交易，属非交易条目。",
+    "article_type": "landscape_review",
+    "verify_todo": [],
+    "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+    "url": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News. \"We are actively ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "371db4bde415ea2a",
+    "score": 1.4,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0,
+      "impact": 1.4
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "us-drug-pricing-policy",
+    "confidence": 0.91,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "美国药品定价立法提案，无交易对手方，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Auchincloss steers away from IRA, proposes four new drug bills",
+    "url": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "While many Democrats weigh aggressive new measures to rein in the price of drugs, Rep. Jake Auchincloss (D-MA) and five other colleagues are proposing a different, bipartisan route before his party takes over Congress next ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "bd324a83b8cadf01",
+    "score": 1.3,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0,
+      "impact": 1.3
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "drug-pricing-disclosure-policy",
+    "confidence": 0.88,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "药企对国会披露要求提出异议，未发生具体BD交易，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Drugmakers resist Democrats' call for Trump drug pricing disclosures",
+    "url": "https://endpoints.news/drugmakers-resist-democrats-call-for-trump-drug-pricing-disclosures/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Multiple pharmaceutical companies are pushing back in meetings with congressional Democrats against requests for unredacted versions of their drug pricing contracts with the Trump administration, according to people familiar with the discussions. The meetings offer ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "1692443cb382340d",
+    "score": 1.3,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0,
+      "impact": 1.3
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "fda-mrna-oversight",
+    "confidence": 0.92,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "FDA拟调整mRNA疫苗监管标准，无交易对手方，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
+    "url": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "The Food and Drug Administration plans to strengthen oversight and quality control standards for mRNA vaccines and other new technologies, the agency said in a statement released this week. The Wednesday",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "8da80636150b9d6d",
+    "score": 1.3,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.4,
+      "impact": 0.9
+    },
+    "flags": [
+      "not_bd",
+      "roundup"
+    ],
+    "cluster_key": "biopharma-weekly-roundup",
+    "confidence": 0.89,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "行业周报涵盖网络安全与监管政策，未形成具体交易，属非交易条目。",
+    "article_type": "landscape_review",
+    "verify_todo": [],
+    "title": "STAT Plus: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+    "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/",
+    "sources": [
+      "stat_pharma"
+    ],
+    "content": "STAT PlusNewsletterPharmalot Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more Two lawmakers are introducing a measure to delay a 340B drug rebate model Manage alerts for this article Save this story for later Share this article Alex Hogan/STAT By Ed SilvermanDec. 4, 2026 Pharmalot Columnist, Senior Writer Ed Silverman[email protected]Ed’s stories explore prescription drug pricing, affordability and access, as well issues surrounding patents, litigation, and legislation. He is also the author of the morning Pharmalittle newsletter and the afternoon Pharmalot newsletter. And so, another working week will soon draw to a close. Not a moment too soon, yes? This is, you may recall, our treasured signal to daydream about weekend plans. Our agenda is, so far, rather modest, given that we have been under the weather the past few days. Nonetheless, we will promenade the official mascots and observe some ancient rituals — namely, seeking light in a sometimes darkening world and enjoying a sufganiyot or two. We also plan to hold another listening party, where the rotation will likely include this, this, this, this and this. And what about you? The holiday season has arrived so this may be an opportunity to visit the nearest temple of consumption to load up on gifts. If crowds are not your thing, you could stay put and winterize your castle. Or you may want to grab a shot of stimulation and plan the rest of your life. Well, whatever you do, have a grand time. But be safe. Enjoy, and see you soon. … The U.S. Food and Drug Administration is revamping how it evaluates messenger RNA vaccines as it prepares to consider new products like the breakthrough skin cancer shot from Merck and Moderna, Bloomberg News tells us. The agency plans to set new standards for evaluating the risks of vaccines depending on who they are intended for. It will also review how it tests for vaccine contamination. An FDA official said the agency aims to clarify its approach for the public and companies as it assesses more new technologies. The review comes at a crucial time for companies developing mRNA vaccines.Advertisement Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyber attack, Digitec notes. A hacker group called Inception claims to have stolen highly sensitive data belonging to approximately 3 million people — including ​information on ⁠patients, employees, and health care workers — and is threatening to publish the data online today. It is not yet clear whether the hackers are demanding a ransom. Roche is not commenting other than announcing in a statement that it is aware of the claims and has brought in both internal and external IT experts for the investigation. STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus in-depth analysis, newsletters, premium events, and news alerts. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In pharmalittle, STAT+ Submit a correction requestReprints Ed Silverman Pharmalot Columnist, Senior Writer Ed’s stories explore prescription drug pricing, affordability and access, as well issues surrounding patents, litigation, and legislation. He is also the author of the morning Pharmalittle newsletter and the afternoon Pharmalot newsletter. Newsletter Understand how science, health policy, and medicine shape the world every day Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended Pharmalot Pharmalot December 7, 2026 STAT Plus: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more By Ed Silverman Pharmalot Pharmalot December 4, 2026 STAT Plus: Up and down the ladder: The latest comings and goings By Ed Silverman Advertisement Pharmalot Pharmalot December 3, 2026 STAT Plus: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence By Ed Silverman Pharmalot Pharmalot December 3, 2026 STAT Plus: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more By Ed Silverman Pharmalot Pharmalot December 2, 2026 STAT Plus: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more By Ed Silverman Subscriber Picks STAT Plus: Epic Systems is the house that Judy Faulkner built. She intends to defend it By Casey Ross and Brittany Trang STAT Plus: The U.S. wants faster clinical trials. But first, it needs more willing patients By Margaret Manto How STAT got inside Epic Systems By Rick Berke STAT Plus: Men popularized longevity. Women may be the first to benefit By Sarah Todd I was a Theranos whistleblower. In ‘You Can See Everything,’ Elizabeth Holmes is still lying By Tyler Shultz Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "a3548d5180973d0c",
+    "score": 1.2,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0,
+      "impact": 1.2
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "340b-rebate-policy",
+    "confidence": 0.9,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "围绕340B折扣政策及司法进展，无交易对手方，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "HHS’ new 340B rebate model pilot gets early wins",
+    "url": "https://endpoints.news/hhs-new-340b-rebate-model-pilot-gets-early-wins/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "December 7, 2026 03:22 PM EST Pharma HHS’ new 340B re­bate mod­el pi­lot gets ear­ly wins Nicole DeFeudis Senior Reporter Maya Goldman FDA Reporter The phar­ma­ceu­ti­cal in­dus­try has scored two ten­ta­tive wins in its bid to rein in a fed­er­al drug dis­count pro­gram for hos­pi­tals. A Maine fed­er­al judge … Sign up to read this article for free. Get free access to a limited number of articles, plus choose newsletters to get straight to your inbox. SIGN UP LOG IN BECOME A PREMIUM SUBSCRIBER",
+    "summary": "The pharmaceutical industry has scored two tentative wins in its bid to rein in a federal drug discount program for hospitals. A Maine federal judge on Friday denied a request to stop the government from ...",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "bebc38d18f56ee45",
+    "score": 1.2,
+    "dims": {
+      "amount": 0,
+      "stage": 0.5,
+      "first_mover": 0,
+      "tier": 0.4,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "roundup"
+    ],
+    "cluster_key": "pharmalittle-2026-12-03",
+    "confidence": 0.98,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为临床结果、监管批准及行业政策资讯汇编，无明确交易对手方",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "STAT Plus: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more",
+    "url": "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/",
+    "sources": [
+      "stat_pharma"
+    ],
+    "content": "STAT PlusNewsletterPharmalot Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more Job losses rose in the U.S. pharmaceutical industry last month Manage alerts for this article Save this story for later Share this article Alex Hogan/STAT By Ed SilvermanDec. 3, 2026 Pharmalot Columnist, Senior Writer Ed Silverman[email protected]Ed’s stories explore prescription drug pricing, affordability and access, as well issues surrounding patents, litigation, and legislation. He is also the author of the morning Pharmalittle newsletter and the afternoon Pharmalot newsletter. Rise and shine, everyone, another busy day is on the way. And it is getting off to a pleasant start here on the Pharmalot campus, where clear blue skies and cool breezes are greeting us. The official mascots, meanwhile, have finished keeping passersby at bay and are now happily snoozing in their respective corners. As for us, we are under the weather and so the trusty kettle is working overtime. So far, we are veering between ginger peach and pomegranate green. Of course, you are invited to join us. Meanwhile, here is the latest menu of tidbits. As always, do keep in touch. And best of luck today. … Novo Nordisk disclosed that its higher-dose Ozempic pill to treat diabetes has been approved by the U.S. Food and Drug Administration, The Wall Street Journal notes. The drugmaker said the regulators approved the 25-milligram, once-daily Ozempic pill to improve blood-sugar control in adults with type 2 diabetes and to reduce the risk of major cardiovascular events in high-risk patients. The Ozempic pill in 1.5- , 4-, and 9-milligram doses was launched in the U.S. in May, and Novo expects to launch the 25-milligram dose in January 2027. The approval comes after a trial showed the higher dose pill led to “statistically significant” reductions in blood sugar and weight in patients.Advertisement Proposed U.S. and Chinese restrictions on biotechnology have stalled a boom in dealmaking, disrupting funding of experimental treatments for cancer, autoimmune diseases, and ​other conditions, Reuters explains. Some investors are reconsidering planned partnerships with Chinese drug developers, after Beijing proposed export controls on several biopharmaceutical technologies on Oct. 16. The U.S. proposals, which are open for consultation and ​due to be finalized by March, are forcing part of the biotech sector to rethink how to share risks and rewards of drug development. They could bar American equity investments and joint ventures ​involving Chinese biotechnology, while allowing licensing deals — which currently dominate big pharmaceutical companies’ investments.Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as one of its most important growth drivers, STAT tells us. The drug, called litifilimab, failed to reduce the disease activity or improve symptoms in patients with systemic lupus erythematosus, or SLE, a type of chronic autoimmune disease in which the body’s own immune system attacks healthy tissue, leading to organ damage, joint pain, and other debilitating symptoms. But in a separate study, litifilimab delivered statistically significant benefits to patients with cutaneous lupus erythematosus, or CLE, a form of the disease that only affects the skin. STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus in-depth analysis, newsletters, premium events, and news alerts. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In pharmalittle, STAT+ Submit a correction requestReprints Ed Silverman Pharmalot Columnist, Senior Writer Ed’s stories explore prescription drug pricing, affordability and access, as well issues surrounding patents, litigation, and legislation. He is also the author of the morning Pharmalittle newsletter and the afternoon Pharmalot newsletter. Newsletter Understand how science, health policy, and medicine shape the world every day Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended Pharmalot Pharmalot December 7, 2026 STAT Plus: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more By Ed Silverman Pharmalot Pharmalot December 4, 2026 STAT Plus: Up and down the ladder: The latest comings and goings By Ed Silverman Advertisement Pharmalot Pharmalot December 4, 2026 STAT Plus: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more By Ed Silverman Pharmalot Pharmalot December 3, 2026 STAT Plus: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence By Ed Silverman Pharmalot Pharmalot December 2, 2026 STAT Plus: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more By Ed Silverman Subscriber Picks STAT Plus: Epic Systems is the house that Judy Faulkner built. She intends to defend it By Casey Ross and Brittany Trang STAT Plus: The U.S. wants faster clinical trials. But first, it needs more willing patients By Margaret Manto How STAT got inside Epic Systems By Rick Berke STAT Plus: Men popularized longevity. Women may be the first to benefit By Sarah Todd I was a Theranos whistleblower. In ‘You Can See Everything,’ Elizabeth Holmes is still lying By Tyler Shultz Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "b384bdfb70bfc3c1",
+    "score": 1.0,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.5,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "thin_material"
+    ],
+    "cluster_key": "fda-leadership",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "FDA人事与内部管理表态，无授权、收购或合作交易，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "FDA's Brenner vows to be 'relentless advocate' for staff",
+    "url": "https://endpoints.news/fdas-brenner-vows-to-be-relentless-advocate-for-staff/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "New Acting FDA Commissioner Sara Brenner pledged to listen to staff and push for support to help them do their jobs in her first communication to the agency on Monday. \"I will ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "4097f8fc72fa938d",
+    "score": 1.0,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.7
+    },
+    "flags": [
+      "not_bd",
+      "insufficient_material",
+      "thin_material"
+    ],
+    "cluster_key": "baili-biotech-adc",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "仅有标题，无正文素材；非交易条目，成稿前需补一手材料。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "核实具体适应症、药物及监管状态"
+    ],
+    "title": "第 3 项！百利天恒 ADC 又一适应症拟纳入突破性疗法",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_402917",
+    "sources": [
+      "pharnexcloud",
+      "phirda_industry"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "97e372af8c85552d",
+    "score": 1.0,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.5,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "thin_material"
+    ],
+    "cluster_key": "biopharma-executive-moves",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "高管入职与离任消息，无交易对手方，属非交易条目。",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+    "url": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "c541d6fe36c73947",
+    "score": 1.0,
+    "dims": {
+      "amount": 0,
+      "stage": 0.5,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.2
+    },
+    "flags": [
+      "not_bd",
+      "roundup",
+      "title_only",
+      "thin_material"
+    ],
+    "cluster_key": "pharmalittle-2026-12-02",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；标题显示为AbbVie药物结果和FDA争议等新闻汇编，未包含交易",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "STAT Plus: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
+    "url": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/",
+    "sources": [
+      "stat_pharma"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "d615de213480b5cb",
+    "score": 1.0,
+    "dims": {
+      "amount": 0,
+      "stage": 0.5,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.2
+    },
+    "flags": [
+      "not_bd",
+      "roundup",
+      "title_only",
+      "thin_material"
+    ],
+    "cluster_key": "pharmalittle-2026-12-01",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；标题显示为FDA人事和竞品研发新闻汇编，未涉及具体交易",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "STAT Plus: Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
+    "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/",
+    "sources": [
+      "stat_pharma"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "c835d4b8f097d37e",
+    "score": 0.9,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.4,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "insufficient_material",
+      "thin_material"
+    ],
+    "cluster_key": "jyelei-eylea-biosimilar",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "仅有标题，无正文素材；非交易条目，成稿前需补一手材料。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "核实获批信息及是否存在许可或商业合作"
+    ],
+    "title": "FDA Approves Jyelei As Interchangeable Biosimilar to Eylea",
+    "url": "https://www.pharmexec.com/view/fda-approves-jyelei-interchangeable-biosimilar-eylea",
+    "sources": [
+      "pharmexec_partnership",
+      "pharmexec_irlp"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "00bc7393e42e90bc",
+    "score": 0.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "insufficient_material",
+      "thin_material"
+    ],
+    "cluster_key": "arayhu-adhd-approval",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "仅有标题，无正文素材；非交易条目，成稿前需补一手材料。",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "核实监管批准信息及是否存在相关交易"
+    ],
+    "title": "FDA Approves Arayhu as Oral Treatment for ADHD",
+    "url": "https://www.pharmexec.com/view/fda-approves-arayhu-oral-treatment-adhd",
+    "sources": [
+      "pharmexec_partnership",
+      "pharmexec_irlp"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "4a78657f0650b246",
+    "score": 0.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "fda-leadership",
+    "confidence": 0.95,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "FDA高层人事变动图表汇总，无交易关系，属非交易条目。",
+    "article_type": "landscape_review",
+    "verify_todo": [],
+    "title": "The week in charts: the FDA’s revolving door",
+    "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+    "sources": [
+      "biopharmadive_deals",
+      "biopharmadive_home"
+    ],
+    "content": "An article from This week in charts The week in charts: the FDA’s revolving door The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. Published Dec. 4, 2026 Jonathan Gardner Senior Reporter Share Copy link Email LinkedIn X/Twitter Facebook Print License Add us on Google Getty Images This is the latest installment in a series where BioPharma Dive uses data visualization to recap what’s going on across the industry. Today, we’re looking at the Food and Drug Administration’s revolving door and how investors responded to long-awaited data for an emerging kind of cancer immunotherapy. As 2026 comes to a close, the Food and Drug Administration finds its highest-ranking position in flux once again. Biopharmaceutical executives have long been waiting for the day a full-time commissioner again takes over the FDA, ending what’s been something of a revolving door at the agency’s top job. But since the abrupt end of Marty Makary’s tenure in May, that role has been filled only by placeholder appointees. if (window.dfp_visibility === 'mobile' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid1', [[300, 250], 'fluid'], 'dfp-hybrid1-mobile' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'mobile' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid1-mobile')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid1'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-mobile'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid1-mobile'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); if (window.dfp_visibility === 'desktop' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid2', [[300, 250], 'fluid'], 'dfp-hybrid2-desktop' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'desktop' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid2-desktop')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid2'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-desktop'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid2-desktop'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); Kyle Diamantas, the agency’s deputy commissioner of food, brought some needed stability to the FDA in stepping in for Makary. But Diamantas is on his way out, and the White House yanked the nomination of Heidi Overton amid little Senate support. This past week, Health and Human Services Secretary Robert F. Kennedy Jr. named Sara Brenner the regulator’s latest interim leader, reprising a role she’d held less than two years ago. But what comes next is far from clear. With Democrats just about a month away from assuming control of the Senate, the odds are against the Trump administration finding a nominee that can fit Kennedy’s “MAHA” agenda and win enough votes in Congress. This likely impasse led analysts at TD Cowen to predict the FDA will be without a full-time commissioner for the remainder of Trump’s term — continuing an unprecedented run of leadership changes. Still, industry watchers are optimistic about the directors currently in place at the FDA’s main “CDER” and “CBER” drug review offices. Michael Davis and Karim Mikhail claimed those jobs on a temporary basis in May and have since been awarded permanent positions. A TD Cowen survey of industry executives found that many believe clearer signs of a return to “business as usual” lie ahead, such as the FDA hitting approval decision deadlines more frequently and holding advisory committees for more challenging applications. The FDA's revolving door Personnel changes at the top level of the Food and Drug Administration since January 2025. Summit Therapeutics made important progress this week toward settling one of the biggest debates in oncology research. That dispute has centered around whether drugs aimed at two well-known cancer targets, “PD-1” and “VEGF,” will prove superior to therapies that impact PD-1 alone. If successful, these so-called PD-1/VEGF inhibitors could upend care for many different cancers and become blockbuster products. That’s made the progress of a drug Summit and partner Akeso are developing, ivonescimab, particularly closely watched. if (window.dfp_visibility === 'mobile' ) { googletag.cmd.push(function() { googletag.defineSlot( '/3618/biopharmadive/biopharmadivehybrid2', [[300, 250], 'fluid'], 'dfp-hybrid2-mobile' ).addService(googletag.pubads()); }); } waitToLoadAds.push(function() { googletag.cmd.push(function() { if (window.dfp_visibility === 'mobile' ) { window.onDvtagReady?.(() => googletag.display('dfp-hybrid2-mobile')); googletag.pubads().addEventListener('slotRenderEnded', function (event) { var adUnitPath = '/3618/biopharmadive/biopharmadivehybrid2'; var onProformative = false; if (onProformative && event.slot.getAdUnitPath() === adUnitPath && !event.isEmpty ) { var adUnitPathWithVisibility = adUnitPath + '-mobile'; var selector = '.pf-comments__ad-wrapper #dfp-hybrid2-mobile'; if (!$(selector).closest('.pf-comments__ad-wrapper').hasClass('borders')) { $(selector).closest('.pf-comments__ad-wrapper').addClass('borders') } } }); } }); }); On Monday, Summit disclosed long-awaited data from a study known as HARMONi-3. That trial pitted a combination of ivonescimab and chemotherapy against Merck & Co.’s PD-1 drug Keytruda and chemo in first-line lung cancer, and found that the ivonescimab regimen reduced the relative risk of tumor progression or death by 30%. There are still important hurdles for Summit and Akeso to clear. They haven’t yet determined the ivonescimab and chemo combination will help people live longer. It’s also unclear whether the FDA will approve the regimen without such a benefit. The regulator rejected a previous application in a different setting, in part, because of questions about ivonescimab’s impact on survival. Nonetheless, Wall Street investors applauded Summit’s results and flocked to shares in other companies also developing PD-1/VEGF drugs. PD-1/VEGF rivals lifted by Summit data Multiple PD-1/VEGF drug developers saw their stock price jump following the HARMONi-3 readout. (function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})(); Crescent Biopharma, which has a drug called CR-001 in several early and mid-stage trials, was the biggest beneficiary of Summit’s success. Its shares climbed 45% immediately after the news, a surge Crescent quickly parlayed into a $250 million stock sale. Other publicly traded companies advancing PD-1/VEGF drugs saw more modest increases. Three-percent rises were recorded by BioNTech — which is co-developing a therapy called pumitamig with Bristol Myers Squibb — and Shanghai Junshi Biosciences, a China-based drugmaker with a similar medicine that’s also in Phase 3 trials. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print License Filed Under: FDA, Clinical Trials",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "ce253a3a2a39c322",
+    "score": 0.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "insufficient_material",
+      "thin_material"
+    ],
+    "cluster_key": "china-rd-data-review",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "仅有标题，无正文素材；研发申请数据汇总非交易条目，成稿前需补材料。",
+    "article_type": "landscape_review",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料",
+      "核实报告覆盖的申报与获批项目"
+    ],
+    "title": "2026年第48周11.23-11.29国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析",
+    "url": "https://www.pharnexcloud.com/zixun/bg_401796",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "7568df8c6b268a25",
+    "score": 0.8,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.3,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "roundup",
+      "thin_material"
+    ],
+    "cluster_key": "healthcare-conference",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；仅为医疗行业会议观察，未出现具体授权、收购或合作事件",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "What NYC’s healthcare pros are talking about",
+    "url": "https://endpoints.news/what-nycs-healthcare-pros-are-talking-about/",
+    "sources": [
+      "endpoints_rss"
+    ],
+    "content": "",
+    "summary": "Yesterday, I stopped by the annual Forbes Healthcare Summit in NYC, to find out what’s on people’s minds across health systems and health tech startups. Here are a few things that stood out to me ...",
+    "access": "rss",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "2b2a9e03e8fa42d3",
+    "score": 0.8,
+    "dims": {
+      "amount": 0.0,
+      "stage": 0.0,
+      "first_mover": 0.0,
+      "tier": 0.0,
+      "impact": 0.8
+    },
+    "flags": [
+      "not_bd",
+      "stale_news",
+      "no_body_material",
+      "thin_material"
+    ],
+    "cluster_key": "trial-reporting-compliance",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "合规监管动态，无交易关系，非BD新闻，无成稿素材",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材"
+    ],
+    "title": "STAT Plus: In a rare move, the FDA cites two drugmakers for failing to report clinical trial results to a database",
+    "url": "https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/",
+    "sources": [
+      "stat_pharma"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "015657e947e6a2f6",
+    "score": 0.6,
+    "dims": {
+      "amount": 0.0,
+      "stage": 0.0,
+      "first_mover": 0.0,
+      "tier": 0.0,
+      "impact": 0.6
+    },
+    "flags": [
+      "not_bd",
+      "no_body_material",
+      "unknown_date",
+      "thin_material"
+    ],
+    "cluster_key": "oral-film-formulation",
+    "confidence": 0.35,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "剂型改良与市场表现讨论，无交易对手方，非BD交易条目，发布日期未知",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材",
+      "发布日期未知"
+    ],
+    "title": "口溶膜改良新药，市场表现怎么样？",
+    "url": "https://bydrug.pharmcube.com/news/detail/147916f7c96353d79937daee837ddc71",
+    "sources": [
+      "pharmcube"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "2a4394e3b0af2bb3",
+    "score": 0.5,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.2,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "thin_material"
+    ],
+    "cluster_key": "medical-data-tools",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；属于医药数据工具采购选型文章，不涉及药物资产交易",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "年终采购倒计时｜医药数据工具选型参考：覆盖院端、零售、研发全场景",
+    "url": "https://www.pharnexcloud.com/zixun/sx_400845",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "ed4a725d4fae67fb",
+    "score": 0.5,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.2,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "thin_material"
+    ],
+    "cluster_key": "fda-leadership",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；为FDA代理负责人的人事报道，不涉及药品授权或并购",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+    "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+    "sources": [
+      "biopharmadive_home"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "d3d77807eb8b3e29",
+    "score": 0.5,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.2,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd"
+    ],
+    "cluster_key": "fda-leadership",
+    "confidence": 0.98,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；聚焦FDA领导层人选与政策立场，不涉及BD交易",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "STAT Plus: What to know about RFK Jr.’s new picks to lead the FDA",
+    "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/",
+    "sources": [
+      "stat_biotech",
+      "stat_pharma"
+    ],
+    "content": "STAT PlusPolitics What to know about RFK Jr.’s new picks to lead the FDA Sara Brenner and Jeff Vacirca are physicians aligned with the MAHA movement Manage alerts for this article Save this story for later Share this article Jacquelyn Martin/AP By Margaret Manto and Anil OzaDec. 1, 2026 Margaret Manto[email protected]Margaret is a Washington correspondent covering the Food and Drug Administration and other federal health agencies. Reach her on Signal at margaretmanto.61.Anil Oza[email protected]Anil Oza is a general assignment reporter at STAT focused on the NIH and health equity. You can reach him on Signal at aniloza.16. WASHINGTON — On Monday, health secretary Robert F. Kennedy Jr. announced two new leaders for the embattled Food and Drug Administration: Sara Brenner, a longtime FDA scientist, will be acting commissioner, and Jeff Vacirca, an oncologist and health care executive, will serve as deputy commissioner for drugs. The current acting commissioner, Kyle Diamantas, is set to step down on Friday, after the administration withdrew its nomination of Heidi Overton to lead the agency. Brenner and Vacirca will join an agency desperate for stability. Leadership turnover, personnel cuts, and political interference in scientific decisions have repeatedly rattled the FDA over the last 18 months, contributing to staff attrition and worrying the industry leaders who rely on the agency’s reviews to bring medical products to market. Advertisement Related Story STAT Plus: What was lost at the FDA The FDA is also staring down the reauthorization of the Prescription Drug User Fee Act, which must be passed by fall 2027 to avoid interrupting the industry funding that supports much of the agency’s review work. STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus daily intelligence on Capitol Hill and the life sciences industry — by subscribing to STAT+. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In biotechnology, drug development, FDA, Pharmaceuticals, Policy, RFK Jr., STAT+ Submit a correction requestReprints Margaret Manto Washington Correspondent Margaret is a Washington correspondent covering the Food and Drug Administration and other federal health agencies. Reach her on Signal at margaretmanto.61. Anil Oza General Assignment Reporter Anil Oza is a general assignment reporter at STAT focused on the NIH and health equity. You can reach him on Signal at aniloza.16. Newsletter The latest updates in federal health agencies, research institutes, and U.S. policy Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended The Readout The Readout December 4, 2026 STAT Plus: FDA approves first drug for CNS lymphoma By Meghana Keshavan The Readout The Readout December 3, 2026 STAT Plus: GSK tests Shingrix in heart attack, stroke trial By Meghana Keshavan and Andrew Joseph Advertisement Biotech Biotech December 3, 2026 STAT Plus: Biogen reports mixed outcomes from trials of lupus drug By Adam Feuerstein Adam's Biotech Scorecard Adam's Biotech Scorecard December 3, 2026 STAT Plus: The fragility of ImmunityBio’s brain tumor survival data By Adam Feuerstein Biotech Biotech December 2, 2026 STAT Plus: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million By Andrew Joseph Subscriber Picks STAT Plus: Epic Systems is the house that Judy Faulkner built. She intends to defend it By Casey Ross and Brittany Trang STAT Plus: The U.S. wants faster clinical trials. But first, it needs more willing patients By Margaret Manto STAT Plus: From slashed quality scores to 'Medicare for All,' Medicare Advantage faces regulatory tidal wave By Bob Herman How STAT got inside Epic Systems By Rick Berke STAT Plus: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial By Adam Feuerstein Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "0d9e7c28077b7d71",
+    "score": 0.5,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.2,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "title_only",
+      "older_than_7_days",
+      "thin_material"
+    ],
+    "cluster_key": "ai-formula-discovery",
+    "confidence": 0.4,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；属于AI药物发现方法论文章，未涉及具体资产授权或收购",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材，成稿前需补一手材料"
+    ],
+    "title": "已有方剂怎么找新适应症？AI挖掘经典名方潜在方向的完整工作流拆解",
+    "url": "https://www.pharnexcloud.com/zixun/aigc_400254",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "ac1ca99ffeebcd26",
+    "score": 0.5,
+    "dims": {
+      "amount": 0.0,
+      "stage": 0.0,
+      "first_mover": 0.0,
+      "tier": 0.0,
+      "impact": 0.5
+    },
+    "flags": [
+      "not_bd",
+      "no_body_material",
+      "unknown_date",
+      "media_commentary",
+      "thin_material"
+    ],
+    "cluster_key": "clinical-trial-compliance-cn",
+    "confidence": 0.35,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "媒体评论类合规话题，无交易关系，非BD新闻，发布日期未知",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材"
+    ],
+    "title": "央视网痛批临床试验不规范",
+    "url": "https://bydrug.pharmcube.com/news/detail/14c9654230193eaee35263c799d6d7e9",
+    "sources": [
+      "pharmcube"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "d726cccd7f8d936a",
+    "score": 0.4,
+    "dims": {
+      "amount": 0,
+      "stage": 0,
+      "first_mover": 0,
+      "tier": 0.2,
+      "impact": 0.2
+    },
+    "flags": [
+      "not_bd",
+      "roundup"
+    ],
+    "cluster_key": "fda-leadership",
+    "confidence": 0.98,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "非交易条目；内容为人物专访和FDA人事新闻，未出现授权或收购关系",
+    "article_type": "event_report",
+    "verify_todo": [],
+    "title": "STAT Plus: A profile of Judy Faulkner, and a new FDA leader",
+    "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/",
+    "sources": [
+      "stat_biotech",
+      "stat_pharma"
+    ],
+    "content": "STAT PlusNewsletterD.C. Diagnosis A profile of Judy Faulkner, and a new FDA leader This is STAT’s D.C. Diagnosis newsletter Manage alerts for this article Save this story for later Share this article Michelle Stocker/AP By John WilkersonDec. 1, 2026 Washington Correspondent John Wilkerson[email protected]John writes about the politics of health care, and he is the author of the twice-weekly D.C. Diagnosis newsletter. You can reach John on Signal at John_Wilkerson.07. You’re reading the web edition of D.C. Diagnosis, STAT’s twice-weekly newsletter about the politics and policy of health and medicine. Sign up here to receive it in your inbox on Tuesdays and Thursdays. Urea “is not the sexiest ingredient,” but it’s great for treating dry skin, Dr. Oz says. Send news tips and skin care routines to [email protected] or John_Wilkerson.07 on Signal.Advertisement Inching closer Democrats are taking pains to avoid an internal fight over “Medicare for All.” STAT+ Exclusive Story Already have an account? Log in This article is exclusive to STAT+ subscribers Unlock this article — plus in-depth analysis, newsletters, premium events, and news alerts. Already have an account? Log in Individual plans Group plans Monthly $39 Totals $468 per year $39/month Get Started Totals $468 per year Starter $30 for 3 months, then $399/year $30 for 3 months Get Started Then $399/year Annual $399 Save 15% $399/year Get Started Save 15% 11+ Users Custom Savings start at 25%! Request A Quote Request A Quote Savings start at 25%! 2-10 Users $300 Annually per user $300/year Get Started $300 Annually per user View All Plans To read the rest of this story subscribe to STAT+. Subscribe Log In Congress, FDA, Health insurance, Policy, STAT+ Submit a correction requestReprints John Wilkerson Washington Correspondent John writes about the politics of health care, and he is the author of the twice-weekly D.C. Diagnosis newsletter. You can reach John on Signal at John_Wilkerson.07. Newsletter The latest updates in federal health agencies, research institutes, and U.S. policy Please enter a valid email address. Sign Up Your data will be processed in accordance with our Privacy Policy and Terms of Service. You may opt out of receiving STAT communications at any time. Recommended The Readout The Readout December 4, 2026 STAT Plus: FDA approves first drug for CNS lymphoma By Meghana Keshavan The Readout The Readout December 3, 2026 STAT Plus: GSK tests Shingrix in heart attack, stroke trial By Meghana Keshavan and Andrew Joseph Advertisement Biotech Biotech December 3, 2026 STAT Plus: Biogen reports mixed outcomes from trials of lupus drug By Adam Feuerstein Adam's Biotech Scorecard Adam's Biotech Scorecard December 3, 2026 STAT Plus: The fragility of ImmunityBio’s brain tumor survival data By Adam Feuerstein Biotech Biotech December 2, 2026 STAT Plus: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million By Andrew Joseph Subscriber Picks STAT Plus: Epic Systems is the house that Judy Faulkner built. She intends to defend it By Casey Ross and Brittany Trang STAT Plus: The U.S. wants faster clinical trials. But first, it needs more willing patients By Margaret Manto STAT Plus: From slashed quality scores to 'Medicare for All,' Medicare Advantage faces regulatory tidal wave By Bob Herman STAT Plus: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial By Adam Feuerstein How STAT got inside Epic Systems By Rick Berke Share options X Bluesky LinkedIn Facebook Email Doximity Copy link Reprints",
+    "summary": "",
+    "access": "full",
+    "entity_tags": [],
+    "lang": "en",
+    "scored_at": "2026-12-07T22:04:54Z"
+  },
+  {
+    "id": "4cf487d6966d4994",
+    "score": 0.3,
+    "dims": {
+      "amount": 0.0,
+      "stage": 0.0,
+      "first_mover": 0.0,
+      "tier": 0.0,
+      "impact": 0.3
+    },
+    "flags": [
+      "not_bd",
+      "no_body_material",
+      "promotional_content",
+      "unknown_date",
+      "thin_material"
+    ],
+    "cluster_key": "none",
+    "confidence": 0.3,
+    "deal_key": "",
+    "upfront_usd": 0,
+    "total_usd": 0,
+    "reasoning": "培训项目招生推广内容，无交易信息，发布日期未知，非BD新闻",
+    "article_type": "event_report",
+    "verify_todo": [
+      "仅有标题，无正文素材"
+    ],
+    "title": "读懂规则，赢得市场｜首期创新药决策研修计划招募中",
+    "url": "https://www.phirda.com/artilce_44382.html?module=trackingCodeGenerator",
+    "sources": [
+      "phirda_industry"
+    ],
+    "content": "",
+    "summary": "",
+    "access": "headline",
+    "entity_tags": [],
+    "lang": "cn",
+    "scored_at": "2026-12-07T22:04:54Z"
+  }
+]

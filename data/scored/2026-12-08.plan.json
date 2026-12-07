@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-08",
+  "count": 2,
+  "plan": [
+    {
+      "type": "landscape_review",
+      "cluster_key": "roche-alzheimers-licensing",
+      "lead_id": "cceabc5ce1ca406c",
+      "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
+      "score": 3.4,
+      "member_ids": [
+        "cceabc5ce1ca406c"
+      ],
+      "deal_keys": [
+        "roche|unspecified|alzheimers-bet"
+      ],
+      "members": [
+        {
+          "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
+          "url": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
+          "score": 3.4,
+          "reasoning": "周报涉及阿尔茨海默病交易及授权定价议题，但对手方、阶段和金额均缺失。"
+        }
+      ],
+      "reasoning": "周报涉及阿尔茨海默病交易及授权定价议题，但对手方、阶段和金额均缺失。",
+      "verify_todo": [
+        "核实周报所指Roche阿尔茨海默病交易的具体对手方及公告日期",
+        "核实相关交易首付、里程碑、总额和临床阶段",
+        "区分近期交易与历史回顾内容"
+      ],
+      "flags": [
+        "incomplete_deal_details",
+        "roundup"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "event_report",
+      "cluster_key": "fabric-plushcare-acquisition",
+      "lead_id": "97f6fbedeb188a1d",
+      "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
+      "score": 2.5,
+      "member_ids": [
+        "97f6fbedeb188a1d"
+      ],
+      "deal_keys": [
+        "fabric|plushcare|telehealth-care"
+      ],
+      "members": [
+        {
+          "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
+          "url": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
+          "score": 2.5,
+          "reasoning": "虽为收购交易，但属于远程医疗服务整合，与药物BD关联度较低。"
+        }
+      ],
+      "reasoning": "虽为收购交易，但属于远程医疗服务整合，与药物BD关联度较低。",
+      "verify_todo": [
+        "核实收购价格、支付结构及业务范围",
+        "确认是否涉及药品或研发资产"
+      ],
+      "flags": [
+        "non_pharma_mna"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}

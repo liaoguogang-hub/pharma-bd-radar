@@ -1,20 +1,33 @@
 {
-  "date": "2026-12-07",
-  "count": 1,
+  "date": "2026-12-08",
+  "count": 2,
   "posts": [
     {
-      "rel": "2026/12/07/01-historical_compare-dff0693e.html",
-      "date": "2026-12-07",
-      "title": "70亿美元总额，首付仍未披露",
-      "kicker": "历史对照｜中国创新药BD",
-      "sub": "一则11月初旧交易，被月度审批数据与潜在总金额重新推到台前",
-      "hook": "2026年11月4日，SBP Group与勃林格殷格翰达成一项潜在总额70亿美元的合作，首付款却未披露。金额很大，能直接比较的付款数据却接近空白；这正是该交易最容易被误读的地方。",
-      "chars": 3690,
-      "site_rel": "posts/2026/12/07/01-historical_compare-dff0693e.html",
+      "rel": "2026/12/08/02-event_report-97f6fbed.html",
+      "date": "2026-12-08",
+      "title": "第六次收购后，Fabric进入心理照护",
+      "kicker": "Event Report｜医疗科技并购 · 评分不达标",
+      "sub": "Fabric收购PlushCare，把虚拟照护从医疗服务延伸至行为健康，但交易价格与整合方式仍未公开。",
+      "hook": "2026年7月底，Fabric完成对PlushCare的收购，这是其第六笔交易。一个月后，这笔仍未披露价格的收购才对外公布。收购金额、支付结构和业务范围均未找到公开数据，也无法确认是否涉及药品或研发资产。它更像一次医疗服务整合，而非医药BD交易。",
+      "chars": 4382,
+      "site_rel": "posts/2026/12/08/02-event_report-97f6fbed.html",
       "needs_review": false,
       "problems": [],
-      "below_threshold": false
+      "below_threshold": true
+    },
+    {
+      "rel": "2026/12/08/01-landscape_review-cceabc5c.html",
+      "date": "2026-12-08",
+      "title": "68笔授权交易升温，早期资产占比过半",
+      "kicker": "行业周报｜全球创新药授权 · 评分不达标",
+      "sub": "罗氏阿尔茨海默病交易仍缺关键条款，交易数量上升与定价约束并存",
+      "hook": "2026年12月5日，Endpoints News周报把罗氏的阿尔茨海默病布局列为头条，公开摘要却没有披露交易对手、临床阶段和金额。按素材所附数据库口径，2026年授权交易增至68笔，早期项目占39笔；交易规模扩大之际，授权定价保护条款也受到关注。",
+      "chars": 3327,
+      "site_rel": "posts/2026/12/08/01-landscape_review-cceabc5c.html",
+      "needs_review": false,
+      "problems": [],
+      "below_threshold": true
     }
   ],
-  "all_count": 73
+  "all_count": 75
 }
