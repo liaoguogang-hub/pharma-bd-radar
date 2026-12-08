@@ -1,0 +1,26 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-event_report-d001ab90.html",
+    "stats": {
+      "body_chars": 3611,
+      "sections": 7,
+      "tables": 1,
+      "boxes": 0,
+      "footnotes": 2,
+      "has_hook": true,
+      "has_end": true,
+      "has_title": true
+    },
+    "problems": [
+      "HOOK 里没有交易时间。读者第一眼就要知道这是什么时候的事——请在开头写明具体年月日（如「2026年9月24日」或「Oct. 8, 2026」）。查不到就写「未找到公开数据」，但不要略过不提。"
+    ],
+    "html_len": 8132,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "羲和生科与细胞生态海河实验室达成区域战略合作",
+    "score": 1.2,
+    "type": "event_report"
+  }
+]

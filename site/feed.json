@@ -1,33 +1,22 @@
 {
-  "date": "2026-12-08",
-  "count": 2,
+  "date": "2026-12-09",
+  "count": 1,
   "posts": [
     {
-      "rel": "2026/12/08/02-event_report-97f6fbed.html",
-      "date": "2026-12-08",
-      "title": "Fabric完成第六次收购，版图进入虚拟照护新领域",
-      "kicker": "Event Report｜医疗科技并购",
-      "sub": "Endpoints News称交易已于2026年7月底完成；本次并购属于虚拟照护公司之间的业务扩张。",
-      "hook": "2026年7月底，Fabric完成对虚拟照护公司PlushCare的收购。Endpoints News于2026年12月7日报道，Fabric在12月上旬对外公布这项已于7月底交割的交易，这也是其第六笔收购。这笔交易更适合放在医疗科技并购框架下观察，而非套用药品授权交易的金额指标。",
-      "chars": 3412,
-      "site_rel": "posts/2026/12/08/02-event_report-97f6fbed.html",
-      "needs_review": false,
-      "problems": [],
-      "below_threshold": false
-    },
-    {
-      "rel": "2026/12/08/01-landscape_review-cceabc5c.html",
-      "date": "2026-12-08",
-      "title": "68笔授权交易扩容，临床前项目达28笔",
-      "kicker": "行业周报｜全球创新药授权",
-      "sub": "罗氏阿尔茨海默病交易与授权定价保护并列成为观察焦点",
-      "hook": "2026年12月5日，Endpoints News周报把罗氏的阿尔茨海默病布局列为头条，公开摘要没有列出交易对手、临床阶段和金额。按素材所附统计口径，2026年授权交易增至68笔，其中临床前项目28笔；首付款均值由2025年的1.4341亿美元升至2.298亿美元，中位数由7500万美元升至1.075亿美元。",
-      "chars": 3580,
-      "site_rel": "posts/2026/12/08/01-landscape_review-cceabc5c.html",
-      "needs_review": false,
-      "problems": [],
-      "below_threshold": false
+      "rel": "2026/12/09/01-event_report-d001ab90.html",
+      "date": "2026-12-09",
+      "title": "四项权益待明确，CGT区域合作仍待拆解",
+      "kicker": "Event Report｜CGT区域合作 · 评分不达标",
+      "sub": "公开信息能确认资源协同方向，却还不足以判断资产归属、投入强度和商业化回报。",
+      "hook": "未找到公开数据，协议签署日期无法确认，公开页面只称“近日”。一项被描述为细胞与基因治疗（CGT）产学研资源协同的区域合作，未披露付款、里程碑、项目清单、知识产权归属或排他安排。它更接近产业生态合作，现有证据不足以把这次合作包装成一笔可估值、可交割的BD交易。",
+      "chars": 4070,
+      "site_rel": "posts/2026/12/09/01-event_report-d001ab90.html",
+      "needs_review": true,
+      "problems": [
+        "HOOK 里没有交易时间。读者第一眼就要知道这是什么时候的事——请在开头写明具体年月日（如「2026年9月24日」或「Oct. 8, 2026」）。查不到就写「未找到公开数据」，但不要略过不提。"
+      ],
+      "below_threshold": true
     }
   ],
-  "all_count": 75
+  "all_count": 76
 }

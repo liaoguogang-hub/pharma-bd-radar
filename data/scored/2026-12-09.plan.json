@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-09",
+  "count": 1,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": "cgt-regional-cooperation",
+      "lead_id": "d001ab90b4c3c1aa",
+      "title": "羲和生科与细胞生态海河实验室达成区域战略合作",
+      "score": 1.2,
+      "member_ids": [
+        "d001ab90b4c3c1aa"
+      ],
+      "deal_keys": [
+        "cell-ecology-haihe-lab|xihe-biotech|cgt-innovation-ecosystem"
+      ],
+      "members": [
+        {
+          "title": "羲和生科与细胞生态海河实验室达成区域战略合作",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/gs_403466",
+          "score": 1.2,
+          "reasoning": "区域战略合作涉及CGT产学研资源，但缺乏明确资产权益和经济条款"
+        }
+      ],
+      "reasoning": "区域战略合作涉及CGT产学研资源，但缺乏明确资产权益和经济条款",
+      "verify_todo": [
+        "确认协议是否包含具体项目、知识产权或商业化权益",
+        "核实是否存在付款、里程碑或排他安排",
+        "补充协议参与方名单及合作期限"
+      ],
+      "flags": [],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}
