@@ -5,28 +5,28 @@
     {
       "rel": "2026/12/08/02-event_report-97f6fbed.html",
       "date": "2026-12-08",
-      "title": "第六次收购后，Fabric进入心理照护",
-      "kicker": "Event Report｜医疗科技并购 · 评分不达标",
-      "sub": "Fabric收购PlushCare，把虚拟照护从医疗服务延伸至行为健康，但交易价格与整合方式仍未公开。",
-      "hook": "2026年7月底，Fabric完成对PlushCare的收购，这是其第六笔交易。一个月后，这笔仍未披露价格的收购才对外公布。收购金额、支付结构和业务范围均未找到公开数据，也无法确认是否涉及药品或研发资产。它更像一次医疗服务整合，而非医药BD交易。",
-      "chars": 4382,
+      "title": "Fabric完成第六次收购，版图进入虚拟照护新领域",
+      "kicker": "Event Report｜医疗科技并购",
+      "sub": "Endpoints News称交易已于2026年7月底完成；本次并购属于虚拟照护公司之间的业务扩张。",
+      "hook": "2026年7月底，Fabric完成对虚拟照护公司PlushCare的收购。Endpoints News于2026年12月7日报道，Fabric在12月上旬对外公布这项已于7月底交割的交易，这也是其第六笔收购。这笔交易更适合放在医疗科技并购框架下观察，而非套用药品授权交易的金额指标。",
+      "chars": 3412,
       "site_rel": "posts/2026/12/08/02-event_report-97f6fbed.html",
       "needs_review": false,
       "problems": [],
-      "below_threshold": true
+      "below_threshold": false
     },
     {
       "rel": "2026/12/08/01-landscape_review-cceabc5c.html",
       "date": "2026-12-08",
-      "title": "68笔授权交易升温，早期资产占比过半",
-      "kicker": "行业周报｜全球创新药授权 · 评分不达标",
-      "sub": "罗氏阿尔茨海默病交易仍缺关键条款，交易数量上升与定价约束并存",
-      "hook": "2026年12月5日，Endpoints News周报把罗氏的阿尔茨海默病布局列为头条，公开摘要却没有披露交易对手、临床阶段和金额。按素材所附数据库口径，2026年授权交易增至68笔，早期项目占39笔；交易规模扩大之际，授权定价保护条款也受到关注。",
-      "chars": 3327,
+      "title": "68笔授权交易扩容，临床前项目达28笔",
+      "kicker": "行业周报｜全球创新药授权",
+      "sub": "罗氏阿尔茨海默病交易与授权定价保护并列成为观察焦点",
+      "hook": "2026年12月5日，Endpoints News周报把罗氏的阿尔茨海默病布局列为头条，公开摘要没有列出交易对手、临床阶段和金额。按素材所附统计口径，2026年授权交易增至68笔，其中临床前项目28笔；首付款均值由2025年的1.4341亿美元升至2.298亿美元，中位数由7500万美元升至1.075亿美元。",
+      "chars": 3580,
       "site_rel": "posts/2026/12/08/01-landscape_review-cceabc5c.html",
       "needs_review": false,
       "problems": [],
-      "below_threshold": true
+      "below_threshold": false
     }
   ],
   "all_count": 75
