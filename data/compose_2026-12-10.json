@@ -1,0 +1,50 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-landscape_review-0752ccf0.html",
+    "stats": {
+      "body_chars": 3157,
+      "sections": 8,
+      "tables": 4,
+      "boxes": 0,
+      "footnotes": 4,
+      "has_hook": true,
+      "has_end": true,
+      "has_title": true
+    },
+    "problems": [
+      "AI味句式 1 处（不是…而是）——必须改掉，不是换词而是拆句重写"
+    ],
+    "html_len": 10075,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+    "score": 4.0,
+    "type": "landscape_review"
+  },
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "02-event_report-756edfc5.html",
+    "stats": {
+      "body_chars": 3030,
+      "sections": 7,
+      "tables": 0,
+      "boxes": 0,
+      "footnotes": 4,
+      "has_hook": true,
+      "has_end": true,
+      "has_title": true
+    },
+    "problems": [
+      "AI味句式 3 处（不是…而是, 也就是说, 旨在）——必须改掉，不是换词而是拆句重写"
+    ],
+    "html_len": 8192,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+    "score": 3.5,
+    "type": "event_report"
+  }
+]

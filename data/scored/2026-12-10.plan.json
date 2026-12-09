@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-10",
+  "count": 2,
+  "plan": [
+    {
+      "type": "landscape_review",
+      "cluster_key": "adc-deals",
+      "lead_id": "0752ccf049fcf5d1",
+      "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+      "score": 4.0,
+      "member_ids": [
+        "0752ccf049fcf5d1"
+      ],
+      "deal_keys": [
+        "bayer|han-s-oh|adc"
+      ],
+      "members": [
+        {
+          "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+          "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+          "score": 4.0,
+          "reasoning": "总额31亿美元；首付未披露，按首付口径仅0.3分；非近日且为交易简报"
+        }
+      ],
+      "reasoning": "总额31亿美元；首付未披露，按首付口径仅0.3分；非近日且为交易简报",
+      "verify_todo": [
+        "核实交易对手方准确名称及交易法律结构",
+        "核实首付金额、里程碑上限与总额口径",
+        "核实ADC资产及临床阶段",
+        "查核原始公告日期，文章发布已超过7天"
+      ],
+      "flags": [],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "event_report",
+      "cluster_key": "ms-biopharma",
+      "lead_id": "756edfc58e958cf3",
+      "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+      "score": 3.5,
+      "member_ids": [
+        "756edfc58e958cf3"
+      ],
+      "deal_keys": [
+        "progentos-therapeutics|roche|ms-asset"
+      ],
+      "members": [
+        {
+          "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+          "url": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
+          "score": 3.5,
+          "reasoning": "总额最高14.5亿美元，MNC收购MS biotech；与同组报道重复"
+        }
+      ],
+      "reasoning": "总额最高14.5亿美元，MNC收购MS biotech；与同组报道重复",
+      "verify_todo": [
+        "核实核心资产、临床阶段和首创性",
+        "核实首付款及或有对价结构"
+      ],
+      "flags": [
+        "duplicate_cluster"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}
