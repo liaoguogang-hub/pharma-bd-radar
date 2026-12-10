@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "count": 2,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": "innovent-antibody-licensing",
+      "lead_id": "9a62a94221b24a83",
+      "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
+      "score": 2.9,
+      "member_ids": [
+        "9a62a94221b24a83"
+      ],
+      "deal_keys": [
+        "innovent|rani|antibody"
+      ],
+      "members": [
+        {
+          "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
+          "url": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/",
+          "score": 2.9,
+          "reasoning": "潜在总额最高14亿美元，素材未披露首付、靶点和开发阶段，规模尚可但关键条款缺失"
+        }
+      ],
+      "reasoning": "潜在总额最高14亿美元，素材未披露首付、靶点和开发阶段，规模尚可但关键条款缺失",
+      "verify_todo": [
+        "需查交易公告确认首付金额及总额口径",
+        "需确认抗体靶点、适应症和临床阶段"
+      ],
+      "flags": [
+        "mixed_roundup"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "landscape_review",
+      "cluster_key": "multi-deal-roundup",
+      "lead_id": "60b1519f5b334cd4",
+      "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+      "score": 2.7,
+      "member_ids": [
+        "60b1519f5b334cd4"
+      ],
+      "deal_keys": [
+        "cytokinetics|unannounced-partner|partnership-asset"
+      ],
+      "members": [
+        {
+          "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+          "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+          "score": 2.7,
+          "reasoning": "汇集多笔合作及临床动态，适合交易综述；具体对手方、金额和资产阶段需逐笔补齐"
+        }
+      ],
+      "reasoning": "汇集多笔合作及临床动态，适合交易综述；具体对手方、金额和资产阶段需逐笔补齐",
+      "verify_todo": [
+        "需提取Cytokinetics合作交易的对手方、资产、首付和里程碑",
+        "需确认GSK学术合作及Denali、Immunic、AbbVie等更新是否构成BD交易"
+      ],
+      "flags": [
+        "multi_deal_roundup"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}

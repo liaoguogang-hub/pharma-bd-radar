@@ -7,30 +7,30 @@
       "  Conventional mAb: 2025=7, 2026=3",
       "  Antibody-drug conjugate: 2025=10, 2026=8",
       "  Peptide: 2025=4, 2026=6",
-      "  Nucleic acid: 2025=3, 2026=6",
+      "  Nucleic acid: 2025=3, 2026=7",
       "  Cell or gene therapy: 2025=2, 2026=4",
       "  Other or undisclosed: 2025=5, 2026=9",
       "【by_therapeutic_area】",
       "  Cancer: 2025=24, 2026=24",
       "  Immune disease: 2025=18, 2026=17",
       "  Metabolic disease: 2025=6, 2026=7",
-      "  Multiple: 2025=3, 2026=6",
+      "  Multiple: 2025=3, 2026=7",
       "  CNS disorders: 2026=3",
       "  Other: 2025=8, 2026=5",
       "  Undisclosed: 2025=4, 2026=6",
       "【by_phase】",
       "  Preclinical: 2025=21, 2026=28",
-      "  Phase 1: 2025=24, 2026=11",
+      "  Phase 1: 2025=24, 2026=12",
       "  Phase 2: 2025=8, 2026=7",
       "  Phase 3: 2025=7, 2026=5",
       "  Marketed: 2025=1, 2026=3",
       "  Undisclosed: 2025=2, 2026=14",
       "【overview_metrics】",
-      "  Number of deals: 2025=63.00, 2026=68.00",
-      "  Mean upfront payment (millions): 2025=143.41, 2026=229.80",
-      "  Median upfront payment (millions): 2025=75.00, 2026=107.50",
-      "  Mean overall deal value (millions): 2025=1,805.14, 2026=2,903.16",
-      "  Median overall deal value (millions): 2025=1,088.00, 2026=1,500.00"
+      "  Number of deals: 2025=63.00, 2026=69.00",
+      "  Mean upfront payment (millions): 2025=143.41, 2026=227.15",
+      "  Median upfront payment (millions): 2025=75.00, 2026=105.00",
+      "  Mean overall deal value (millions): 2025=1,805.14, 2026=2,928.96",
+      "  Median overall deal value (millions): 2025=1,088.00, 2026=1,515.00"
     ]
   },
   "biopharmadive_china_deals": {
@@ -43,10 +43,10 @@
       "Licensing deals involving China-developed drugs"
     ],
     "published": "Aug. 25, 2025",
-    "updated": "Dec. 3, 2026"
+    "updated": ""
   },
   "biopharmadive_ma_tracker": {
     "published": "",
-    "updated": "Dec. 1, 2026"
+    "updated": "Dec. 10, 2026"
   }
 }
