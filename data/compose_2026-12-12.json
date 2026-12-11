@@ -1,0 +1,53 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-event_report-63f6004c.html",
+    "stats": {
+      "body_chars": 3045,
+      "sections": 7,
+      "tables": 0,
+      "boxes": 0,
+      "footnotes": 4,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "[P1] 公式化递进 1 处（上限 0）：「首先/其次/最后」是报幕式递进。让内容的递进关系自己呈现。",
+      "缺少 CTA 问句。后台实测点赞/在看/收藏/留言**全部为 0**，而读者不会当第一个发言的人 —— 结尾必须替他把问题提出来。\n格式：`CTA 一个具体可答的问题 | 一句给具体对象的转发理由`\n例：`CTA 70亿美元总对价但首付未披露，你觉得这笔交易的风险定价合理吗？ | 做 BD 的同事可能用得上，转给他`\n位置：ENDCARD 结语卡之后、FN 脚注之前。问句要具体到读者能凭自己的经验回答，不要写「你怎么看」「欢迎留言」。"
+    ],
+    "html_len": 8173,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "根除率超 90%！丽珠医药近 10 亿元引进产品新适应症申报上市",
+    "score": 5.1,
+    "type": "event_report"
+  },
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "02-event_report-776a6369.html",
+    "stats": {
+      "body_chars": 2974,
+      "sections": 7,
+      "tables": 3,
+      "boxes": 0,
+      "footnotes": 4,
+      "has_hook": true,
+      "has_end": true,
+      "has_title": true
+    },
+    "problems": [
+      "AI味句式 2 处（真正的, 这意味着）——必须改掉，不是换词而是拆句重写",
+      "[P1] 公式化递进 1 处（上限 0）：「首先/其次/最后」是报幕式递进。让内容的递进关系自己呈现。",
+      "表格列数不一致：表头 4 列，有一行 3 列"
+    ],
+    "html_len": 10608,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "信达生物达成新合作，开发口服自免新药",
+    "score": 4.9,
+    "type": "event_report"
+  }
+]
