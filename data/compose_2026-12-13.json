@@ -1,0 +1,43 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-event_report-1b221ea6.html",
+    "stats": {
+      "body_chars": 2797,
+      "sections": 7,
+      "tables": 6,
+      "boxes": 0,
+      "footnotes": 5,
+      "has_hook": true,
+      "has_end": true,
+      "has_title": true
+    },
+    "problems": [
+      "HOOK 里没有交易时间。读者第一眼就要知道这是什么时候的事——请在开头写明具体年月日（如「2026年9月24日」或「Oct. 8, 2026」）。查不到就写「未找到公开数据」，但不要略过不提。"
+    ],
+    "html_len": 11596,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "万达再拒收购，启动毒丸计划",
+    "score": 2.6,
+    "type": "event_report"
+  },
+  {
+    "ok": false,
+    "error": "- 小节太少（2 个，至少 3 个）\n- 缺少 FN 来源脚注\n- 正文字数 466 超出范围（目标 2250-3900）\n- 缺少 CTA 问句。后台实测点赞/在看/收藏/留言**全部为 0**，而读者不会当第一个发言的人 —— 结尾必须替他把问题提出来。\n格式：`CTA 一个具体可答的问题 | 一句给具体对象的转发理由`\n例：`CTA 70亿美元总对价但首付未披露，你觉得这笔交易的风险定价合理吗？ | 做 BD 的同事可能用得上，转给他`\n位置：ENDCARD 结语卡之后、FN 脚注之前。问句要具体到读者能凭自己的经验回答，不要写「你怎么看」「欢迎留言」。\n- 表格列数不一致：表头 3 列，有一行 1 列\n\n# ⚠️ AI 味句式（逐句改写，位置已标出）\n- 短句占比 0.0% < 10%（没有呼吸感）\n  改法：把长句用句号断开，超过 45 字的句子拆成两句；一段只说一件事，控制在 ",
+    "stats": {
+      "body_chars": 466,
+      "sections": 2,
+      "tables": 1,
+      "boxes": 0,
+      "footnotes": 0,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "title": "STAT Plus: BioNTech’s deal with founders’ new startup falls apart",
+    "score": 2.6,
+    "type": "event_report"
+  }
+]

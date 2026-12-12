@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-13",
+  "count": 2,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": "vanda-bausch-ma",
+      "lead_id": "1b221ea6862b4f4c",
+      "title": "万达再拒收购，启动毒丸计划",
+      "score": 2.6,
+      "member_ids": [
+        "1b221ea6862b4f4c"
+      ],
+      "deal_keys": [
+        "bausch-health|vanda-pharmaceuticals|vanda-pharmaceuticals"
+      ],
+      "members": [
+        {
+          "title": "万达再拒收购，启动毒丸计划",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/jybg_405694",
+          "score": 2.6,
+          "reasoning": "每股7美元、约64%溢价的收购报价遭拒并触发防御措施，金额口径为报价而非首付或总额。"
+        }
+      ],
+      "reasoning": "每股7美元、约64%溢价的收购报价遭拒并触发防御措施，金额口径为报价而非首付或总额。",
+      "verify_todo": [
+        "需核实收购总估值及报价正式文件",
+        "需确认毒丸计划的具体条款与生效时间"
+      ],
+      "flags": [
+        "rejected_offer",
+        "defensive_action",
+        "cluster_member"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "event_report",
+      "cluster_key": "biontech-arife-mrna",
+      "lead_id": "e73ac61e1f68339d",
+      "title": "STAT Plus: BioNTech’s deal with founders’ new startup falls apart",
+      "score": 2.6,
+      "member_ids": [
+        "e73ac61e1f68339d"
+      ],
+      "deal_keys": [
+        "arife|biontech|mrna-technology"
+      ],
+      "members": [
+        {
+          "title": "STAT Plus: BioNTech’s deal with founders’ new startup falls apart",
+          "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/",
+          "score": 2.6,
+          "reasoning": "既有mRNA合作破裂具备BD报道价值，但公开素材未给出首付款或里程碑上限。"
+        }
+      ],
+      "reasoning": "既有mRNA合作破裂具备BD报道价值，但公开素材未给出首付款或里程碑上限。",
+      "verify_todo": [
+        "需核实原合作的首付款、里程碑上限和终止条款",
+        "需核实双方持股及共同大股东关系，确认是否应标记related_party"
+      ],
+      "flags": [
+        "deal_terminated",
+        "related_party_check_required",
+        "cluster_member"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}
