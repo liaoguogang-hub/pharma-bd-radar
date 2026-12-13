@@ -1,0 +1,27 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-event_report-e73ac61e.html",
+    "stats": {
+      "body_chars": 3333,
+      "sections": 7,
+      "tables": 3,
+      "boxes": 0,
+      "footnotes": 4,
+      "has_hook": true,
+      "has_end": true,
+      "has_title": true
+    },
+    "problems": [
+      "AI味句式 1 处（不是…而是）——必须改掉，不是换词而是拆句重写",
+      "[P1] 公式化递进 1 处（上限 0）：「首先/其次/最后」是报幕式递进。让内容的递进关系自己呈现。"
+    ],
+    "html_len": 10150,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "STAT Plus: BioNTech’s deal with founders’ new startup falls apart",
+    "score": 3.7,
+    "type": "event_report"
+  }
+]

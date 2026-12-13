@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "count": 1,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": "biontech-arife-mrna",
+      "lead_id": "e73ac61e1f68339d",
+      "title": "STAT Plus: BioNTech’s deal with founders’ new startup falls apart",
+      "score": 3.7,
+      "member_ids": [
+        "e73ac61e1f68339d"
+      ],
+      "deal_keys": [
+        "arife|biontech|mrna-technology"
+      ],
+      "members": [
+        {
+          "title": "STAT Plus: BioNTech’s deal with founders’ new startup falls apart",
+          "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/",
+          "score": 3.7,
+          "reasoning": "mRNA技术合作终止反映平台交易关系重估，但无对价披露；英文媒体已充分跟进，信息增量有限。"
+        }
+      ],
+      "reasoning": "mRNA技术合作终止反映平台交易关系重估，但无对价披露；英文媒体已充分跟进，信息增量有限。",
+      "verify_todo": [
+        "需核查原合作安排、终止原因及受影响资产范围",
+        "需确认BioNTech与Arife的股权及共同控制关系",
+        "需核查原始首付、里程碑及潜在总金额；素材未披露"
+      ],
+      "flags": [
+        "related_party"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}
