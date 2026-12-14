@@ -1,0 +1,51 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-event_report-1e053db5.html",
+    "stats": {
+      "body_chars": 3307,
+      "sections": 6,
+      "tables": 2,
+      "boxes": 0,
+      "footnotes": 5,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "HOOK 里没有交易时间。读者第一眼就要知道这是什么时候的事——请在开头写明具体年月日（如「2026年9月24日」或「Oct. 8, 2026」）。查不到就写「未找到公开数据」，但不要略过不提。",
+      "AI味句式 3 处（本质(上)是, 这意味着）——必须改掉，不是换词而是拆句重写"
+    ],
+    "html_len": 9677,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "10.46亿美元！中外制药押注AI共价小分子新药",
+    "score": 4.6,
+    "type": "event_report"
+  },
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "02-event_report-b26dedbf.html",
+    "stats": {
+      "body_chars": 2843,
+      "sections": 8,
+      "tables": 0,
+      "boxes": 0,
+      "footnotes": 5,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "[P1] 公式化递进 1 处（上限 0）：「首先/其次/最后」是报幕式递进。让内容的递进关系自己呈现。"
+    ],
+    "html_len": 8934,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "STAT Plus: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+    "score": 3.7,
+    "type": "event_report"
+  }
+]

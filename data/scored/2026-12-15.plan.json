@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-15",
+  "count": 2,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": "ai-covalent-drug-discovery",
+      "lead_id": "1e053db57fde1662",
+      "title": "10.46亿美元！中外制药押注AI共价小分子新药",
+      "score": 4.6,
+      "member_ids": [
+        "1e053db57fde1662"
+      ],
+      "deal_keys": [
+        "chugai|frontier|covalentai"
+      ],
+      "members": [
+        {
+          "title": "10.46亿美元！中外制药押注AI共价小分子新药",
+          "url": "https://bydrug.pharmcube.com/news/detail/076759a6b9e08afa3392c4f179793b6d",
+          "score": 4.6,
+          "reasoning": "首付2000万美元、潜在总额10.46亿美元的平台型授权；发布日期未知。"
+        }
+      ],
+      "reasoning": "首付2000万美元、潜在总额10.46亿美元的平台型授权；发布日期未知。",
+      "verify_todo": [
+        "需核对原始协议，确认潜在总额为10.46亿还是10.26亿美元",
+        "需核实协议签署日期及是否为近7日新闻"
+      ],
+      "flags": [
+        "date_unknown"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "event_report",
+      "cluster_key": "astrazeneca-rhythm-deal",
+      "lead_id": "b26dedbfe8292160",
+      "title": "STAT Plus: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+      "score": 3.7,
+      "member_ids": [
+        "b26dedbfe8292160"
+      ],
+      "deal_keys": [
+        "astrazeneca|rhythm|unidentified-asset"
+      ],
+      "members": [
+        {
+          "title": "STAT Plus: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+          "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/",
+          "score": 3.7,
+          "reasoning": "涉及大型药企接近达成交易，但标的、对价及结构均未披露且仅为传闻"
+        }
+      ],
+      "reasoning": "涉及大型药企接近达成交易，但标的、对价及结构均未披露且仅为传闻",
+      "verify_todo": [
+        "需核实阿斯利康与Rhythm交易是否正式达成",
+        "需确认交易标的、方式、首付款及潜在总额"
+      ],
+      "flags": [
+        "rumor"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}
