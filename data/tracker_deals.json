@@ -1,10 +1,52 @@
 [
   {
+    "id": "58ae61f200267884",
+    "source": "biopharmadive_china_deals",
+    "lang": "en",
+    "title": "Erasca 从Apeiron Therapeutics",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
+    "published": "2026-12-14T00:00:00+00:00",
+    "access": "full",
+    "mode": "tracker",
+    "content": "授权方(中国)：Apeiron Therapeutics\n受让方：Erasca\n日期：12/14/26\n首付款：未披露\n总额：未披露\n药物/靶点： / \n治疗领域：Cancer\n模态：Small molecule\n阶段：Preclinical\n报道链接：",
+    "entity_tags": [],
+    "summary": "授权方(中国)：Apeiron Therapeutics\n受让方：Erasca\n日期：12/14/26\n首付款：未披露\n总额：未披露\n药物/靶点： / \n治疗领域：Cancer\n模态：Small molecule\n阶段：Preclinical\n报道链接：",
+    "weight": 1.5,
+    "topics": [
+      "tracker",
+      "china_deals",
+      "structured"
+    ],
+    "fetch_time": "2026-12-15T21:57:27.592930+00:00",
+    "fetch_body": false
+  },
+  {
+    "id": "a7d0626fa6b28150",
+    "source": "biopharmadive_china_deals",
+    "lang": "en",
+    "title": "Rani Therapeutics 从Innovent Biologics",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
+    "published": "2026-12-10T00:00:00+00:00",
+    "access": "full",
+    "mode": "tracker",
+    "content": "授权方(中国)：Innovent Biologics\n受让方：Rani Therapeutics\n日期：12/10/26\n首付款：未披露\n总额：未披露\n药物/靶点： / \n治疗领域：Immune diseases\n模态：Biologics\n阶段：Marketed\n报道链接：",
+    "entity_tags": [],
+    "summary": "授权方(中国)：Innovent Biologics\n受让方：Rani Therapeutics\n日期：12/10/26\n首付款：未披露\n总额：未披露\n药物/靶点： / \n治疗领域：Immune diseases\n模态：Biologics\n阶段：Marketed\n报道链接：",
+    "weight": 1.5,
+    "topics": [
+      "tracker",
+      "china_deals",
+      "structured"
+    ],
+    "fetch_time": "2026-12-15T21:57:27.592997+00:00",
+    "fetch_body": false
+  },
+  {
     "id": "ef3f212a949f9c70",
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Sobi 从Suzhou Ribo Life Science",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-12-09T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -17,7 +59,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276124+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593036+00:00",
     "fetch_body": false
   },
   {
@@ -25,7 +67,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Bravera Bio 从Mabworks, Kangyuan Bochuang Biotechnology",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-11-30T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -38,7 +80,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276181+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593071+00:00",
     "fetch_body": false
   },
   {
@@ -46,7 +88,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Biogen 从METiS TechBio",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-12-01T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -59,7 +101,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276221+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593104+00:00",
     "fetch_body": false
   },
   {
@@ -67,7 +109,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Bayer 从Hansoh Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-11-30T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -80,7 +122,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276258+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593136+00:00",
     "fetch_body": false
   },
   {
@@ -88,7 +130,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Pfizer 从Starna Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-11-18T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -101,7 +143,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276294+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593168+00:00",
     "fetch_body": false
   },
   {
@@ -109,7 +151,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Vor Bio 从RemeGen",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-11-12T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -122,7 +164,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276328+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593199+00:00",
     "fetch_body": false
   },
   {
@@ -130,7 +172,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Third Rock Ventures 从Funnel Biosciences",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-11-09T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -143,7 +185,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276362+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593232+00:00",
     "fetch_body": false
   },
   {
@@ -151,7 +193,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Caldera Therapeutics 从Qyuns Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-11-05T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -164,7 +206,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276396+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593264+00:00",
     "fetch_body": false
   },
   {
@@ -172,7 +214,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Evommune 从Hinova Pharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-11-05T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -185,7 +227,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276430+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593301+00:00",
     "fetch_body": false
   },
   {
@@ -193,7 +235,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Boehringer Ingelheim 从SBP Group",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-11-04T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -206,7 +248,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276464+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593334+00:00",
     "fetch_body": false
   },
   {
@@ -214,7 +256,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "AbbVie 从Brise Pharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-11-02T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -227,7 +269,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276498+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593366+00:00",
     "fetch_body": false
   },
   {
@@ -235,7 +277,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Gilead Sciences 从PepStar Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-10-22T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -248,7 +290,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276532+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593397+00:00",
     "fetch_body": false
   },
   {
@@ -256,7 +298,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从Hansoh Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-10-19T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -269,7 +311,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276565+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593428+00:00",
     "fetch_body": false
   },
   {
@@ -277,7 +319,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Visara 从Wuhan Hitech Biological Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-10-13T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -290,7 +332,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276598+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593460+00:00",
     "fetch_body": false
   },
   {
@@ -298,7 +340,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从Rona Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-10-13T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -311,7 +353,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276632+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593491+00:00",
     "fetch_body": false
   },
   {
@@ -319,7 +361,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从Defand Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-10-08T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -332,7 +374,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276666+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593522+00:00",
     "fetch_body": false
   },
   {
@@ -340,7 +382,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Novartis 从Abogen Biosciences",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-10-02T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -353,7 +395,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276700+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593553+00:00",
     "fetch_body": false
   },
   {
@@ -361,7 +403,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Somnivera 从Jiangsu Nhwa Pharmaceutical Co.",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-09-30T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -374,7 +416,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276734+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593585+00:00",
     "fetch_body": false
   },
   {
@@ -382,7 +424,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Novo Nordisk 从Hengrui Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-09-29T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -395,7 +437,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276768+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593616+00:00",
     "fetch_body": false
   },
   {
@@ -403,7 +445,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Merck & Co. 从SciBrunch Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-09-28T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -416,7 +458,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276804+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593648+00:00",
     "fetch_body": false
   },
   {
@@ -424,7 +466,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从Earendil Labs",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-09-24T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -437,7 +479,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276838+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593678+00:00",
     "fetch_body": false
   },
   {
@@ -445,7 +487,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Eli Lilly 从InnoCare Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-09-24T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -458,7 +500,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276871+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593717+00:00",
     "fetch_body": false
   },
   {
@@ -466,7 +508,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Novartis 从Boomray Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-09-22T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -479,7 +521,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276906+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593748+00:00",
     "fetch_body": false
   },
   {
@@ -487,7 +529,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "GSK 从Chimagen Biosciences",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-09-15T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -500,7 +542,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276955+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593782+00:00",
     "fetch_body": false
   },
   {
@@ -508,7 +550,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "GSK 从Hutchmed",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-09-03T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -521,7 +563,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.276990+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593820+00:00",
     "fetch_body": false
   },
   {
@@ -529,7 +571,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从Simcere Pharmaceutical",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-09-01T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -542,7 +584,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277023+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593854+00:00",
     "fetch_body": false
   },
   {
@@ -550,7 +592,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从DualityBio",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-08-28T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -563,7 +605,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277058+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593886+00:00",
     "fetch_body": false
   },
   {
@@ -571,7 +613,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Sentivera 从Haisco Pharmaceutical Group",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-08-25T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -584,7 +626,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277091+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593917+00:00",
     "fetch_body": false
   },
   {
@@ -592,7 +634,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Menarini Group 从Gan & Lee Pharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-08-10T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -605,7 +647,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277125+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593962+00:00",
     "fetch_body": false
   },
   {
@@ -613,7 +655,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Pathos AI 从Jiangsu Alphamab Biopharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-08-04T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -626,7 +668,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277161+00:00",
+    "fetch_time": "2026-12-15T21:57:27.593995+00:00",
     "fetch_body": false
   },
   {
@@ -634,7 +676,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "AstraZeneca 从Dizal",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-07-14T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -647,7 +689,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277203+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594026+00:00",
     "fetch_body": false
   },
   {
@@ -655,7 +697,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Avere Therapeutics 从Hansoh Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-07-14T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -668,7 +710,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277238+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594057+00:00",
     "fetch_body": false
   },
   {
@@ -676,7 +718,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Spero Therapeutics 从Innovent Biologics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-07-14T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -689,7 +731,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277271+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594088+00:00",
     "fetch_body": false
   },
   {
@@ -697,7 +739,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "AstraZeneca 从Sino Biopharmaceutical",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-07-08T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -710,7 +752,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277305+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594119+00:00",
     "fetch_body": false
   },
   {
@@ -718,7 +760,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Whitehawk Therapeutics 从Biocytogen",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-07-07T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -731,7 +773,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277339+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594150+00:00",
     "fetch_body": false
   },
   {
@@ -739,7 +781,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "AstraZeneca 从CSPC Pharmaceutical Group",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-07-02T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -752,7 +794,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277373+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594181+00:00",
     "fetch_body": false
   },
   {
@@ -760,7 +802,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "BioAuraGen 从Hebei Taihe Chunyu Biotechnology",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-06-26T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -773,7 +815,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277406+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594212+00:00",
     "fetch_body": false
   },
   {
@@ -781,7 +823,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Serapha Bio 从YolTech Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-06-23T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -794,7 +836,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277439+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594245+00:00",
     "fetch_body": false
   },
   {
@@ -802,7 +844,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Nuvectis Pharma 从Haisco Pharmaceutical Group",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-06-23T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -815,7 +857,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277473+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594280+00:00",
     "fetch_body": false
   },
   {
@@ -823,7 +865,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "K2 Therapeutics 从Antengene",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-06-21T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -836,7 +878,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277507+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594311+00:00",
     "fetch_body": false
   },
   {
@@ -844,7 +886,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Travere Therapeutics 从Everest Medicines",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-06-02T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -857,7 +899,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277540+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594342+00:00",
     "fetch_body": false
   },
   {
@@ -865,7 +907,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Eli Lilly 从Haisco Pharmaceutical Group",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-06-01T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -878,7 +920,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277573+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594376+00:00",
     "fetch_body": false
   },
   {
@@ -899,7 +941,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277607+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594407+00:00",
     "fetch_body": false
   },
   {
@@ -920,7 +962,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277640+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594439+00:00",
     "fetch_body": false
   },
   {
@@ -928,7 +970,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "GSK 从SiranBio",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-05-06T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -941,7 +983,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277674+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594471+00:00",
     "fetch_body": false
   },
   {
@@ -949,7 +991,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Cue Biopharma 从Ascendant Health Sciences",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-05-01T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -962,7 +1004,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277707+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594502+00:00",
     "fetch_body": false
   },
   {
@@ -970,7 +1012,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "BeOne Medicines 从Huahui Health",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-04-30T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -983,7 +1025,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277754+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594533+00:00",
     "fetch_body": false
   },
   {
@@ -1004,7 +1046,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277788+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594564+00:00",
     "fetch_body": false
   },
   {
@@ -1012,7 +1054,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "K2 Therapeutics 从Adcoris",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-04-16T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1025,7 +1067,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277821+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594595+00:00",
     "fetch_body": false
   },
   {
@@ -1046,7 +1088,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277854+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594626+00:00",
     "fetch_body": false
   },
   {
@@ -1054,7 +1096,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Sanofi 从Sino Biopharmaceutical",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-03-04T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1067,7 +1109,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277887+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594657+00:00",
     "fetch_body": false
   },
   {
@@ -1075,7 +1117,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "UCB 从Antengene",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-03-03T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1088,7 +1130,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277920+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594688+00:00",
     "fetch_body": false
   },
   {
@@ -1096,7 +1138,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Pfizer 从Sciwind Biosciences",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-02-24T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1109,7 +1151,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.277970+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594719+00:00",
     "fetch_body": false
   },
   {
@@ -1117,7 +1159,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "GSK 从Frontier Biotechnologies",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-02-24T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1130,7 +1172,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278004+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594750+00:00",
     "fetch_body": false
   },
   {
@@ -1138,7 +1180,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Solstice Oncology 从Harbour BioMed",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-02-23T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1151,7 +1193,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278038+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594782+00:00",
     "fetch_body": false
   },
   {
@@ -1159,7 +1201,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Gilead Sciences 从Genhouse Bio",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-02-13T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1172,7 +1214,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278072+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594814+00:00",
     "fetch_body": false
   },
   {
@@ -1193,7 +1235,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278105+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594845+00:00",
     "fetch_body": false
   },
   {
@@ -1201,7 +1243,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Eli Lilly 从Innovent Biologics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-02-09T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1214,7 +1256,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278140+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594876+00:00",
     "fetch_body": false
   },
   {
@@ -1222,7 +1264,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从SanegeneBio",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-02-02T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1235,7 +1277,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278173+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594907+00:00",
     "fetch_body": false
   },
   {
@@ -1256,7 +1298,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278207+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594950+00:00",
     "fetch_body": false
   },
   {
@@ -1264,7 +1306,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Formation Bio 从Chia Tai Feng Hai Pharmaceutical",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-01-29T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1277,7 +1319,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278240+00:00",
+    "fetch_time": "2026-12-15T21:57:27.594983+00:00",
     "fetch_body": false
   },
   {
@@ -1285,7 +1327,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Boehringer Ingelheim 从Simcere Pharmaceutical",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-01-27T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1298,7 +1340,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278278+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595016+00:00",
     "fetch_body": false
   },
   {
@@ -1306,7 +1348,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Ellipses Pharma 从Innolake Biopharm",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-01-19T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1319,7 +1361,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278313+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595049+00:00",
     "fetch_body": false
   },
   {
@@ -1327,7 +1369,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Mosaica Medicines 从ABM Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-01-14T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1340,7 +1382,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278346+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595081+00:00",
     "fetch_body": false
   },
   {
@@ -1348,7 +1390,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "AbbVie 从Remegen",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-01-12T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1361,7 +1403,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278378+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595112+00:00",
     "fetch_body": false
   },
   {
@@ -1369,7 +1411,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Novartis 从Zonsen PepLib Biotech",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-01-12T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1382,7 +1424,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278414+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595143+00:00",
     "fetch_body": false
   },
   {
@@ -1390,7 +1432,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "AirNexis Therapeutics 从Haisco Pharmaceutical Group",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-01-08T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1403,7 +1445,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278449+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595175+00:00",
     "fetch_body": false
   },
   {
@@ -1411,7 +1453,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从MediLink Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-01-08T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1424,7 +1466,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278483+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595206+00:00",
     "fetch_body": false
   },
   {
@@ -1432,7 +1474,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Sanofi 从Earendil Labs",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2026-01-05T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1445,7 +1487,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278516+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595237+00:00",
     "fetch_body": false
   },
   {
@@ -1453,7 +1495,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "AbbVie 从Zellgen Biopharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-12-31T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1466,7 +1508,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278549+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595272+00:00",
     "fetch_body": false
   },
   {
@@ -1474,7 +1516,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Ipsen 从Simcere Zaiming",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-12-22T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1487,7 +1529,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278583+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595303+00:00",
     "fetch_body": false
   },
   {
@@ -1495,7 +1537,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "MultiValent Biotherapies 从Tongyi Pharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-12-22T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1508,7 +1550,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278616+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595335+00:00",
     "fetch_body": false
   },
   {
@@ -1516,7 +1558,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Windward Bio 从Qyuns Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-12-21T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1529,7 +1571,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278649+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595366+00:00",
     "fetch_body": false
   },
   {
@@ -1537,7 +1579,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "AstraZeneca 从Jacobio Pharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-12-21T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1550,7 +1592,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278683+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595397+00:00",
     "fetch_body": false
   },
   {
@@ -1558,7 +1600,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Bristol Myers Squibb 从Harbour BioMed",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-12-16T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1571,7 +1613,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278716+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595428+00:00",
     "fetch_body": false
   },
   {
@@ -1579,7 +1621,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Formation Bio 从Lynk Pharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-12-10T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1592,7 +1634,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278750+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595460+00:00",
     "fetch_body": false
   },
   {
@@ -1613,7 +1655,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278784+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595491+00:00",
     "fetch_body": false
   },
   {
@@ -1621,7 +1663,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Crescent Biopharma 从Kelun Biotech",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-12-04T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1634,7 +1676,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278818+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595522+00:00",
     "fetch_body": false
   },
   {
@@ -1642,7 +1684,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Lyell Immunopharma 从Innovative Cellular Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-11-10T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1655,7 +1697,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278852+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595554+00:00",
     "fetch_body": false
   },
   {
@@ -1663,7 +1705,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Neurocrine Biosciences 从TransThera",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-11-03T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1676,7 +1718,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278886+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595585+00:00",
     "fetch_body": false
   },
   {
@@ -1684,7 +1726,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Sidera Bio 从Shanghai Minwei Biotechnology",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-10-31T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1697,7 +1739,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278919+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595617+00:00",
     "fetch_body": false
   },
   {
@@ -1705,7 +1747,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从Qyuns Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-10-28T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1718,7 +1760,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.278966+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595647+00:00",
     "fetch_body": false
   },
   {
@@ -1739,7 +1781,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279000+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595679+00:00",
     "fetch_body": false
   },
   {
@@ -1747,7 +1789,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从Hansoh Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-10-17T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1760,7 +1802,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279034+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595711+00:00",
     "fetch_body": false
   },
   {
@@ -1768,7 +1810,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Dianthus Therapeutics 从Leads Biolabs",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-10-16T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1781,7 +1823,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279067+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595743+00:00",
     "fetch_body": false
   },
   {
@@ -1802,7 +1844,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279100+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595775+00:00",
     "fetch_body": false
   },
   {
@@ -1810,7 +1852,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Kalexo Bio 从Mabwell (Shanghai) Bioscience",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-09-17T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1823,7 +1865,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279133+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595805+00:00",
     "fetch_body": false
   },
   {
@@ -1844,7 +1886,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279167+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595838+00:00",
     "fetch_body": false
   },
   {
@@ -1852,7 +1894,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Radiance Biopharma 从Novatim Immune Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-09-03T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1865,7 +1907,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279201+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595869+00:00",
     "fetch_body": false
   },
   {
@@ -1873,7 +1915,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Novartis 从Argo Biopharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-09-03T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1886,7 +1928,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279233+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595901+00:00",
     "fetch_body": false
   },
   {
@@ -1894,7 +1936,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Sitala 从Fosun Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-08-27T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1907,7 +1949,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279266+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595931+00:00",
     "fetch_body": false
   },
   {
@@ -1928,7 +1970,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279300+00:00",
+    "fetch_time": "2026-12-15T21:57:27.595975+00:00",
     "fetch_body": false
   },
   {
@@ -1949,7 +1991,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279333+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596008+00:00",
     "fetch_body": false
   },
   {
@@ -1970,7 +2012,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279367+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596039+00:00",
     "fetch_body": false
   },
   {
@@ -1978,7 +2020,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Erigen 从Keyi Pharmaceutical",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-07-22T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -1991,7 +2033,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279401+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596070+00:00",
     "fetch_body": false
   },
   {
@@ -1999,7 +2041,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "BeOne Medicines 从Biocytogen Pharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-07-09T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2012,7 +2054,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279441+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596101+00:00",
     "fetch_body": false
   },
   {
@@ -2020,7 +2062,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Istuto Gentili 从CStone Pharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-07-08T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2033,7 +2075,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279486+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596133+00:00",
     "fetch_body": false
   },
   {
@@ -2041,7 +2083,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Adagene 从ConjugateBio",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-07-08T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2054,7 +2096,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279521+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596163+00:00",
     "fetch_body": false
   },
   {
@@ -2062,7 +2104,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Calico Life Sciences 从Mabwell (Shanghai) Bioscience",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-06-26T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2075,7 +2117,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279554+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596195+00:00",
     "fetch_body": false
   },
   {
@@ -2096,7 +2138,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279589+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596227+00:00",
     "fetch_body": false
   },
   {
@@ -2104,7 +2146,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Otsuka Pharmaceutical 从Harbour BioMed",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-06-22T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2117,7 +2159,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279622+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596258+00:00",
     "fetch_body": false
   },
   {
@@ -2125,7 +2167,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "NextCure 从Simcere Zaiming",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-06-16T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2138,7 +2180,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279655+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596290+00:00",
     "fetch_body": false
   },
   {
@@ -2146,7 +2188,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Cullinan Therapeutics 从Genrix Bio",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-06-04T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2159,7 +2201,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279691+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596322+00:00",
     "fetch_body": false
   },
   {
@@ -2167,7 +2209,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Transpire Bio 从Intragrand Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-06-03T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2180,7 +2222,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279725+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596358+00:00",
     "fetch_body": false
   },
   {
@@ -2201,7 +2243,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279761+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596391+00:00",
     "fetch_body": false
   },
   {
@@ -2222,7 +2264,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279795+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596423+00:00",
     "fetch_body": false
   },
   {
@@ -2230,7 +2272,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Juri Biosciences 从EpimAb Biotherapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-05-27T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2243,7 +2285,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279829+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596454+00:00",
     "fetch_body": false
   },
   {
@@ -2251,7 +2293,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Servier 从BioNova Pharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-05-23T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2264,7 +2306,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279862+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596486+00:00",
     "fetch_body": false
   },
   {
@@ -2285,7 +2327,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279895+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596518+00:00",
     "fetch_body": false
   },
   {
@@ -2306,7 +2348,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279929+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596549+00:00",
     "fetch_body": false
   },
   {
@@ -2314,7 +2356,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Caldera Therapeutics 从Qyuns Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-04-23T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2327,7 +2369,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.279985+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596580+00:00",
     "fetch_body": false
   },
   {
@@ -2335,7 +2377,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Ollin Biosciences 从VelaVigo Bio",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-04-17T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2348,7 +2390,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280019+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596612+00:00",
     "fetch_body": false
   },
   {
@@ -2369,7 +2411,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280053+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596643+00:00",
     "fetch_body": false
   },
   {
@@ -2377,7 +2419,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Merck KGaA 从Hengrui Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-04-07T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2390,7 +2432,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280086+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596674+00:00",
     "fetch_body": false
   },
   {
@@ -2398,7 +2440,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Bayer 从Puhe BioPharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-03-26T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2411,7 +2453,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280120+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596705+00:00",
     "fetch_body": false
   },
   {
@@ -2432,7 +2474,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280153+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596761+00:00",
     "fetch_body": false
   },
   {
@@ -2453,7 +2495,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280187+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596793+00:00",
     "fetch_body": false
   },
   {
@@ -2461,7 +2503,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Photys Therapeutics 从Hangzhou Polymed Biopharmaceuticals",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-02-20T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2474,7 +2516,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280221+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596825+00:00",
     "fetch_body": false
   },
   {
@@ -2482,7 +2524,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Radiance Biopharma 从CSPC Pharmaceutical Group",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-02-19T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2495,7 +2537,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280255+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596857+00:00",
     "fetch_body": false
   },
   {
@@ -2503,7 +2545,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "ArriVent BioPharma 从Lepu Biopharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-21T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2516,7 +2558,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280287+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596888+00:00",
     "fetch_body": false
   },
   {
@@ -2524,7 +2566,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Prolium Bioscience 从KeyMed Biosciences, InnoCare Pharma",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-20T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2537,7 +2579,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280321+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596920+00:00",
     "fetch_body": false
   },
   {
@@ -2545,7 +2587,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Abbvie 从Simcere Zaiming",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-13T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2558,7 +2600,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280355+00:00",
+    "fetch_time": "2026-12-15T21:57:27.596966+00:00",
     "fetch_body": false
   },
   {
@@ -2566,7 +2608,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Windward Bio 从Harbour BioMed, Kelun Biotech",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-10T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2579,7 +2621,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280388+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597000+00:00",
     "fetch_body": false
   },
   {
@@ -2600,7 +2642,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280421+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597032+00:00",
     "fetch_body": false
   },
   {
@@ -2608,7 +2650,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Johnson & Johnson 从Hangzhou HealZen Therapeutics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-10T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2621,7 +2663,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280454+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597065+00:00",
     "fetch_body": false
   },
   {
@@ -2629,7 +2671,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Ouro Medicines 从Keymed Biosciences",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-10T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2642,7 +2684,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280487+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597097+00:00",
     "fetch_body": false
   },
   {
@@ -2650,7 +2692,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Timberlyne Therapeutics 从Keymed Biosciences",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-09T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2663,7 +2705,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280521+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597129+00:00",
     "fetch_body": false
   },
   {
@@ -2671,7 +2713,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Sotio Biotech 从Biocytogen",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-09T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2684,7 +2726,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280554+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597161+00:00",
     "fetch_body": false
   },
   {
@@ -2692,7 +2734,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Climb Bio 从Beijing Mabworks Biotech",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-09T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2705,7 +2747,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280587+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597192+00:00",
     "fetch_body": false
   },
   {
@@ -2713,7 +2755,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Avenzo Therapeutics 从DualityBio",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-07T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2726,7 +2768,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280621+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597224+00:00",
     "fetch_body": false
   },
   {
@@ -2734,7 +2776,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Candid Therapeutics 从WuXi Biologics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-06T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2747,7 +2789,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280654+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597257+00:00",
     "fetch_body": false
   },
   {
@@ -2755,7 +2797,7 @@
     "source": "biopharmadive_china_deals",
     "lang": "en",
     "title": "Roche 从Innovent Biologics",
-    "url": "https://datawrapper.dwcdn.net/ZTFPS/36/",
+    "url": "https://datawrapper.dwcdn.net/ZTFPS/37/",
     "published": "2025-01-01T00:00:00+00:00",
     "access": "full",
     "mode": "tracker",
@@ -2768,7 +2810,7 @@
       "china_deals",
       "structured"
     ],
-    "fetch_time": "2026-12-14T21:55:38.280686+00:00",
+    "fetch_time": "2026-12-15T21:57:27.597290+00:00",
     "fetch_body": false
   }
 ]
