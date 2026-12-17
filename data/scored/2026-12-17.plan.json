@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-17",
+  "count": 2,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "aa449de5e84fe634",
+      "title": "STAT Plus: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+      "score": 9.6,
+      "member_ids": [
+        "aa449de5e84fe634"
+      ],
+      "deal_keys": [
+        "astrazeneca|rhythm|imcivree"
+      ],
+      "members": [
+        {
+          "title": "STAT Plus: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+          "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/",
+          "score": 9.6,
+          "reasoning": "101亿美元全现金收购已上市产品，构成罕见肥胖赛道重大格局变化"
+        }
+      ],
+      "reasoning": "101亿美元全现金收购已上市产品，构成罕见肥胖赛道重大格局变化",
+      "verify_todo": [
+        "核对交易公告中的支付结构、每股价格及交割条件",
+        "确认Imcivree所覆盖适应症及其全球商业化状态"
+      ],
+      "flags": []
+    },
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "9f2d43cb573641a3",
+      "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
+      "score": 6.7,
+      "member_ids": [
+        "9f2d43cb573641a3"
+      ],
+      "deal_keys": [
+        "harmony|neurelis|commercial-epilepsy-drug"
+      ],
+      "members": [
+        {
+          "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
+          "url": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
+          "score": 6.7,
+          "reasoning": "5.85亿美元首付加商业化癫痫资产，金额高但交易首创新颖性有限"
+        }
+      ],
+      "reasoning": "5.85亿美元首付加商业化癫痫资产，金额高但交易首创新颖性有限",
+      "verify_todo": [
+        "核查是否另有里程碑、earn-out或或有对价",
+        "确认所购癫痫药物名称、净销售额及商业化表现",
+        "补查收购协议和公司一手公告"
+      ],
+      "flags": [
+        "limited_material"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "ok": false,
+    "error": "- 小节太少（1 个，至少 3 个）\n- 缺少 FN 来源脚注\n- 正文字数 379 超出范围（目标 2250-3900）\n- 缺少 CTA 问句。后台实测点赞/在看/收藏/留言**全部为 0**，而读者不会当第一个发言的人 —— 结尾必须替他把问题提出来。\n格式：`CTA 一个具体可答的问题 | 一句给具体对象的转发理由`\n例：`CTA 70亿美元总对价但首付未披露，你觉得这笔交易的风险定价合理吗？ | 做 BD 的同事可能用得上，转给他`\n位置：ENDCARD 结语卡之后、FN 脚注之前。问句要具体到读者能凭自己的经验回答，不要写「你怎么看」「欢迎留言」。\n- 表格列数不一致：表头 3 列，有一行 2 列\n\n# ⚠️ AI 味句式（逐句改写，位置已标出）\n- 短句占比 7.1% < 10%（没有呼吸感）\n  改法：把长句用句号断开，超过 45 字的句子拆成两句；一段只说一件事，控制在 ",
+    "stats": {
+      "body_chars": 379,
+      "sections": 1,
+      "tables": 1,
+      "boxes": 0,
+      "footnotes": 0,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "title": "STAT Plus: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+    "score": 9.6,
+    "type": "event_report"
+  },
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "02-event_report-9f2d43cb.html",
+    "stats": {
+      "body_chars": 2561,
+      "sections": 7,
+      "tables": 2,
+      "boxes": 0,
+      "footnotes": 3,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "AI味句式 1 处（真正的）——必须改掉，不是换词而是拆句重写",
+      "标题金额与正文不符：标题称 5.85亿首付，正文中首付为 2.2421/5.85亿",
+      "缺少 CTA 问句。后台实测点赞/在看/收藏/留言**全部为 0**，而读者不会当第一个发言的人 —— 结尾必须替他把问题提出来。\n格式：`CTA 一个具体可答的问题 | 一句给具体对象的转发理由`\n例：`CTA 70亿美元总对价但首付未披露，你觉得这笔交易的风险定价合理吗？ | 做 BD 的同事可能用得上，转给他`\n位置：ENDCARD 结语卡之后、FN 脚注之前。问句要具体到读者能凭自己的经验回答，不要写「你怎么看」「欢迎留言」。"
+    ],
+    "html_len": 8715,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
+    "score": 6.7,
+    "type": "event_report"
+  }
+]
