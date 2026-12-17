@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "count": 1,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "aa449de5e84fe634",
+      "title": "STAT Plus: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+      "score": 9.6,
+      "member_ids": [
+        "aa449de5e84fe634"
+      ],
+      "deal_keys": [
+        "astrazeneca|rhythm|imcivree"
+      ],
+      "members": [
+        {
+          "title": "STAT Plus: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+          "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/",
+          "score": 9.6,
+          "reasoning": "101亿美元首期对价收购已上市罕见肥胖药资产，属超大型MNC并购"
+        }
+      ],
+      "reasoning": "101亿美元首期对价收购已上市罕见肥胖药资产，属超大型MNC并购",
+      "verify_todo": [
+        "核对公司公告中的现金对价、每股价格及是否有额外或有对价",
+        "核实IMCIVREE适应症范围及收购后的商业化安排"
+      ],
+      "flags": []
+    }
+  ]
+}
