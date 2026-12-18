@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-19",
+  "count": 1,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "6f784b0bae9eb98a",
+      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+      "score": 7.0,
+      "member_ids": [
+        "6f784b0bae9eb98a"
+      ],
+      "deal_keys": [
+        "clement-therapeutics|gsk|respiratory-pipeline"
+      ],
+      "members": [
+        {
+          "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+          "url": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+          "score": 7.0,
+          "reasoning": "GSK以最高14亿美元收购呼吸疾病biotech，属于大型药企补充中后期管线的重大并购"
+        }
+      ],
+      "reasoning": "GSK以最高14亿美元收购呼吸疾病biotech，属于大型药企补充中后期管线的重大并购",
+      "verify_todo": [
+        "核实14亿美元是否为可退现金收购对价及首付口径",
+        "核实Clement核心资产、临床阶段及交易完成后现金支出安排"
+      ],
+      "flags": []
+    }
+  ]
+}

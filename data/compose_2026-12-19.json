@@ -1,0 +1,26 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-event_report-6f784b0b.html",
+    "stats": {
+      "body_chars": 3093,
+      "sections": 7,
+      "tables": 3,
+      "boxes": 0,
+      "footnotes": 5,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "[P1] 公式化递进 1 处（上限 0）：「首先/其次/最后」是报幕式递进。让内容的递进关系自己呈现。"
+    ],
+    "html_len": 10239,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+    "score": 7.0,
+    "type": "event_report"
+  }
+]

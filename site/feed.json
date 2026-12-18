@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-18",
-  "count": 0,
-  "posts": [],
-  "all_count": 87
+  "date": "2026-12-19",
+  "count": 1,
+  "posts": [
+    {
+      "rel": "2026/12/19/01-event_report-6f784b0b.html",
+      "date": "2026-12-19",
+      "title": "14亿美元收购Clement，GSK加码呼吸管线",
+      "kicker": "Event Report｜创新药并购",
+      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。这笔最高14亿美元的收购已披露规模，但首付款、核心资产和临床阶段仍是空白。",
+      "hook": "2026年12月16日，GSK最高14亿美元收购Clement Therapeutics，公开摘要却没有拆出首付款，也没有说明核心资产走到哪一步。大额交易与有限条款同时出现，决定交易含金量的关键信息并未随价格一起披露。",
+      "chars": 4141,
+      "site_rel": "posts/2026/12/19/01-event_report-6f784b0b.html",
+      "needs_review": true,
+      "problems": [
+        "[P1] 公式化递进 1 处（上限 0）：「首先/其次/最后」是报幕式递进。让内容的递进关系自己呈现。"
+      ],
+      "below_threshold": false
+    }
+  ],
+  "all_count": 88
 }
