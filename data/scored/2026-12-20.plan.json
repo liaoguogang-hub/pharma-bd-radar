@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-20",
+  "count": 1,
+  "plan": [
+    {
+      "type": "landscape_review",
+      "cluster_key": null,
+      "lead_id": "44dbf5a60c448ccc",
+      "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+      "score": 5.2,
+      "member_ids": [
+        "44dbf5a60c448ccc"
+      ],
+      "deal_keys": [
+        "china-sweden-sirna-biotech|multiple-pharma-partners|sirna-platform"
+      ],
+      "members": [
+        {
+          "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+          "url": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
+          "score": 5.2,
+          "reasoning": "两笔授权潜在总额最高87亿美元，未披露首付，平台型多交易值得梳理"
+        }
+      ],
+      "reasoning": "两笔授权潜在总额最高87亿美元，未披露首付，平台型多交易值得梳理",
+      "verify_todo": [
+        "核实中瑞典siRNA biotech的准确公司名称",
+        "核实两笔授权的各自交易对手、资产、阶段及首付",
+        "确认87亿美元是全部潜在总额而非单笔交易金额"
+      ],
+      "flags": [
+        "multi_deal_landscape",
+        "upfront_not_disclosed"
+      ]
+    }
+  ]
+}
