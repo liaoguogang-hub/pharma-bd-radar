@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-21",
+  "count": 2,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": "gsk-onyx-immune-data",
+      "lead_id": "2fb234b902b93398",
+      "title": "STAT Plus: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+      "score": 5.0,
+      "member_ids": [
+        "2fb234b902b93398"
+      ],
+      "deal_keys": [
+        "gsk|onyx|immune-data-ai"
+      ],
+      "members": [
+        {
+          "title": "STAT Plus: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+          "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/",
+          "score": 5.0,
+          "reasoning": "首付及总额未披露；MNC以免疫数据交易切入AI建模，值得关注数据壁垒与商业边界"
+        }
+      ],
+      "reasoning": "首付及总额未披露；MNC以免疫数据交易切入AI建模，值得关注数据壁垒与商业边界",
+      "verify_todo": [
+        "需核实首付、里程碑、授权范围及排他性安排",
+        "需确认合作是否包含患者数据使用、再许可或产品开发权",
+        "需核查GSK与Onyx Bio是否存在股权或共同股东关系"
+      ],
+      "flags": [
+        "terms_undisclosed"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "event_report",
+      "cluster_key": "gsk-onyx-immune-data",
+      "lead_id": "2bfb2204c9fa2368",
+      "title": "STAT Plus: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
+      "score": 4.2,
+      "member_ids": [
+        "2bfb2204c9fa2368"
+      ],
+      "deal_keys": [
+        "gsk|onyx|immune-data-ai"
+      ],
+      "members": [
+        {
+          "title": "STAT Plus: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
+          "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/",
+          "score": 4.2,
+          "reasoning": "首付及总额未披露；为GSK-Onyx数据授权报道的重复信息，增量主要来自周报摘要"
+        }
+      ],
+      "reasoning": "首付及总额未披露；为GSK-Onyx数据授权报道的重复信息，增量主要来自周报摘要",
+      "verify_todo": [
+        "与GSK-Onyx独家报道交叉去重",
+        "需核实交易金额、授权范围及排他性安排"
+      ],
+      "flags": [
+        "duplicate",
+        "newsletter_summary",
+        "terms_undisclosed"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}
