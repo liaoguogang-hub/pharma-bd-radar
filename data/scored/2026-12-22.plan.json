@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-22",
+  "count": 2,
+  "plan": [
+    {
+      "type": "landscape_review",
+      "cluster_key": "glp1-gip-obesity",
+      "lead_id": "bc5695eb6bffafdc",
+      "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+      "score": 7.5,
+      "member_ids": [
+        "bc5695eb6bffafdc",
+        "0861ef8dfb432dc5"
+      ],
+      "deal_keys": [
+        "abbvie|raynovent|glp1-gip",
+        "abbvie|raynovent|glp1-gip"
+      ],
+      "members": [
+        {
+          "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+          "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+          "score": 7.5,
+          "reasoning": "AbbVie付1.5亿美元首付引进中国GLP-1/GIP资产，总额22亿美元，素材最全"
+        },
+        {
+          "title": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
+          "url": "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/",
+          "score": 7.4,
+          "reasoning": "AbbVie首付1.5亿美元引进中国三期GLP-1/GIP双激动剂，总额22亿美元"
+        }
+      ],
+      "reasoning": "AbbVie付1.5亿美元首付引进中国GLP-1/GIP资产，总额22亿美元，素材最全"
+    },
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "e10dd7aa08282235",
+      "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
+      "score": 5.2,
+      "member_ids": [
+        "e10dd7aa08282235"
+      ],
+      "deal_keys": [
+        "amgen|souffle|sirna"
+      ],
+      "members": [
+        {
+          "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
+          "url": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
+          "score": 5.2,
+          "reasoning": "Amgen与Soufflé开展siRNA广泛合作，潜在付款最高71亿美元，首付未披露"
+        }
+      ],
+      "reasoning": "Amgen与Soufflé开展siRNA广泛合作，潜在付款最高71亿美元，首付未披露",
+      "verify_todo": [
+        "查公司公告确认是否存在首付款金额及项目阶段（临床前/Phase 1）"
+      ],
+      "flags": [
+        "upfront_undisclosed"
+      ]
+    }
+  ]
+}

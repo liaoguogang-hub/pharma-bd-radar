@@ -1,33 +1,20 @@
 {
-  "date": "2026-12-21",
-  "count": 2,
+  "date": "2026-12-22",
+  "count": 1,
   "posts": [
     {
-      "rel": "2026/12/21/02-event_report-2bfb2204.html",
-      "date": "2026-12-21",
-      "title": "GSK数据授权：首付与总额未披露",
-      "kicker": "Event Report｜数据授权",
-      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，把已确认信息与待核验事项分开，厘清这则消息能否用于交易价值判断。",
-      "hook": "2026年12月16日，STAT资深撰稿人Ed Silverman在Pharmalittle周报中提到GSK一笔数据授权交易。素材将其标记为与GSK-Onyx独家报道的重复信息，现有材料仅支持确认消息存在，首付款与总额未披露，范围和排他性仍需回到原始报道核验。",
-      "chars": 3227,
-      "site_rel": "posts/2026/12/21/02-event_report-2bfb2204.html",
-      "needs_review": false,
-      "problems": [],
-      "below_threshold": false
-    },
-    {
-      "rel": "2026/12/21/01-event_report-2fb234b9.html",
-      "date": "2026-12-21",
-      "title": "GSK为何签下免疫数据授权，金额未披露",
-      "kicker": "Event Report｜免疫数据授权",
-      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。已确认的核心是GSK获得Onyx Bio纵向免疫数据访问权，并计划使用现有数据及双方共同产生的数据训练AI算法。",
-      "hook": "2026年12月16日，GSK与Onyx Bio签署数据许可协议，首付款和交易总额未披露。GSK获得的是Onyx Bio持续收集的免疫数据访问权，数据覆盖健康人与自身免疫性疾病受试者，并用于训练模拟免疫系统变化的AI算法。",
-      "chars": 3283,
-      "site_rel": "posts/2026/12/21/01-event_report-2fb234b9.html",
+      "rel": "2026/12/22/02-event_report-e10dd7aa.html",
+      "date": "2026-12-22",
+      "title": "71亿美元合作，Amgen加码siRNA",
+      "kicker": "Event Report｜创新药授权",
+      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。",
+      "hook": "2026年12月21日，Amgen与Soufflé Therapeutics达成广泛的siRNA合作，潜在付款最高71亿美元。同日材料出现两个首付款口径：End Points摘要写5亿美元，交易标签却记为未披露。",
+      "chars": 3480,
+      "site_rel": "posts/2026/12/22/02-event_report-e10dd7aa.html",
       "needs_review": false,
       "problems": [],
       "below_threshold": false
     }
   ],
-  "all_count": 91
+  "all_count": 92
 }
