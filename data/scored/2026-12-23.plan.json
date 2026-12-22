@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-23",
+  "count": 2,
+  "plan": [
+    {
+      "type": "landscape_review",
+      "cluster_key": "glp1-gip-obesity",
+      "lead_id": "0861ef8dfb432dc5",
+      "title": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
+      "score": 7.5,
+      "member_ids": [
+        "0861ef8dfb432dc5",
+        "0cf1ce072e291230"
+      ],
+      "deal_keys": [
+        "abbvie|zhongsheng-ruichuang|ray1225",
+        "abbvie|zhongsheng-ruichuang|ray1225"
+      ],
+      "members": [
+        {
+          "title": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
+          "url": "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/",
+          "score": 7.5,
+          "reasoning": "首付1.5亿美元、总额22亿美元；MNC引进III期GLP-1/GIP双激动剂，赛道影响较高。"
+        },
+        {
+          "title": "22亿美元！众生睿创GLP-1在研新药授权艾伯维丨产业新闻",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/jybg_410130",
+          "score": 7.4,
+          "reasoning": "首付1.5亿美元、总额22亿美元；III期GLP-1/GIP双激动剂交易，中文已先行报道。"
+        }
+      ],
+      "reasoning": "首付1.5亿美元、总额22亿美元；MNC引进III期GLP-1/GIP双激动剂，赛道影响较高。"
+    },
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "d2b69b85034a44b1",
+      "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+      "score": 5.2,
+      "member_ids": [
+        "d2b69b85034a44b1"
+      ],
+      "deal_keys": [
+        "rhythm|unknown-counterparty|mc4r"
+      ],
+      "members": [
+        {
+          "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+          "url": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+          "score": 5.2,
+          "reasoning": "总额101亿美元、未披露首付；MC4R赛道热度高，但对手方、阶段与首创性待核实。"
+        }
+      ],
+      "reasoning": "总额101亿美元、未披露首付；MC4R赛道热度高，但对手方、阶段与首创性待核实。",
+      "verify_todo": [
+        "需核实101亿美元交易的买方、卖方及具体资产",
+        "需核实首付金额、交易阶段及是否包含里程碑",
+        "素材未证明该交易具有全球首创性"
+      ],
+      "flags": []
+    }
+  ]
+}
