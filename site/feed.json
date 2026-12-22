@@ -8,13 +8,11 @@
       "title": "101亿美元Rhythm相关交易，MC4R热度回潮",
       "kicker": "Event Report｜代谢疾病BD",
       "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。这篇把101亿美元交易的金额层级、Rhythm的公开底盘和MC4R交易中的关键空白逐项拆开，能确认的与不能确认的放在同一张清单里。",
-      "hook": "2026年12月22日，Endpoints刊出一笔标题口径为101亿美元的Rhythm相关MC4R交易，但这只是报道发布日期，交易签署日期未找到公开数据。101亿美元是醒目总数，首付款却未披露；更关键的是，交易对方、具体资产和开发阶段也未找到公开数据。这笔交易眼下能确认的只有一个大数字，尚不能拼成一份完整交易方案。",
-      "chars": 3099,
+      "hook": "2026年12月22日，Endpoints刊出标题为“Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R”的报道。101亿美元是标题采用的总对价口径，首付款未披露；Rhythm与MC4R的关联则直接出现在标题中。",
+      "chars": 2972,
       "site_rel": "posts/2026/12/23/02-event_report-d2b69b85.html",
-      "needs_review": true,
-      "problems": [
-        "[P1] 公式化递进 1 处（上限 0）：「首先/其次/最后」是报幕式递进。让内容的递进关系自己呈现。"
-      ],
+      "needs_review": false,
+      "problems": [],
       "below_threshold": false
     },
     {
@@ -23,8 +21,8 @@
       "title": "艾伯维22亿美元加码GLP-1减重",
       "kicker": "Landscape Review｜代谢病BD",
       "sub": "这笔交易给中国创新药出海增加了一个后期减重样本，也把付款结构、权益切分和资产真实性推到台前。",
-      "hook": "2026年12月21日，22亿美元最高对价中，首付款只有1.5亿美元，其余20.5亿美元要等开发和注册里程碑兑现。",
-      "chars": 3771,
+      "hook": "2026年12月21日，22亿美元最高对价中，首付款为1.5亿美元，开发、注册和商业化里程碑付款最高合计20.5亿美元。",
+      "chars": 3381,
       "site_rel": "posts/2026/12/23/01-landscape_review-0861ef8d.html",
       "needs_review": false,
       "problems": [],
