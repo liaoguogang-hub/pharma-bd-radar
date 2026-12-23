@@ -1,33 +1,23 @@
 {
-  "date": "2026-12-23",
-  "count": 2,
+  "date": "2026-12-24",
+  "count": 1,
   "posts": [
     {
-      "rel": "2026/12/23/02-event_report-d2b69b85.html",
-      "date": "2026-12-23",
-      "title": "101亿美元Rhythm相关交易，MC4R热度回潮",
-      "kicker": "Event Report｜代谢疾病BD",
-      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。这篇把101亿美元交易的金额层级、Rhythm的公开底盘和MC4R交易中的关键空白逐项拆开，能确认的与不能确认的放在同一张清单里。",
-      "hook": "2026年12月22日，Endpoints刊出标题为“Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R”的报道。101亿美元是标题采用的总对价口径，首付款未披露；Rhythm与MC4R的关联则直接出现在标题中。",
-      "chars": 2972,
-      "site_rel": "posts/2026/12/23/02-event_report-d2b69b85.html",
-      "needs_review": false,
-      "problems": [],
-      "below_threshold": false
-    },
-    {
-      "rel": "2026/12/23/01-landscape_review-0861ef8d.html",
-      "date": "2026-12-23",
-      "title": "艾伯维22亿美元加码GLP-1减重",
-      "kicker": "Landscape Review｜代谢病BD",
-      "sub": "这笔交易给中国创新药出海增加了一个后期减重样本，也把付款结构、权益切分和资产真实性推到台前。",
-      "hook": "2026年12月21日，22亿美元最高对价中，首付款为1.5亿美元，开发、注册和商业化里程碑付款最高合计20.5亿美元。",
-      "chars": 3381,
-      "site_rel": "posts/2026/12/23/01-landscape_review-0861ef8d.html",
-      "needs_review": false,
-      "problems": [],
+      "rel": "2026/12/24/01-event_report-bc5695eb.html",
+      "date": "2026-12-24",
+      "title": "AbbVie肥胖药交易，1.5亿美元首付押注半月注射",
+      "kicker": "Event Report｜创新药授权",
+      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。",
+      "hook": "2026年12月21日，AbbVie只支付1.5亿美元首付，却为一款已完成中国Ⅲ期试验的肥胖候选药开出最高21亿美元的其他费用，加上销售特许权使用费后，已披露口径可升至22.5亿美元，不含后者。首付与潜在总额相差约15倍，但真正决定这笔授权价值的不是22.5亿美元 headline，而是RAY1225能否在中国数据之外复制疗效，并兑现每两周给药一次的设计。",
+      "chars": 4554,
+      "site_rel": "posts/2026/12/24/01-event_report-bc5695eb.html",
+      "needs_review": true,
+      "problems": [
+        "AI味句式 5 处（不是…而是, 这意味着）——必须改掉，不是换词而是拆句重写",
+        "[P1] 公式化递进 2 处（上限 0）：「首先/其次/最后」是报幕式递进。让内容的递进关系自己呈现。"
+      ],
       "below_threshold": false
     }
   ],
-  "all_count": 94
+  "all_count": 95
 }

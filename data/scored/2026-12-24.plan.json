@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-24",
+  "count": 1,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "bc5695eb6bffafdc",
+      "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+      "score": 7.2,
+      "member_ids": [
+        "bc5695eb6bffafdc"
+      ],
+      "deal_keys": [
+        "abbvie|raynovent-biotech|glp1-gip-obesity"
+      ],
+      "members": [
+        {
+          "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+          "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+          "score": 7.2,
+          "reasoning": "首付2.5亿美元、总额22亿美元，AbbVie加码肥胖药赛道"
+        }
+      ],
+      "reasoning": "首付2.5亿美元、总额22亿美元，AbbVie加码肥胖药赛道",
+      "verify_todo": [
+        "核对公司公告确认2.5亿美元首付及22亿美元总额口径",
+        "核实候选药临床阶段、具体分子及适应症"
+      ],
+      "flags": []
+    }
+  ]
+}
