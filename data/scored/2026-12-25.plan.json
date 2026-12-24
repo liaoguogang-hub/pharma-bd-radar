@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-25",
+  "count": 2,
+  "plan": [
+    {
+      "type": "landscape_review",
+      "cluster_key": "preclinical-biologics-deals",
+      "lead_id": "fdb09d337c794f96",
+      "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+      "score": 5.2,
+      "member_ids": [
+        "fdb09d337c794f96"
+      ],
+      "deal_keys": [
+        "gilead|tentarix|preclinical-protein-therapeutic"
+      ],
+      "members": [
+        {
+          "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+          "url": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
+          "score": 5.2,
+          "reasoning": "Gilead以8000万美元收购Tentarix临床前蛋白药物，另含Formation授权，金额明确但阶段偏早。"
+        }
+      ],
+      "reasoning": "Gilead以8000万美元收购Tentarix临床前蛋白药物，另含Formation授权，金额明确但阶段偏早。",
+      "verify_todo": [
+        "核实8000万美元对价是否包含或有付款及资产具体靶点",
+        "补齐Formation另一笔授权的交易对手、资产、阶段、首付和里程碑",
+        "分别建立两笔交易的去重指纹"
+      ],
+      "flags": [
+        "multi_deal"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "event_report",
+      "cluster_key": "prmt5-pipeline-ma",
+      "lead_id": "d079b5330b09607b",
+      "title": "信达生物15亿元现金全资收购浦合医药，大小分子协同加码肿瘤、自免与代谢，布局RAS等热门靶点",
+      "score": 5.0,
+      "member_ids": [
+        "d079b5330b09607b"
+      ],
+      "deal_keys": [
+        "innoventbiologics|puhe-pharmaceutical|company-acquisition"
+      ],
+      "members": [
+        {
+          "title": "信达生物15亿元现金全资收购浦合医药，大小分子协同加码肿瘤、自免与代谢，布局RAS等热门靶点",
+          "url": "https://www.pharnexcloud.com/zixun/trz_409428",
+          "score": 5.0,
+          "reasoning": "M&A现金对价15亿元约2.07亿美元，标的含多项早期小分子管线"
+        }
+      ],
+      "reasoning": "M&A现金对价15亿元约2.07亿美元，标的含多项早期小分子管线",
+      "verify_todo": [
+        "核对公告中的现金对价付款节奏及与未来授权收入挂钩的条件付款金额",
+        "素材未提供汇率，按约7.25元/美元估算，需用公告或权威汇率来源复核",
+        "核实PRMT5、RAS、MAT2A、STAT6等资产各自的临床阶段",
+        "核实浦合与拜耳现有全球授权合同在本次收购后的权利归属及是否需取得同意"
+      ],
+      "flags": [],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}

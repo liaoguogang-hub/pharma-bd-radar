@@ -1,0 +1,50 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-landscape_review-fdb09d33.html",
+    "stats": {
+      "body_chars": 3228,
+      "sections": 6,
+      "tables": 5,
+      "boxes": 0,
+      "footnotes": 4,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "AI味句式 1 处（这意味着）——必须改掉，不是换词而是拆句重写"
+    ],
+    "html_len": 11452,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+    "score": 5.2,
+    "type": "landscape_review"
+  },
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "02-event_report-d079b533.html",
+    "stats": {
+      "body_chars": 3531,
+      "sections": 10,
+      "tables": 5,
+      "boxes": 0,
+      "footnotes": 5,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "AI味句式 1 处（真正的）——必须改掉，不是换词而是拆句重写"
+    ],
+    "html_len": 11251,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "信达生物15亿元现金全资收购浦合医药，大小分子协同加码肿瘤、自免与代谢，布局RAS等热门靶点",
+    "score": 5.0,
+    "type": "event_report"
+  }
+]
