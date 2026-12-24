@@ -6,31 +6,27 @@
       "rel": "2026/12/25/02-event_report-d079b533.html",
       "date": "2026-12-25",
       "title": "信达生物15亿元现金收购浦合，小分子补位",
-      "kicker": "Event Report｜创新药并购 · 评分不达标",
-      "sub": "这次收购确认了15亿元现金对价，也把浦合的小分子团队、早期管线和既有全球授权带入信达生物；付款节奏与拜耳合同的权利变化仍未披露。",
-      "hook": "2026年12月21日，信达生物宣布以15亿元现金对价全资收购浦合医药，未来授权收入对应的或有付款另行计算。",
-      "chars": 4490,
+      "kicker": "Event Report｜创新药并购",
+      "sub": "医药数据复核｜每周二、四更新。只写能查证的交易条款、管线进展与行业数据。",
+      "hook": "2026年12月21日，信达生物宣布以15亿元人民币现金收购苏州浦合医药科技有限公司，交易另包含与未来对外授权收入挂钩的潜在有条件付款。收购完成后，浦合医药将成为信达生物的全资附属公司。",
+      "chars": 3385,
       "site_rel": "posts/2026/12/25/02-event_report-d079b533.html",
-      "needs_review": true,
-      "problems": [
-        "AI味句式 1 处（真正的）——必须改掉，不是换词而是拆句重写"
-      ],
-      "below_threshold": true
+      "needs_review": false,
+      "problems": [],
+      "below_threshold": false
     },
     {
       "rel": "2026/12/25/01-landscape_review-fdb09d33.html",
       "date": "2026-12-25",
       "title": "Gilead临床前收购8000万美元，早期资产定价升温",
-      "kicker": "Landscape Review｜早期资产交易 · 评分不达标",
+      "kicker": "Landscape Review｜早期资产交易",
       "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。这篇复核拆开Gilead收购与Formation Bio授权两笔交易，并判断早期资产交易升温究竟来自真实需求，还是统计口径中的阶段性波动。",
-      "hook": "2026年12月22日，Gilead以8000万美元收购一项临床前蛋白治疗药物，报道口径的金额看似清楚，是否包含或有付款却未找到公开数据。临床前项目缺少人体数据，8000万美元买的更像是平台能力、知识产权和后续开发选择权，而不是已经验证的疗效。",
-      "chars": 4182,
+      "hook": "2026年12月22日，Endpoints News报道Gilead以8000万美元收购Tentarix的一项临床前蛋白治疗药物；报道没有说明这笔对价的付款构成，也没有提供Formation Bio授权交易的对手方、资产、阶段及金额条款。同一统计期内，交易数量升至74笔，临床前项目增至29项，金额与项目阶段同步前移。",
+      "chars": 3421,
       "site_rel": "posts/2026/12/25/01-landscape_review-fdb09d33.html",
-      "needs_review": true,
-      "problems": [
-        "AI味句式 1 处（这意味着）——必须改掉，不是换词而是拆句重写"
-      ],
-      "below_threshold": true
+      "needs_review": false,
+      "problems": [],
+      "below_threshold": false
     }
   ],
   "all_count": 97
