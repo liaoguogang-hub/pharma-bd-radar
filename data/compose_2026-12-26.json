@@ -1,0 +1,33 @@
+[
+  {
+    "ok": true,
+    "file": "01-event_report-cc9ceb1f.html",
+    "stats": {
+      "body_chars": 3705,
+      "sections": 8,
+      "tables": 3,
+      "boxes": 0,
+      "footnotes": 4,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "html_len": 10914,
+    "claimcheck": {
+      "ok": true,
+      "why": "",
+      "errs": [],
+      "stat": {
+        "total": 47,
+        "ok": 47,
+        "no_evidence": 0,
+        "fake_evidence": 0,
+        "cross_lang": 0,
+        "assert_text_fallback": 1
+      }
+    },
+    "title": "信达落子首单国内Biotech收购，源头创新竞争升温",
+    "score": 7.2,
+    "type": "event_report"
+  }
+]

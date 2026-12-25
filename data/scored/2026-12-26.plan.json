@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-26",
+  "count": 1,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": null,
+      "lead_id": "cc9ceb1fd1b80d15",
+      "title": "信达落子首单国内Biotech收购，源头创新竞争升温",
+      "score": 7.2,
+      "member_ids": [
+        "cc9ceb1fd1b80d15"
+      ],
+      "deal_keys": [
+        "innovent|suozhou-puhe|undisclosed-pipeline"
+      ],
+      "members": [
+        {
+          "title": "信达落子首单国内Biotech收购，源头创新竞争升温",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/jybg_411795",
+          "score": 7.2,
+          "reasoning": "现金对价约15亿元人民币且含或有付款，收购标的管线阶段待核实"
+        }
+      ],
+      "reasoning": "现金对价约15亿元人民币且含或有付款，收购标的管线阶段待核实",
+      "verify_todo": [
+        "核实浦合医药核心资产及各自临床阶段",
+        "核实未来与对外授权收入相关的或有付款计算方式及上限",
+        "金额按人民币15亿元按1美元兑7.13元换算"
+      ],
+      "flags": [
+        "conditional_payment"
+      ]
+    }
+  ]
+}
