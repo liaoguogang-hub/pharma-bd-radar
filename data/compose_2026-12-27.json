@@ -1,0 +1,69 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-event_report-021711cc.html",
+    "stats": {
+      "body_chars": 3100,
+      "sections": 6,
+      "tables": 1,
+      "boxes": 0,
+      "footnotes": 3,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "缺少 CTA 问句。后台实测点赞/在看/收藏/留言**全部为 0**，而读者不会当第一个发言的人 —— 结尾必须替他把问题提出来。\n格式：`CTA 一个具体可答的问题 | 一句给具体对象的转发理由`\n例：`CTA 70亿美元总对价但首付未披露，你觉得这笔交易的风险定价合理吗？ | 做 BD 的同事可能用得上，转给他`\n位置：ENDCARD 结语卡之后、FN 脚注之前。问句要具体到读者能凭自己的经验回答，不要写「你怎么看」「欢迎留言」。"
+    ],
+    "html_len": 8419,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "和铂医药附属公司诺纳生物与阿斯利康达成授权合作，全人源仅重链抗体技术赋能下一代TCE开发",
+    "score": 4.0,
+    "type": "event_report"
+  },
+  {
+    "ok": true,
+    "file": "02-landscape_review-44d7cb40.html",
+    "stats": {
+      "body_chars": 3535,
+      "sections": 8,
+      "tables": 3,
+      "boxes": 1,
+      "footnotes": 5,
+      "has_hook": true,
+      "has_end": true,
+      "has_title": true
+    },
+    "html_len": 10521,
+    "claimcheck": {
+      "ok": false,
+      "why": "",
+      "errs": [
+        "[company] 断言「现有材料没有提供艾伯维的产品清单、在研管线、收入或研发规模。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[deal_term] 断言「现有披露没有说明艾伯维和辉瑞交易的资产筛选标准。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[clinical] 断言「现有披露没有说明艾伯维和辉瑞交易的临床数据。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[deal_term] 断言「现有披露没有说明艾伯维和辉瑞交易的合作区域。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[deal_term] 断言「现有披露没有说明艾伯维和辉瑞交易的未来开发计划。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[deal_term] 断言「艾伯维和辉瑞两笔交易的受让方是否取得许可尚未找到公开数据。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[deal_term] 断言「艾伯维和辉瑞两笔交易的受让方是否承担开发责任尚未找到公开数据。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[deal_term] 断言「艾伯维和辉瑞两笔交易中卖方是否保留权益或后续分成尚未找到公开数据。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[financial] 断言「仅凭2026年11月和12月的两笔交易不能判断中国资产价格已经上涨。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[financial] 断言「仅凭2026年11月和12月的两笔交易不能判断整个市场的估值中枢已经抬升。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[financial] 断言「技术类型统计没有给出金额权重。」在素材里找不到出处。把它删掉，或改成素材支持的表述。"
+      ],
+      "stat": {
+        "total": 110,
+        "ok": 85,
+        "no_evidence": 11,
+        "fake_evidence": 0,
+        "cross_lang": 14,
+        "assert_text_fallback": 3
+      }
+    },
+    "title": "STAT Plus: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
+    "score": 3.2,
+    "type": "landscape_review"
+  }
+]

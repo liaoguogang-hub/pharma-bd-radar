@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-27",
+  "count": 2,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": "next-gen-tce",
+      "lead_id": "021711cce3bee8be",
+      "title": "和铂医药附属公司诺纳生物与阿斯利康达成授权合作，全人源仅重链抗体技术赋能下一代TCE开发",
+      "score": 4.0,
+      "member_ids": [
+        "021711cce3bee8be"
+      ],
+      "deal_keys": [
+        "astrazeneca|novarock|next-gen-tce"
+      ],
+      "members": [
+        {
+          "title": "和铂医药附属公司诺纳生物与阿斯利康达成授权合作，全人源仅重链抗体技术赋能下一代TCE开发",
+          "url": "https://www.pharnexcloud.com/zixun/sx_410155",
+          "score": 4.0,
+          "reasoning": "MNC牵头的下一代TCE平台合作，首付及总额未披露，平台型BD值得跟踪"
+        }
+      ],
+      "reasoning": "MNC牵头的下一代TCE平台合作，首付及总额未披露，平台型BD值得跟踪",
+      "verify_todo": [
+        "核实首付款金额、近期里程碑及销售提成比例",
+        "核实合作是否包含具体候选药物及IND时间表"
+      ],
+      "flags": [
+        "upfront_not_disclosed",
+        "total_not_disclosed"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    },
+    {
+      "type": "landscape_review",
+      "cluster_key": "china-biotech-deals",
+      "lead_id": "44d7cb40faf2c221",
+      "title": "STAT Plus: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
+      "score": 3.2,
+      "member_ids": [
+        "44d7cb40faf2c221"
+      ],
+      "deal_keys": [],
+      "members": [
+        {
+          "title": "STAT Plus: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
+          "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/",
+          "score": 3.2,
+          "reasoning": "汇总中国相关交易及跨国药企投资动向，适合作为交易与监管趋势线索"
+        }
+      ],
+      "reasoning": "汇总中国相关交易及跨国药企投资动向，适合作为交易与监管趋势线索",
+      "verify_todo": [
+        "需逐笔核实Pfizer、AbbVie及Roche相关交易的对手方、资产和金额",
+        "需区分新交易与历史交易回顾"
+      ],
+      "flags": [
+        "roundup",
+        "multi_deal"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}
