@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-28",
+  "count": 1,
+  "plan": [
+    {
+      "type": "landscape_review",
+      "cluster_key": "china-biotech-licensing",
+      "lead_id": "61c9a171551930ce",
+      "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
+      "score": 4.3,
+      "member_ids": [
+        "61c9a171551930ce"
+      ],
+      "deal_keys": [],
+      "members": [
+        {
+          "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
+          "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+          "score": 4.3,
+          "reasoning": "聚焦中国biotech对美授权潮及政策限制，潜在规模数十亿美元级"
+        }
+      ],
+      "reasoning": "聚焦中国biotech对美授权潮及政策限制，潜在规模数十亿美元级",
+      "verify_todo": [
+        "核实文中交易总额及首付口径，避免将多笔交易上限合并计算"
+      ],
+      "flags": [
+        "multi_deal",
+        "landscape"
+      ],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}

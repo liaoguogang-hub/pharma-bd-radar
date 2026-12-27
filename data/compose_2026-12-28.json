@@ -1,0 +1,38 @@
+[
+  {
+    "ok": true,
+    "file": "01-landscape_review-61c9a171.html",
+    "stats": {
+      "body_chars": 2818,
+      "sections": 7,
+      "tables": 6,
+      "boxes": 0,
+      "footnotes": 6,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "html_len": 10712,
+    "claimcheck": {
+      "ok": false,
+      "why": "",
+      "errs": [
+        "[status] 断言「截至2026年12月22日，美国财政部及相关监管机构尚未公布限制授权交易的最终实施细则。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[company] 断言「GSK是英国大型生物制药企业，业务覆盖肿瘤、免疫、感染性疾病、呼吸、神经及罕见病等领域。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[company] 断言「恒瑞具备成熟的中国制药商业化体系，产品覆盖肿瘤、自身免疫和代谢等领域。」在素材里找不到出处。把它删掉，或改成素材支持的表述。",
+        "[company] 断言「UCB聚焦神经和免疫等治疗领域。」在素材里找不到出处。把它删掉，或改成素材支持的表述。"
+      ],
+      "stat": {
+        "total": 59,
+        "ok": 55,
+        "no_evidence": 4,
+        "fake_evidence": 0,
+        "cross_lang": 0,
+        "assert_text_fallback": 1
+      }
+    },
+    "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
+    "score": 4.3,
+    "type": "landscape_review"
+  }
+]
