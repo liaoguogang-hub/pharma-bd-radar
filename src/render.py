@@ -85,7 +85,8 @@ RE_SUB = re.compile(r"^SUB\s*[:：]\s*(.+)$", re.I)
 RE_HOOK = re.compile(r"^HOOK\s*[:：]\s*(.+)$", re.I)
 RE_H2 = re.compile(r"^##\s+(\d{1,2})?\s*[.、:：]?\s*(.+)$")
 RE_H3 = re.compile(r"^###\s+(.+)$")
-RE_TABLE = re.compile(r"^TABLE\s*[:：]\s*(.*)$", re.I)
+# 2026-12-29：冒号改为可选（模型会写 `TABLE 表头 | 列`，见 clinical 版说明）
+RE_TABLE = re.compile(r"^TABLE\s*[:：]?\s*(.*)$", re.I)
 RE_ENDTABLE = re.compile(r"^ENDTABLE\s*$", re.I)
 RE_BOX = re.compile(r"^BOX\s+([wgr])\s+(.+?)\s*[|｜]\s*(.+)$", re.I)
 RE_ENDCARD = re.compile(r"^ENDCARD\s+(.+?)\s*[|｜]\s*(.+)$", re.I)
@@ -213,13 +214,24 @@ def parse_content(text: str) -> dict:
         if in_table:
             if RE_ENDTABLE.match(s):
                 _flush_table()
+                continue
+            # 2026-12-29：模型漏写 ENDTABLE → 遇到结构标记行自动闭合，不吞全文
+            _is_marker = bool(
+                RE_H2.match(s) or RE_H3.match(s) or RE_BOX.match(s)
+                or RE_ENDCARD.match(s) or RE_CTA.match(s) or RE_FN.match(s)
+                or RE_TABLE.match(s)
+                or (s.upper().startswith("FIG ") and "|" not in s[:20])
+                or re.match(r"^(ENDCARD|ENDTABLE|TABLE|BOX|FN|KICKER|TITLE|"
+                            r"SUB|HOOK|CTA)\b\s*$", s, re.I))
+            if _is_marker:
+                _flush_table()
             else:
                 row = _split_row(s)
                 if not table_head:
                     table_head = row
                 else:
                     table_rows.append(row)
-            continue
+                continue
 
         if m := RE_KICKER.match(s):
             doc["kicker"] = m.group(1).strip(); continue
