@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-30",
+  "count": 1,
+  "plan": [
+    {
+      "type": "event_report",
+      "cluster_key": "inhaled-rna-licensing",
+      "lead_id": "23a7bfdd48a8fa56",
+      "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+      "score": 3.9,
+      "member_ids": [
+        "23a7bfdd48a8fa56"
+      ],
+      "deal_keys": [
+        "astrazeneca|splisense|inhaled-rna-therapy"
+      ],
+      "members": [
+        {
+          "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+          "url": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
+          "score": 3.9,
+          "reasoning": "临床前吸入RNA授权，潜在总额4.4亿美元但首付未披露；非近日"
+        }
+      ],
+      "reasoning": "临床前吸入RNA授权，潜在总额4.4亿美元但首付未披露；非近日",
+      "verify_todo": [
+        "查公司公告确认首付金额及4.4亿美元上限构成",
+        "确认资产具体靶点、递送平台与临床前状态",
+        "核实许可地域、适应症及开发责任划分"
+      ],
+      "flags": [],
+      "below_threshold": true,
+      "keep_threshold": 6.5
+    }
+  ],
+  "below_threshold": true,
+  "keep_threshold": 6.5
+}

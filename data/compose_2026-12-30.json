@@ -1,0 +1,30 @@
+[
+  {
+    "ok": true,
+    "needs_review": true,
+    "claim_block": false,
+    "file": "01-event_report-23a7bfdd.html",
+    "stats": {
+      "body_chars": 1938,
+      "sections": 6,
+      "tables": 4,
+      "boxes": 0,
+      "footnotes": 3,
+      "has_hook": true,
+      "has_end": false,
+      "has_title": true
+    },
+    "problems": [
+      "正文字数 1938 超出范围（目标 2250-3900）",
+      "AI味句式 1 处（这意味着）——必须改掉，不是换词而是拆句重写",
+      "表格列数不一致：表头 1 列，有一行 4 列",
+      "表格列数不一致：表头 4 列，有一行 1 列",
+      "表格列数不一致：表头 3 列，有一行 4 列"
+    ],
+    "html_len": 10453,
+    "note": "未通过全部质检，已按最优版本落盘，需人工核查",
+    "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+    "score": 3.9,
+    "type": "event_report"
+  }
+]
