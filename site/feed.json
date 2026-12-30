@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-30",
-  "count": 1,
-  "posts": [
-    {
-      "rel": "2026/12/30/01-event_report-23a7bfdd.html",
-      "date": "2026-12-30",
-      "title": "4.4亿美元上限背后，阿斯利康吸入RNA首付未披露",
-      "kicker": "Event Report｜创新药授权",
-      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。聚焦4.4亿美元潜在总金额、首付信息、资产阶段与公开数据边界。",
-      "hook": "2026年12月22日，Endpoints报道阿斯利康从以色列初创公司SpliSense获得一项吸入RNA疗法许可，潜在总金额最高4.4亿美元，首付款金额未披露。这是一笔临床前资产授权，公开信息集中于交易双方、资产类型和潜在总金额，其他交易条款仍需回到正式文件核对。",
-      "chars": 3542,
-      "site_rel": "posts/2026/12/30/01-event_report-23a7bfdd.html",
-      "needs_review": false,
-      "problems": [],
-      "below_threshold": false
-    }
-  ],
+  "date": "2026-12-31",
+  "count": 0,
+  "posts": [],
   "all_count": 103
 }
