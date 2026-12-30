@@ -89,7 +89,7 @@ def _wrap(d, s: str, size: int, max_w: int) -> list[str]:
     return out or [""]
 
 
-def _watermark(img, brand: str = "瞪羚社"):
+def _watermark(img, brand: str = "图灵已死"):
     d = ImageDraw.Draw(img)
     _txt(d, (W - 40, img.height - 84), brand, 52, WATERMARK, anchor="ra")
 
@@ -286,7 +286,7 @@ def _infer_kind(data: str, kind: str) -> str:
     return "card"
 
 
-def render_fig(block: dict, out_dir: str | Path, brand: str = "瞪羚社") -> str | None:
+def render_fig(block: dict, out_dir: str | Path, brand: str = "图灵已死") -> str | None:
     """把一个 FIG 块画成图片，返回路径；失败返回 None（调用方丢弃占位）。"""
     if Image is None:
         return None
